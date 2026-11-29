@@ -497,6 +497,50 @@
       ],
       "booking_url": null,
       "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 78,
+      "name": "TONA",
+      "required": "conditional",
+      "available": "yes",
+      "method": "온라인(TableCheck)·전화",
+      "note": "좌석만 예약하거나 코스(2명부터)를 예약할 수 있으며, ¥6,600 코스는 당일도 가능하고 ¥8,800 코스는 전날까지 예약이 필수입니다. 저녁 17:00~23:00, 이용 시간 2시간 30분, 기본 안주를 포함한 자릿세 1인 ¥550. 수요일은 휴무이고 화요일도 쉬는 날이 있어 확인이 필요합니다. 아이 동반 예약은 전화로 받습니다. 075-275-2800.",
+      "sources": [
+        {
+          "title": "매장 TableCheck 예약 조건",
+          "url": "https://www.tablecheck.com/ja/shops/tona/reserve"
+        },
+        {
+          "title": "잇큐 매장 정보(휴무·자릿세)",
+          "url": "https://restaurant.ikyu.com/124760"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/ja/shops/tona/reserve",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 79,
+      "name": "Inui",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "전화 문의",
+      "note": "일본어 상호는 戌亥 INUI이며, 아파트(サンシャイン鴨川) 1층 102호에 있습니다. 타베로그에 예약 가능으로 안내되어 있고 Google 지도에는 저녁 예약 권장으로 나오지만, 필수 여부는 명시되지 않았습니다. 공식 인스타그램 기준 저녁 18:00~23:00(마지막 입장 20:30), 수·목요일 휴무. 공식 인스타그램의 예약 안내 게시물은 로그인이 필요해 확인하지 못했습니다. 075-600-2017.",
+      "sources": [
+        {
+          "title": "타베로그 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260302/26039098/"
+        },
+        {
+          "title": "공식 인스타그램(영업시간·휴무)",
+          "url": "https://www.instagram.com/inui_kyoto/"
+        },
+        {
+          "title": "Google 지도 예약 권장 표시",
+          "url": "https://www.google.com/maps?cid=16773603382369836477"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "source_url": "https://maps.app.goo.gl/opPvGLVVEqB8NUqQA",
   "checked_at": "2026-11-29",
   "reservation_checked_at": "2026-11-29",
-  "count": 76,
+  "count": 78,
   "map_landmarks": {
     "home_place_id": 51,
     "home_label": "내 숙소 · 더 게이트",
@@ -118,6 +118,174 @@
     "drive": "토요일 18:00(현지) 출발 시 추천 차량 경로의 통상 소요 범위. 택시 대기, 승하차, 주차 시간 제외"
   },
   "places": [
+    {
+      "id": 78,
+      "name": "TONA",
+      "rating": 4.4,
+      "reviews": 80,
+      "type": "비스트로",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=TONA+%E4%BA%AC%E9%83%BD",
+      "photos": [
+        {
+          "src": "kyoto-place-photos/78-1.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc-WNEn_4GjBRI9F8FcAuxRs1okh72DkWlQQZSbMSfIwQ88ILBIOVMNyj1gf05dqK6qWnkWPVadJlHBnEJK4YF_GCO-0JabEVvBPvaojs1iMHBXmejBEanOqavujejrxrbVFO9uIQ=w407-h272-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=8126257322327498114",
+          "kind": "장소 사진"
+        },
+        {
+          "src": "kyoto-place-photos/78-2.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVgkk8hNlNqva6G9pRatn25C7nbB-k40UYj3XsR8erkomMk93r00zu4fnA4zdEPcUSOmcYiPq3JlWGoQR7I-NHFS4_e_WnAC6hM55EzDSZg_V53LAD4jvA_1YQF4HEQMilvjE=w408-h306-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=8126257322327498114",
+          "kind": "장소 사진"
+        }
+      ],
+      "location": {
+        "lat": 34.9994199,
+        "lng": 135.7661713,
+        "source_url": "https://www.google.com/maps?cid=8126257322327498114",
+        "source": "Google Maps 장소 상세 위치",
+        "checked_at": "2026-11-29"
+      },
+      "reservation": {
+        "place_id": 78,
+        "name": "TONA",
+        "required": "conditional",
+        "available": "yes",
+        "method": "온라인(TableCheck)·전화",
+        "note": "좌석만 예약하거나 코스(2명부터)를 예약할 수 있으며, ¥6,600 코스는 당일도 가능하고 ¥8,800 코스는 전날까지 예약이 필수입니다. 저녁 17:00~23:00, 이용 시간 2시간 30분, 기본 안주를 포함한 자릿세 1인 ¥550. 수요일은 휴무이고 화요일도 쉬는 날이 있어 확인이 필요합니다. 아이 동반 예약은 전화로 받습니다. 075-275-2800.",
+        "sources": [
+          {
+            "title": "매장 TableCheck 예약 조건",
+            "url": "https://www.tablecheck.com/ja/shops/tona/reserve"
+          },
+          {
+            "title": "잇큐 매장 정보(휴무·자릿세)",
+            "url": "https://restaurant.ikyu.com/124760"
+          }
+        ],
+        "booking_url": "https://www.tablecheck.com/ja/shops/tona/reserve",
+        "checked_at": "2026-11-29"
+      },
+      "menu": {
+        "category": "bistro",
+        "label": "비스트로·와인",
+        "source_url": "https://restaurant.ikyu.com/124760",
+        "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 14,
+        "drive_minutes_min": 3,
+        "drive_minutes_max": 9,
+        "drive_distance_m": 950,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9994199,135.7661713/"
+      },
+      "drinks": {
+        "alcohol_required": "at_least_one_in_group",
+        "nonalcoholic": "yes",
+        "summary": "일행 중 1명 이상은 술 주문 · 논알콜 있음",
+        "note": "모두 술을 마실 필요는 없지만, 술을 마시지 않는 사람끼리만은 이용할 수 없습니다. 2명 중 1명이 와인, 1명이 소프트드링크를 주문하는 경우는 가능하다고 안내합니다. Google 지도에 올라온 메뉴판 사진에는 논알콜 맥주·우롱차·탄산수가 각각 ¥800으로 나옵니다(촬영 시기 미확인, 바뀔 수 있음). 논알콜 와인은 확인되지 않았습니다.",
+        "sources": [
+          {
+            "title": "TableCheck 음주 조건",
+            "url": "https://www.tablecheck.com/ja/shops/tona/reserve"
+          },
+          {
+            "title": "잇큐 매장 주의사항",
+            "url": "https://restaurant.ikyu.com/124760"
+          },
+          {
+            "title": "Google 지도 메뉴판 사진",
+            "url": "https://www.google.com/maps?cid=8126257322327498114"
+          }
+        ],
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "id": 79,
+      "name": "Inui",
+      "rating": 4.4,
+      "reviews": 76,
+      "type": "퓨전 음식점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Inui+%E4%BA%AC%E9%83%BD",
+      "photos": [
+        {
+          "src": "kyoto-place-photos/79-1.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3WrxobADNZ2S1rEKLsBIo3tkPBsaU4DnmU8giw9GcSJAZYQk9OlHB3CdqI62l3bhskb43TS28aBG9Rb9zdUAuNoLv74VcR838hQ48Hn_q7lPMWVqNncsIYZVvjdtvdELxr_Zx=w408-h306-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16773603382369836477",
+          "kind": "장소 사진"
+        },
+        {
+          "src": "kyoto-place-photos/79-2.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfScgPAzx4Epi5MB79IYiGr-1UPygELrA9pytsS2RuR8HA464pOs_e9466Xi4t4vVgfutGucsa85OhEtwYUccvax0-jd8RovLm4ge28cdDa0cIzumTqviris71pABdpJc-7Q5ckfyA-E6sv=w408-h306-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16773603382369836477",
+          "kind": "장소 사진"
+        }
+      ],
+      "location": {
+        "lat": 35.0138829,
+        "lng": 135.7732192,
+        "source_url": "https://www.google.com/maps?cid=16773603382369836477",
+        "source": "Google Maps 장소 상세 위치",
+        "checked_at": "2026-11-29"
+      },
+      "reservation": {
+        "place_id": 79,
+        "name": "Inui",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "전화 문의",
+        "note": "일본어 상호는 戌亥 INUI이며, 아파트(サンシャイン鴨川) 1층 102호에 있습니다. 타베로그에 예약 가능으로 안내되어 있고 Google 지도에는 저녁 예약 권장으로 나오지만, 필수 여부는 명시되지 않았습니다. 공식 인스타그램 기준 저녁 18:00~23:00(마지막 입장 20:30), 수·목요일 휴무. 공식 인스타그램의 예약 안내 게시물은 로그인이 필요해 확인하지 못했습니다. 075-600-2017.",
+        "sources": [
+          {
+            "title": "타베로그 예약 안내",
+            "url": "https://tabelog.com/kyoto/A2601/A260302/26039098/"
+          },
+          {
+            "title": "공식 인스타그램(영업시간·휴무)",
+            "url": "https://www.instagram.com/inui_kyoto/"
+          },
+          {
+            "title": "Google 지도 예약 권장 표시",
+            "url": "https://www.google.com/maps?cid=16773603382369836477"
+          }
+        ],
+        "booking_url": null,
+        "checked_at": "2026-11-29"
+      },
+      "menu": {
+        "category": "fusion",
+        "label": "아시안·퓨전",
+        "source_url": "https://tabelog.com/kyoto/A2601/A260302/26039098/",
+        "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 17,
+        "drive_minutes_min": 6,
+        "drive_minutes_max": 14,
+        "drive_distance_m": 1400,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0138829,135.7732192/"
+      },
+      "drinks": {
+        "alcohol_required": "unknown",
+        "nonalcoholic": "unknown",
+        "summary": "술 필수 여부·논알콜 미확인 · 음료 주문 필요(후기)",
+        "note": "술을 꼭 주문해야 한다는 공식 안내는 찾지 못했습니다. Google 후기에는 1인 1음료 주문이 필요하다는 글(1년 전)과, 각자 두 번째 음료를 주문하지 않으면 1인당 ¥1,000이 청구된다는 글(1주 전)이 있지만, 그 음료가 술이어야 하는지는 나오지 않습니다. 공개된 메뉴판 사진에는 음료가 없어 논알콜 음료가 있는지 확인하지 못했습니다. 2023년 매장 소개 기사에 핸드드립 음료가 나오지만 종류와 현재 판매 여부는 알 수 없습니다. 예약할 때 논알콜 음료가 있는지, 논알콜도 주문 음료로 인정되는지, 추가 요금이 있는지 전화로 확인하세요.",
+        "sources": [
+          {
+            "title": "Google 지도 후기·메뉴판 사진",
+            "url": "https://www.google.com/maps?cid=16773603382369836477"
+          },
+          {
+            "title": "Leaf KYOTO 소개 기사",
+            "url": "https://www.leafkyoto.net/store/230227-kyoto-inui/"
+          }
+        ],
+        "checked_at": "2026-11-29"
+      }
+    },
     {
       "id": 77,
       "name": "Gyukatsu Motomura",

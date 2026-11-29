@@ -59,6 +59,7 @@
     if (place.preferred) box.append(text('p', '★ ' + place.preferred, 'popup-priority'));
     box.append(text('p', place.group + (place.menu ? ' / ' + place.menu : ''), 'popup-category'));
     if (place.travel) box.append(text('p', '숙소에서 ' + travelText(place), 'popup-travel'));
+    if (place.drinks) box.append(text('p', '술·논알콜: ' + place.drinks, 'popup-drinks'));
     if (place.rating) box.append(text('p', '★ ' + place.rating.toFixed(1), 'popup-rating'));
     if (place.required) {
       const list = document.createElement('dl');
