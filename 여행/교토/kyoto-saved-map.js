@@ -1,0 +1,144 @@
+/* Kyoto saved places map. Leaflet 1.9.4 + Leaflet.markercluster 2.0.0. */
+(() => {
+  'use strict';
+  const root = document.getElementById('places-map');
+  const status = document.getElementById('map-status');
+  if (!root || !status) return;
+  const payload = JSON.parse(document.getElementById('map-data').textContent);
+  const content = document.getElementById('map-content');
+  const toggle = document.getElementById('map-toggle');
+  const fitButton = document.getElementById('map-fit');
+  const favoriteButton = document.getElementById('map-favorite');
+  const empty = document.getElementById('map-empty');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let map, clusters, favorites;
+  const records = new Map(payload.places.map(place => [String(place.id), place]));
+  const markers = new Map();
+  let shownIds = [], lastSignature = null;
+  const text = (tag, value, className) => {
+    const node = document.createElement(tag);
+    node.textContent = value;
+    if (className) node.className = className;
+    return node;
+  };
+  function popup(place) {
+    const box = document.createElement('div');
+    box.className = 'place-map-popup';
+    box.append(text('h3', place.name));
+    if (place.preferred) box.append(text('p', '★ ' + place.preferred, 'popup-priority'));
+    box.append(text('p', place.group + (place.menu ? ' / ' + place.menu : ''), 'popup-category'));
+    if (place.rating) box.append(text('p', '★ ' + place.rating.toFixed(1), 'popup-rating'));
+    if (place.required) {
+      const list = document.createElement('dl');
+      for (const [label, value] of [['예약 필수 여부', place.required], ['예약 가능 여부', place.available], ['예약 방법', place.method]]) {
+        list.append(text('dt', label), text('dd', value));
+      }
+      box.append(list);
+    }
+    const actions = document.createElement('div');
+    actions.className = 'popup-actions';
+    const listLink = text('a', '목록에서 보기');
+    listLink.href = '#place-' + place.id;
+    listLink.addEventListener('click', event => {
+      event.preventDefault();
+      document.querySelector('[data-view="places"]').click();
+      document.getElementById('place-' + place.id).scrollIntoView({block: 'start', behavior: reduced ? 'auto' : 'smooth'});
+    });
+    const googleLink = text('a', 'Google 지도 열기');
+    googleLink.href = place.google_url;
+    googleLink.target = '_blank';
+    googleLink.rel = 'noopener noreferrer';
+    actions.append(listLink, googleLink);
+    box.append(actions);
+    return box;
+  }
+  function fitResults() {
+    if (!map || !shownIds.length || content.hidden) return;
+    map.invalidateSize({pan: false});
+    const bounds = L.latLngBounds(shownIds.map(id => [records.get(id).lat, records.get(id).lng]));
+    map.fitBounds(bounds, {padding: [38, 38], maxZoom: shownIds.length === 1 ? 17 : 16, animate: false});
+  }
+  function expand() {
+    content.hidden = false;
+    toggle.textContent = '지도 접기';
+    toggle.setAttribute('aria-expanded', 'true');
+    map?.invalidateSize({pan: false});
+  }
+  function focusPlace(id) {
+    id = String(id);
+    if (!map || !shownIds.includes(id)) return;
+    expand();
+    document.getElementById('map-section').scrollIntoView({block: 'start', behavior: reduced ? 'auto' : 'smooth'});
+    const marker = markers.get(id);
+    if (records.get(id).preferred) {
+      map.setView(marker.getLatLng(), 18, {animate: false});
+      marker.openPopup();
+    } else {
+      clusters.zoomToShowLayer(marker, () => marker.openPopup());
+    }
+  }
+  try {
+    if (!window.L || !L.MarkerClusterGroup) throw new Error('Map library unavailable');
+    map = L.map(root, {center: [35.009, 135.765], zoom: 13, maxZoom: 19, minZoom: 9, zoomControl: false, scrollWheelZoom: false, zoomAnimation: !reduced, fadeAnimation: !reduced, markerZoomAnimation: !reduced});
+    L.control.zoom({zoomInTitle: '지도 확대', zoomOutTitle: '지도 축소'}).addTo(map);
+    L.control.scale({imperial: false, position: 'bottomleft'}).addTo(map);
+    const tiles = L.tileLayer(payload.tile_url, {maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+    let tileFailures = 0;
+    tiles.on('tileerror', () => { if (++tileFailures >= 3) document.getElementById('map-tile-note').hidden = false; });
+    tiles.on('tileload', () => { tileFailures = 0; document.getElementById('map-tile-note').hidden = true; });
+    clusters = new L.MarkerClusterGroup({maxClusterRadius: 42, showCoverageOnHover: false, removeOutsideVisibleBounds: false, animate: false, clusterLabel: cluster => '가까운 장소 ' + cluster.getChildCount() + '곳, 확대해서 보기', iconCreateFunction: cluster => L.divIcon({className: 'place-cluster', html: '<span data-cluster-count="' + cluster.getChildCount() + '">' + cluster.getChildCount() + '</span>', iconSize: [40, 40], iconAnchor: [20, 20]})}).addTo(map);
+    favorites = L.featureGroup().addTo(map);
+    for (const place of payload.places) {
+      const group = payload.groups[place.group];
+      const icon = L.divIcon({className: 'place-pin' + (place.preferred ? ' preferred-pin' : ''), html: '<span style="--pin-color:' + group.color + '" data-marker-id="' + place.id + '">' + (place.preferred ? '★' : group.symbol) + '</span>', iconSize: [32, 32], iconAnchor: [16, 16], popupAnchor: [0, -14]});
+      const marker = L.marker([place.lat, place.lng], {icon, keyboard: true, title: place.name, alt: place.name, zIndexOffset: place.preferred ? 1000 : 0}).bindPopup(popup(place), {maxWidth: 290, minWidth: 210, autoPanPadding: [24, 24]}).bindTooltip(place.name, {direction: 'top', offset: [0, -16]});
+      markers.set(String(place.id), marker);
+    }
+    window.KyotoPlaceMap = {
+      setVisible(ids) {
+        ids = ids.map(String).filter(id => records.has(id)).sort((a, b) => Number(a) - Number(b));
+        const signature = ids.join(',');
+        if (signature === lastSignature) return;
+        lastSignature = signature;
+        shownIds = ids;
+        map.closePopup();
+        clusters.clearLayers();
+        favorites.clearLayers();
+        const normal = [];
+        for (const id of ids) {
+          if (records.get(id).preferred) favorites.addLayer(markers.get(id));
+          else normal.push(markers.get(id));
+        }
+        clusters.addLayers(normal);
+        status.textContent = '지도에 ' + ids.length + '곳 표시 / 전체 ' + records.size + '곳';
+        root.dataset.placeCount = String(ids.length);
+        empty.hidden = ids.length !== 0;
+        fitButton.disabled = ids.length === 0;
+        favoriteButton.hidden = !ids.some(id => records.get(id).preferred);
+        for (const [name] of Object.entries(payload.groups)) {
+          const count = ids.filter(id => records.get(id).group === name).length;
+          const item = document.querySelector('[data-map-group="' + name + '"]');
+          item.hidden = count === 0;
+          item.querySelector('.map-legend-count').textContent = count;
+        }
+        fitResults();
+      },
+      focusPlace
+    };
+    fitButton.addEventListener('click', () => {expand(); fitResults();});
+    favoriteButton.addEventListener('click', () => focusPlace(payload.places.find(place => place.preferred).id));
+    toggle.addEventListener('click', () => {
+      if (content.hidden) {expand(); fitResults();}
+      else {content.hidden = true; toggle.textContent = '지도 펼치기'; toggle.setAttribute('aria-expanded', 'false');}
+    });
+    document.querySelectorAll('[data-map-place]').forEach(button => button.addEventListener('click', () => focusPlace(button.dataset.mapPlace)));
+  } catch (error) {
+    status.textContent = '지도를 불러오지 못했습니다. 장소별 Google 지도 링크를 이용해 주세요.';
+    root.hidden = true;
+    fitButton.disabled = true;
+    favoriteButton.hidden = true;
+    toggle.hidden = true;
+    document.querySelectorAll('[data-map-place]').forEach(button => {button.hidden = true;});
+    console.warn('Saved-place map could not initialize.', error);
+  }
+})();
