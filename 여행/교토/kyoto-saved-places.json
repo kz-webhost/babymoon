@@ -168,10 +168,11 @@
         "checked_at": "2026-11-29"
       },
       "menu": {
-        "category": "bistro",
-        "label": "비스트로·와인",
+        "category": "winebar",
+        "label": "와인바",
         "source_url": "https://restaurant.ikyu.com/124760",
-        "checked_at": "2026-11-29"
+        "checked_at": "2026-11-29",
+        "basis": "사용자 지정 분류"
       },
       "travel_from_home": {
         "walk_minutes": 14,
@@ -200,7 +201,12 @@
           }
         ],
         "checked_at": "2026-11-29"
-      }
+      },
+      "search_aliases": [
+        "토나",
+        "와인바",
+        "와인 바"
+      ]
     },
     {
       "id": 79,
@@ -256,10 +262,11 @@
         "checked_at": "2026-11-29"
       },
       "menu": {
-        "category": "fusion",
-        "label": "아시안·퓨전",
+        "category": "winebar",
+        "label": "와인바",
         "source_url": "https://tabelog.com/kyoto/A2601/A260302/26039098/",
-        "checked_at": "2026-11-29"
+        "checked_at": "2026-11-29",
+        "basis": "사용자 지정 분류"
       },
       "travel_from_home": {
         "walk_minutes": 17,
@@ -284,7 +291,12 @@
           }
         ],
         "checked_at": "2026-11-29"
-      }
+      },
+      "search_aliases": [
+        "이누이",
+        "와인바",
+        "와인 바"
+      ]
     },
     {
       "id": 77,
