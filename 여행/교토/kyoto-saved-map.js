@@ -90,8 +90,8 @@
     favorites = L.featureGroup().addTo(map);
     for (const place of payload.places) {
       const group = payload.groups[place.group];
-      const icon = L.divIcon({className: 'place-pin' + (place.preferred ? ' preferred-pin' : ''), html: '<span style="--pin-color:' + group.color + '" data-marker-id="' + place.id + '">' + (place.preferred ? '★' : group.symbol) + '</span>', iconSize: [32, 32], iconAnchor: [16, 16], popupAnchor: [0, -14]});
-      const marker = L.marker([place.lat, place.lng], {icon, keyboard: true, title: place.name, alt: place.name, zIndexOffset: place.preferred ? 1000 : 0}).bindPopup(popup(place), {maxWidth: 290, minWidth: 210, autoPanPadding: [24, 24]}).bindTooltip(place.name, {direction: 'top', offset: [0, -16]});
+      const icon = L.divIcon({className: 'place-pin' + (place.preferred ? ' preferred-pin' : ''), html: '<span style="--pin-color:' + group.color + '" data-marker-id="' + place.id + '">' + (place.preferred ? '★' : group.symbol) + '</span>', iconSize: [32, 32], iconAnchor: [16, place.preferred ? 58 : 16], popupAnchor: [0, place.preferred ? -56 : -14]});
+      const marker = L.marker([place.lat, place.lng], {icon, keyboard: true, title: place.name, alt: place.name, zIndexOffset: place.preferred ? 1000 : 0}).bindPopup(popup(place), {maxWidth: 290, minWidth: 210, autoPanPadding: [24, 24]}).bindTooltip(place.name, {direction: 'top', offset: [0, place.preferred ? -58 : -16]});
       markers.set(String(place.id), marker);
     }
     window.KyotoPlaceMap = {
