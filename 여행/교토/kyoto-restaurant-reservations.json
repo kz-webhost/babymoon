@@ -1,0 +1,422 @@
+{
+  "checked_at": "2026-11-29",
+  "scope": "일반 식사·카페 좌석 예약 기준. 상품 주문·포장 예약은 별도.",
+  "required_labels": {
+    "yes": "필수",
+    "no": "필수 아님",
+    "conditional": "메뉴별 다름",
+    "priority": "예약 우선",
+    "unspecified": "필수 명시 없음",
+    "not_applicable": "해당 없음",
+    "unknown": "미확인"
+  },
+  "available_labels": {
+    "yes": "가능",
+    "no": "불가",
+    "conditional": "조건부 가능",
+    "not_applicable": "좌석 없음",
+    "unknown": "미확인"
+  },
+  "restaurants": [
+    {
+      "place_id": 1,
+      "name": "Tenyou Yamashina",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인·전화",
+      "note": "공식 예약 페이지 운영. 당일 예약은 전화로 문의. 예약 필수라는 명시는 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "공식 예약 안내",
+          "url": "https://yoyaku.toreta.in/tenyou29"
+        }
+      ],
+      "booking_url": "https://yoyaku.toreta.in/tenyou29",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 2,
+      "name": "도쿠라 교토 산조점",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "교토 산조점은 타베로그에 예약 불가로 안내되어 있습니다.",
+      "sources": [
+        {
+          "title": "타베로그 지점 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260202/26031131/"
+        },
+        {
+          "title": "공식 지점 확인",
+          "url": "https://tokura-hamburg.com/shop.html"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 3,
+      "name": "스시 이시마츠",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "전화 문의",
+      "note": "법연원 서쪽의 鮓 石松 지점. 예약 가능으로 안내되어 있으나 필수 여부는 명시되지 않았습니다. 075-761-3827.",
+      "sources": [
+        {
+          "title": "타베로그 지점 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260301/26007182/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 4,
+      "name": "후지나미",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "지도 위치에 해당하는 산넨자카(三年坂) 본점 기준. 타베로그에 예약 불가로 안내되어 있습니다.",
+      "sources": [
+        {
+          "title": "타베로그 산넨자카(三年坂) 본점",
+          "url": "https://tabelog.com/kyoto/A2601/A260301/26025740/"
+        },
+        {
+          "title": "공식 지점 안내",
+          "url": "https://kyoto-fujinami.jp/shop"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 5,
+      "name": "Kyoraku Yakiniku Yabu",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인·전화",
+      "note": "공식 온라인 예약 운영. 일본어 예약폼은 해외 전화번호를 받지 않으므로 공식 페이지의 외국어 예약 안내를 확인하세요. 필수 명시는 없습니다.",
+      "sources": [
+        {
+          "title": "공식 식당 안내",
+          "url": "https://kyourakuyakiniku-yabu.owst.jp/"
+        },
+        {
+          "title": "공식 예약 조건",
+          "url": "https://booking.ebica.jp/webrsv/search/e014167301/32103"
+        }
+      ],
+      "booking_url": "https://kyourakuyakiniku-yabu.owst.jp/",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 13,
+      "name": "웰더",
+      "required": "not_applicable",
+      "available": "not_applicable",
+      "method": "매장 구매·상품 문의",
+      "note": "테이크아웃 전문으로 좌석이 없습니다. 타베로그의 예약 가능 표기는 좌석 예약으로 해석하지 않았습니다. 상품 예약은 매장 문의.",
+      "sources": [
+        {
+          "title": "타베로그 매장·좌석 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260201/26004637/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 18,
+      "name": "마루키 제빵소",
+      "required": "not_applicable",
+      "available": "not_applicable",
+      "method": "매장 구매·상품 문의",
+      "note": "마쓰바라 본점은 테이크아웃 전용입니다. 상품 예약 가능 표기와 식사 좌석 예약을 구분했습니다.",
+      "sources": [
+        {
+          "title": "타베로그 본점 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260203/26003237/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 23,
+      "name": "스시젠 (지라시 스시)",
+      "required": "unspecified",
+      "available": "conditional",
+      "method": "전화 문의",
+      "note": "예약은 테이블 한 곳만 가능하다고 안내되어 있습니다. 필수 여부는 명시되지 않았습니다. 075-221-3848.",
+      "sources": [
+        {
+          "title": "타베로그 지점 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260202/26001255/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 29,
+      "name": "Harbs",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "HARBS 공식 정책상 카페 좌석은 방문 순서대로 안내하며 예약을 받지 않습니다. 홀케이크 주문 예약은 별도입니다. 지도 위치는 대마루 교토점.",
+      "sources": [
+        {
+          "title": "HARBS 공식 예약 FAQ",
+          "url": "https://www.harbs.co.jp/qa3/"
+        },
+        {
+          "title": "대마루 교토점 확인",
+          "url": "https://www.daimaru.co.jp/kyoto/restaurant/harbs.html"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 31,
+      "name": "무로마치 와쿠덴",
+      "required": "yes",
+      "available": "yes",
+      "method": "온라인·전화",
+      "note": "완전 예약제로 안내되어 있습니다. 공식 사이트에서 방문 날짜에 맞는 예약 채널을 선택하세요.",
+      "sources": [
+        {
+          "title": "공식 식당·예약 안내",
+          "url": "https://www.wakuden.jp/ryotei/muromachi/"
+        },
+        {
+          "title": "매장 운영 타베로그: 완전 예약제",
+          "url": "https://tabelog.com/kyoto/A2601/A260202/26000621/"
+        }
+      ],
+      "booking_url": "https://www.wakuden.jp/reserve/",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 32,
+      "name": "키야마",
+      "required": "yes",
+      "available": "yes",
+      "method": "온라인·전화",
+      "note": "매장 운영 타베로그에 완전 예약제로 안내되어 있습니다. 대리 예약은 받지 않는다고 명시되어 있습니다.",
+      "sources": [
+        {
+          "title": "매장 운영 타베로그 예약 규정",
+          "url": "https://tabelog.com/kyoto/A2601/A260202/26029017/"
+        }
+      ],
+      "booking_url": "https://tabelog.com/kyoto/A2601/A260202/26029017/",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 33,
+      "name": "오가타",
+      "required": "yes",
+      "available": "yes",
+      "method": "OMAKASE·전화",
+      "note": "시조의 緒方 본점은 완전 예약제입니다. 히가시야마점과 구분해 예약하세요. OMAKASE의 예약 시간·조건 확인.",
+      "sources": [
+        {
+          "title": "본점 OMAKASE 예약 규정",
+          "url": "https://omakase.in/r/og197967"
+        },
+        {
+          "title": "타베로그 본점 예약제 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260201/26012136/"
+        }
+      ],
+      "booking_url": "https://omakase.in/r/og197967",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 34,
+      "name": "Dessert Café Chourakukan",
+      "required": "conditional",
+      "available": "conditional",
+      "method": "온라인·전화·현장",
+      "note": "일반 카페는 예약 없이 방문 순서대로 이용 가능. 애프터눈티는 예약 필수(기본 2명부터). 일반 좌석 예약은 일부 날짜만 운영하며 단풍철 등에는 제한됩니다.",
+      "sources": [
+        {
+          "title": "공식 카페·예약 조건",
+          "url": "https://chourakukan.co.jp/cafe/"
+        },
+        {
+          "title": "공식 FAQ",
+          "url": "https://chourakukan.co.jp/en/faq/"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/ja/shops/chourakukan-dessert-cafe/reserve",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 35,
+      "name": "카네쇼 장어덮밥",
+      "required": "unspecified",
+      "available": "conditional",
+      "method": "저녁 전화 예약",
+      "note": "타베로그 기준 저녁만 예약 가능하며 점심은 해당하지 않습니다. 필수라는 명시는 없습니다. 075-532-5830.",
+      "sources": [
+        {
+          "title": "타베로그 시간대별 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260301/26000252/"
+        },
+        {
+          "title": "미쉐린 직접 예약 문의 안내",
+          "url": "https://guide.michelin.com/jp/ja/kyoto-region/kyoto/restaurant/kanesho"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 36,
+      "name": "슈텐 니시카와",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인·전화",
+      "note": "지도 위치와 일치하는 가와라마치 고조점 기준. 공식 사이트에서 예약을 받으며 필수라는 명시는 없습니다.",
+      "sources": [
+        {
+          "title": "공식 가와라마치 고조점",
+          "url": "https://nishikawa-kawaramachigojo.owst.jp/"
+        }
+      ],
+      "booking_url": "https://nishikawa-kawaramachigojo.owst.jp/",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 37,
+      "name": "Toraya Kyoto Ichijo Store",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "교토 이치조점의 찻집 좌석은 공식적으로 예약을 받지 않습니다. 상품 구매와 구분한 좌석 기준입니다.",
+      "sources": [
+        {
+          "title": "토라야 공식 교토 이치조점",
+          "url": "https://www.toraya-group.co.jp/shops/shop-55"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 38,
+      "name": "하시타테",
+      "required": "unspecified",
+      "available": "conditional",
+      "method": "저녁 전화 문의",
+      "note": "점심 좌석 예약은 불가. 17시 이후는 전화 문의하며 성수기 예약 제외일이 있습니다. 방문일의 예약 가능 여부는 매장에서 확인. 075-343-4440.",
+      "sources": [
+        {
+          "title": "매장 운영 타베로그 예약 조건",
+          "url": "https://tabelog.com/kyoto/A2601/A260101/26006654/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 39,
+      "name": "Wife & Husband",
+      "required": "priority",
+      "available": "yes",
+      "method": "온라인·당일 전화 문의",
+      "note": "카페와 피크닉은 예약 우선으로 운영. 공식 예약 사이트에서 각각 선택하며 원두 구매만 할 때는 예약 불필요. 당일 예약은 매장 전화 문의.",
+      "sources": [
+        {
+          "title": "공식 연결 예약 사이트",
+          "url": "https://www.tablecheck.com/ja/shops/wifeandhusband/reserve"
+        },
+        {
+          "title": "공식 매장 안내",
+          "url": "https://www.wifeandhusband.jp/shopinfo"
+        },
+        {
+          "title": "JAL 예약 우선 안내",
+          "url": "https://www.jal.co.jp/ja-jp/ontrip/kansai-nanki/17679395.html"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/ja/shops/wifeandhusband/reserve",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 44,
+      "name": "스시사카바 사시스 교토 요도바시점",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "교토 요도바시점의 매장 운영 타베로그 페이지에서 예약을 받지 않는다고 명시합니다.",
+      "sources": [
+        {
+          "title": "매장 운영 타베로그 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260101/26040475/"
+        },
+        {
+          "title": "운영사 공식 지점 확인",
+          "url": "https://joujou.co.jp/shop/sashisu_kyotoyodobashi/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 45,
+      "name": "Inoda Coffee - Sanjo Shop",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "산조점 공식 안내에 카페 좌석 예약 불가가 명시되어 있습니다. 대관 회의실 예약과 구분했습니다.",
+      "sources": [
+        {
+          "title": "이노다 공식 산조점 안내",
+          "url": "https://pop.inoda-coffee.co.jp/shop/sanjo/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 46,
+      "name": "이노다 커피 본점",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "본점 공식 안내에 카페 좌석 예약 불가가 명시되어 있습니다.",
+      "sources": [
+        {
+          "title": "이노다 공식 본점 안내",
+          "url": "https://www.inoda-coffee.co.jp/shop/honten/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 47,
+      "name": "백원 스시 스탠드 에니시",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인·전화",
+      "note": "지도 위치에 해당하는 다카쿠라 본점(貝屋町561-3)은 예약 가능으로 안내됩니다. 필수라는 명시는 없습니다.",
+      "sources": [
+        {
+          "title": "매장 운영 타베로그 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260201/26043706/"
+        },
+        {
+          "title": "운영사 지점 확인",
+          "url": "https://than.co.jp/brands/%E7%99%BE%E5%9C%93%E5%AF%BF%E5%8F%B8%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%88%E3%81%AB%E3%81%97/"
+        }
+      ],
+      "booking_url": "https://tabelog.com/kyoto/A2601/A260201/26043706/",
+      "checked_at": "2026-11-29"
+    }
+  ]
+}
