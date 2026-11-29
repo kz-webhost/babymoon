@@ -459,26 +459,6 @@
       "checked_at": "2026-11-29"
     },
     {
-      "place_id": 75,
-      "name": "규카츠 교토가츠규 폰토쵸 본점",
-      "required": "no",
-      "available": "no",
-      "method": "현장 방문",
-      "note": "폰토쵸 본점은 매장 운영 타베로그에 예약 불가로 안내되어 있습니다. 폰토쵸 시조오하시점과 구분하세요.",
-      "sources": [
-        {
-          "title": "매장 운영 타베로그 예약 안내",
-          "url": "https://tabelog.com/kyoto/A2601/A260301/26025193/"
-        },
-        {
-          "title": "공식 본점 확인",
-          "url": "https://gyukatsu-kyotokatsugyu.com/store/pontochohonten/"
-        }
-      ],
-      "booking_url": null,
-      "checked_at": "2026-11-29"
-    },
-    {
       "place_id": 76,
       "name": "교토 규카츠 모토무라 산조 가와라마치점",
       "required": "unspecified",
@@ -496,6 +476,26 @@
         }
       ],
       "booking_url": "https://www.tablecheck.com/en/shops/gyukatsu-motomura-kyotosanjokawaramachi/reserve",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 77,
+      "name": "Gyukatsu Motomura",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "사용자가 지정한 사쿠라노초 407-1 신쿄고쿠점입니다. 공식 예약 안내에서 이 지점은 좌석 예약 불가로 명시되어 있어 현장 방문 기준으로 표시했습니다. 산조 가와라마치점과 다른 지점입니다.",
+      "sources": [
+        {
+          "title": "공식 지점별 예약 안내: 신쿄고쿠점 좌석 예약 불가",
+          "url": "https://www.gyukatsu-motomura.com/reservation-1"
+        },
+        {
+          "title": "운영사 신쿄고쿠점 주소 확인",
+          "url": "https://five-group.co.jp/contents/other-detail/20241101_gyukatsu"
+        }
+      ],
+      "booking_url": null,
       "checked_at": "2026-11-29"
     }
   ]

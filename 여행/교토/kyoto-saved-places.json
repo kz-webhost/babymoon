@@ -6,6 +6,52 @@
   "count": 76,
   "places": [
     {
+      "id": 77,
+      "name": "Gyukatsu Motomura",
+      "rating": 4.9,
+      "reviews": 14405,
+      "type": "고기 요리 전문점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=1919571425454074579",
+      "photos": [
+        {
+          "src": "kyoto-place-photos/77-1.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBka6do12rAbQkoKE-OK9gwFBHZV7lmijyPnECYaPP3IfNk9kYaVItt8wq-v33IKjkC3YmrFq_w61muPCMPIowV5EOcoZd7Em3hvE7OLOd4PA6Bv7alYnYIMdJWIbDdKZrpbhk=w426-h240-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=1919571425454074579",
+          "kind": "장소 사진"
+        },
+        {
+          "src": "kyoto-place-photos/77-2.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLex4io2Fs76uv3_B-r1MXISLi8XJVWioP2CFFV49QBMWwgeJzv1-7LPZAajrI-wiuuF6Tvuu0r6z1DcaE-8jFspNBsSyfMUdVwzjMR7fczOatRWp87IFZvUKYAI0tZmG33TVD0BLl7q7D0X=w140-h248-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=1919571425454074579",
+          "kind": "장소 사진"
+        }
+      ],
+      "display_name": "규카츠 모토무라 신쿄고쿠점",
+      "user_note": "가장 가고 싶은 규카츠집",
+      "address": "일본 〒604-8035 Kyoto, Nakagyo Ward, Sakuranocho, 407番地の1 カレッジタウン詩の小路Pビル 1F",
+      "reservation": {
+        "place_id": 77,
+        "name": "Gyukatsu Motomura",
+        "required": "no",
+        "available": "no",
+        "method": "현장 방문",
+        "note": "사용자가 지정한 사쿠라노초 407-1 신쿄고쿠점입니다. 공식 예약 안내에서 이 지점은 좌석 예약 불가로 명시되어 있어 현장 방문 기준으로 표시했습니다. 산조 가와라마치점과 다른 지점입니다.",
+        "sources": [
+          {
+            "title": "공식 지점별 예약 안내: 신쿄고쿠점 좌석 예약 불가",
+            "url": "https://www.gyukatsu-motomura.com/reservation-1"
+          },
+          {
+            "title": "운영사 신쿄고쿠점 주소 확인",
+            "url": "https://five-group.co.jp/contents/other-detail/20241101_gyukatsu"
+          }
+        ],
+        "booking_url": null,
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
       "id": 73,
       "name": "규카츠 교토가츠규 시조 가와라마치점",
       "rating": 4.8,
@@ -85,49 +131,6 @@
           {
             "title": "공식 포르타점 안내",
             "url": "https://www.gyukatsu-motomura.com/store/KyotoPorta"
-          }
-        ],
-        "booking_url": null,
-        "checked_at": "2026-11-29"
-      }
-    },
-    {
-      "id": 75,
-      "name": "규카츠 교토가츠규 폰토쵸 본점",
-      "rating": 4.8,
-      "reviews": 12301,
-      "type": "일식당 및 일정식집",
-      "group": "음식점",
-      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B7%9C%EC%B9%B4%EC%B8%A0+%EA%B5%90%ED%86%A0%EA%B0%80%EC%B8%A0%EA%B7%9C+%ED%8F%B0%ED%86%A0%EC%B5%B8+%EB%B3%B8%EC%A0%90+%E4%BA%AC%E9%83%BD",
-      "photos": [
-        {
-          "src": "kyoto-place-photos/75-1.jpg",
-          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4tCvJbddP3iYVZGDfGL78wPk7ltAidYH0k1ibvESiCh3IrnVsFRQp-2gwfu4eKeZpGH78-rh0v1xGbDIP2HU7QTXXz_RkvRvIsi5wJeVs9Ure0hsf5FAFH4Spl6Zw0DEIY0BSnw=w408-h270-k-no",
-          "source_page_url": "https://www.google.com/maps?cid=5588240214050569350",
-          "kind": "장소 사진"
-        },
-        {
-          "src": "kyoto-place-photos/75-2.jpg",
-          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcv586uTksd5zpaEuC_d7r2qpAxdJkRcG-U54RKFxmtrpzhfB-kaUZ_rNRluqZjZZGK4Rp3254bX5MFr12jsq5b3Wqw17Mi44Xr5bMljHxDV-NckVXcSDS3DG-GD-B6JqzH56nRhDHeQx0=w140-h248-k-no",
-          "source_page_url": "https://www.google.com/maps?cid=5588240214050569350",
-          "kind": "장소 사진"
-        }
-      ],
-      "reservation": {
-        "place_id": 75,
-        "name": "규카츠 교토가츠규 폰토쵸 본점",
-        "required": "no",
-        "available": "no",
-        "method": "현장 방문",
-        "note": "폰토쵸 본점은 매장 운영 타베로그에 예약 불가로 안내되어 있습니다. 폰토쵸 시조오하시점과 구분하세요.",
-        "sources": [
-          {
-            "title": "매장 운영 타베로그 예약 안내",
-            "url": "https://tabelog.com/kyoto/A2601/A260301/26025193/"
-          },
-          {
-            "title": "공식 본점 확인",
-            "url": "https://gyukatsu-kyotokatsugyu.com/store/pontochohonten/"
           }
         ],
         "booking_url": null,
