@@ -14,7 +14,7 @@
     "yes": "가능",
     "no": "불가",
     "conditional": "조건부 가능",
-    "not_applicable": "좌석 없음",
+    "not_applicable": "필수 아님",
     "unknown": "미확인"
   },
   "restaurants": [
