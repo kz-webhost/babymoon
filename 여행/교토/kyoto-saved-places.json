@@ -3,8 +3,180 @@
   "source_url": "https://maps.app.goo.gl/opPvGLVVEqB8NUqQA",
   "checked_at": "2026-11-29",
   "reservation_checked_at": "2026-11-29",
-  "count": 72,
+  "count": 76,
   "places": [
+    {
+      "id": 73,
+      "name": "규카츠 교토가츠규 시조 가와라마치점",
+      "rating": 4.8,
+      "reviews": 9625,
+      "type": "일식당 및 일정식집",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B7%9C%EC%B9%B4%EC%B8%A0+%EA%B5%90%ED%86%A0%EA%B0%80%EC%B8%A0%EA%B7%9C+%EC%8B%9C%EC%A1%B0+%EA%B0%80%EC%99%80%EB%9D%BC%EB%A7%88%EC%B9%98%EC%A0%90+%E4%BA%AC%E9%83%BD",
+      "photos": [
+        {
+          "src": "kyoto-place-photos/73-1.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBSFfx97Pj41tCFp599JhkQD7A5-19gBwz3IqvhW9n2Dib0mzg8dQoV-n8ozKBCZQPr2bzfffDPLA7lwdF1frn--S7bnX-Gew_kJPKNElb8MOyRgyeF8yGyTPQvJk3uusHPLmr9g=w408-h326-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=12765145044625322259",
+          "kind": "장소 사진"
+        },
+        {
+          "src": "kyoto-place-photos/73-2.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLwxX0uX6KT8tVMLH806CBcZucSw9P57FuzGByRsJ__7oYzTrO01SWwFYYqROS9C0sSd84RCWhqlYs5vPgoRpnJOXIAd1JG5DPweE5Q2UacaSCbVRrH2GLUjuhMM4CgGCqLHllBxy74MY=w140-h186-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=12765145044625322259",
+          "kind": "장소 사진"
+        }
+      ],
+      "reservation": {
+        "place_id": 73,
+        "name": "규카츠 교토가츠규 시조 가와라마치점",
+        "required": "no",
+        "available": "no",
+        "method": "현장 방문",
+        "note": "시조 가와라마치점은 타베로그에 예약 불가로 안내되어 있습니다. 산조 가와라마치점과 다른 지점입니다.",
+        "sources": [
+          {
+            "title": "타베로그 지점 예약 안내",
+            "url": "https://tabelog.com/kyoto/A2601/A260201/26041126/"
+          },
+          {
+            "title": "공식 지점 확인",
+            "url": "https://gyukatsu-kyotokatsugyu.com/store/shijo-kawaramachi"
+          }
+        ],
+        "booking_url": null,
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "id": 74,
+      "name": "규카츠 모토무라 교토 포르타점",
+      "rating": 4.9,
+      "reviews": 4893,
+      "type": "돈까스 전문식당",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B7%9C%EC%B9%B4%EC%B8%A0+%EB%AA%A8%ED%86%A0%EB%AC%B4%EB%9D%BC+%EA%B5%90%ED%86%A0+%ED%8F%AC%EB%A5%B4%ED%83%80%EC%A0%90+%E4%BA%AC%E9%83%BD",
+      "photos": [
+        {
+          "src": "kyoto-place-photos/74-1.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDi-Jvq62NdzBq3kp1R0e-MzN0GT3N78QcavwEfM5V2VkJPlCXtZ8Eetu2t-HKv2FsOsrkcV_ij4wKv4n0KFQTviHq3GnOv2FCJfE1Kh2McGn3iOyJ2ySn7051LFhlrBOYzWCxdN8JVwxD=w408-h543-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=14584052626370399588",
+          "kind": "장소 사진"
+        },
+        {
+          "src": "kyoto-place-photos/74-2.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBbVo12flWrDmtNn0jf_4D25cTslBV140Ml8senFWJ6tVryBq_IgSIOGH4oaNPobTgVpjMbkyE2bOltvjv4GRDz-MIGBtiyYAq8R2-0Ua8JfIWhRN7S61mAdISUwZ5aVrRPeROJ4J2cWXT=w159-h120-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=14584052626370399588",
+          "kind": "장소 사진"
+        }
+      ],
+      "reservation": {
+        "place_id": 74,
+        "name": "규카츠 모토무라 교토 포르타점",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "전화 문의",
+        "note": "교토 포르타점은 매장 운영 타베로그에서 예약 가능으로 안내됩니다. 필수라는 명시는 없으며, 예약 방법·방문일 조건은 매장(075-366-5481)에 문의하세요.",
+        "sources": [
+          {
+            "title": "매장 운영 타베로그 예약 안내",
+            "url": "https://tabelog.com/kyoto/A2601/A260101/26045392/"
+          },
+          {
+            "title": "공식 포르타점 안내",
+            "url": "https://www.gyukatsu-motomura.com/store/KyotoPorta"
+          }
+        ],
+        "booking_url": null,
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "id": 75,
+      "name": "규카츠 교토가츠규 폰토쵸 본점",
+      "rating": 4.8,
+      "reviews": 12301,
+      "type": "일식당 및 일정식집",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B7%9C%EC%B9%B4%EC%B8%A0+%EA%B5%90%ED%86%A0%EA%B0%80%EC%B8%A0%EA%B7%9C+%ED%8F%B0%ED%86%A0%EC%B5%B8+%EB%B3%B8%EC%A0%90+%E4%BA%AC%E9%83%BD",
+      "photos": [
+        {
+          "src": "kyoto-place-photos/75-1.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4tCvJbddP3iYVZGDfGL78wPk7ltAidYH0k1ibvESiCh3IrnVsFRQp-2gwfu4eKeZpGH78-rh0v1xGbDIP2HU7QTXXz_RkvRvIsi5wJeVs9Ure0hsf5FAFH4Spl6Zw0DEIY0BSnw=w408-h270-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5588240214050569350",
+          "kind": "장소 사진"
+        },
+        {
+          "src": "kyoto-place-photos/75-2.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcv586uTksd5zpaEuC_d7r2qpAxdJkRcG-U54RKFxmtrpzhfB-kaUZ_rNRluqZjZZGK4Rp3254bX5MFr12jsq5b3Wqw17Mi44Xr5bMljHxDV-NckVXcSDS3DG-GD-B6JqzH56nRhDHeQx0=w140-h248-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5588240214050569350",
+          "kind": "장소 사진"
+        }
+      ],
+      "reservation": {
+        "place_id": 75,
+        "name": "규카츠 교토가츠규 폰토쵸 본점",
+        "required": "no",
+        "available": "no",
+        "method": "현장 방문",
+        "note": "폰토쵸 본점은 매장 운영 타베로그에 예약 불가로 안내되어 있습니다. 폰토쵸 시조오하시점과 구분하세요.",
+        "sources": [
+          {
+            "title": "매장 운영 타베로그 예약 안내",
+            "url": "https://tabelog.com/kyoto/A2601/A260301/26025193/"
+          },
+          {
+            "title": "공식 본점 확인",
+            "url": "https://gyukatsu-kyotokatsugyu.com/store/pontochohonten/"
+          }
+        ],
+        "booking_url": null,
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "id": 76,
+      "name": "교토 규카츠 모토무라 산조 가와라마치점",
+      "rating": 4.9,
+      "reviews": 4645,
+      "type": "고기 요리 전문점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B5%90%ED%86%A0+%EA%B7%9C%EC%B9%B4%EC%B8%A0+%EB%AA%A8%ED%86%A0%EB%AC%B4%EB%9D%BC+%EC%82%B0%EC%A1%B0+%EA%B0%80%EC%99%80%EB%9D%BC%EB%A7%88%EC%B9%98%EC%A0%90+%E4%BA%AC%E9%83%BD",
+      "photos": [
+        {
+          "src": "kyoto-place-photos/76-1.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMCdpZDxNRM3JDefCjX9u9zy03HDfkDY-cs9ZcS-570w1W0_zUZtFYh6fMlmc5EhTIgmPEb0ioJgAd5QoLc70X6klD-sOdhPhdXzjQtjRJPaVKPEjQm0gcaUB-_4pQwJI2DyA=w426-h240-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=17235762352346297654",
+          "kind": "장소 사진"
+        },
+        {
+          "src": "kyoto-place-photos/76-2.jpg",
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKOuHnjUWRdF5nsEsmsypufDQrkVXNB7VgSlxjgL4YqS1CU_HBkfsgSCUriYFvR9KDV88SLmUaQa4Nqcpun45vEIUzueIM4CkfBjSWwOFoLjF0CL9TZ5lkSeeopAbSvF6cU6pdq2iCdSQ=w360-h270-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=17235762352346297654",
+          "kind": "장소 사진"
+        }
+      ],
+      "reservation": {
+        "place_id": 76,
+        "name": "교토 규카츠 모토무라 산조 가와라마치점",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "온라인(TableCheck)",
+        "note": "성인 2명 이상 온라인 예약 가능. 일반 예약은 전화로 받지 않습니다(15명 이상 단체는 전화 문의). 예약 좌석 이용은 60분이며 전날 취소 50%, 당일 취소 100% 규정이 있습니다. 예약 필수라는 명시는 확인되지 않았습니다.",
+        "sources": [
+          {
+            "title": "매장 운영 TableCheck 예약 조건",
+            "url": "https://www.tablecheck.com/en/shops/gyukatsu-motomura-kyotosanjokawaramachi/reserve"
+          },
+          {
+            "title": "공식 지점 안내",
+            "url": "https://www.gyukatsu-motomura.com/store/Kyoto-Sanjo_Kawaramachi"
+          }
+        ],
+        "booking_url": "https://www.tablecheck.com/en/shops/gyukatsu-motomura-kyotosanjokawaramachi/reserve",
+        "checked_at": "2026-11-29"
+      }
+    },
     {
       "id": 1,
       "name": "Tenyou Yamashina",

@@ -417,6 +417,86 @@
       ],
       "booking_url": "https://tabelog.com/kyoto/A2601/A260201/26043706/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 73,
+      "name": "규카츠 교토가츠규 시조 가와라마치점",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "시조 가와라마치점은 타베로그에 예약 불가로 안내되어 있습니다. 산조 가와라마치점과 다른 지점입니다.",
+      "sources": [
+        {
+          "title": "타베로그 지점 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260201/26041126/"
+        },
+        {
+          "title": "공식 지점 확인",
+          "url": "https://gyukatsu-kyotokatsugyu.com/store/shijo-kawaramachi"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 74,
+      "name": "규카츠 모토무라 교토 포르타점",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "전화 문의",
+      "note": "교토 포르타점은 매장 운영 타베로그에서 예약 가능으로 안내됩니다. 필수라는 명시는 없으며, 예약 방법·방문일 조건은 매장(075-366-5481)에 문의하세요.",
+      "sources": [
+        {
+          "title": "매장 운영 타베로그 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260101/26045392/"
+        },
+        {
+          "title": "공식 포르타점 안내",
+          "url": "https://www.gyukatsu-motomura.com/store/KyotoPorta"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 75,
+      "name": "규카츠 교토가츠규 폰토쵸 본점",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "폰토쵸 본점은 매장 운영 타베로그에 예약 불가로 안내되어 있습니다. 폰토쵸 시조오하시점과 구분하세요.",
+      "sources": [
+        {
+          "title": "매장 운영 타베로그 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260301/26025193/"
+        },
+        {
+          "title": "공식 본점 확인",
+          "url": "https://gyukatsu-kyotokatsugyu.com/store/pontochohonten/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 76,
+      "name": "교토 규카츠 모토무라 산조 가와라마치점",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)",
+      "note": "성인 2명 이상 온라인 예약 가능. 일반 예약은 전화로 받지 않습니다(15명 이상 단체는 전화 문의). 예약 좌석 이용은 60분이며 전날 취소 50%, 당일 취소 100% 규정이 있습니다. 예약 필수라는 명시는 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "매장 운영 TableCheck 예약 조건",
+          "url": "https://www.tablecheck.com/en/shops/gyukatsu-motomura-kyotosanjokawaramachi/reserve"
+        },
+        {
+          "title": "공식 지점 안내",
+          "url": "https://www.gyukatsu-motomura.com/store/Kyoto-Sanjo_Kawaramachi"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/en/shops/gyukatsu-motomura-kyotosanjokawaramachi/reserve",
+      "checked_at": "2026-11-29"
     }
   ]
 }
