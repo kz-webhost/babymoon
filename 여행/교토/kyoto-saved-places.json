@@ -1,0 +1,656 @@
+{
+  "title": "2026 Kyoto, Japan",
+  "source_url": "https://maps.app.goo.gl/opPvGLVVEqB8NUqQA",
+  "checked_at": "2026-11-29",
+  "count": 72,
+  "places": [
+    {
+      "id": 1,
+      "name": "Tenyou Yamashina",
+      "rating": 4.6,
+      "reviews": 2340,
+      "type": "야키니쿠 전문식당",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Tenyou+Yamashina+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 2,
+      "name": "도쿠라 교토 산조점",
+      "rating": 4.5,
+      "reviews": 2267,
+      "type": "일본식 서양 음식점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%8F%84%EC%BF%A0%EB%9D%BC+%EA%B5%90%ED%86%A0+%EC%82%B0%EC%A1%B0%EC%A0%90+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 3,
+      "name": "스시 이시마츠",
+      "rating": 4.9,
+      "reviews": 951,
+      "type": "스시/초밥집",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%8A%A4%EC%8B%9C+%EC%9D%B4%EC%8B%9C%EB%A7%88%EC%B8%A0+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 4,
+      "name": "후지나미",
+      "rating": 4.4,
+      "reviews": 531,
+      "type": "일본 디저트 전문 음식점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%ED%9B%84%EC%A7%80%EB%82%98%EB%AF%B8+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 5,
+      "name": "Kyoraku Yakiniku Yabu",
+      "rating": 4.7,
+      "reviews": 1865,
+      "type": "야키니쿠 전문식당",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Kyoraku+Yakiniku+Yabu+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 6,
+      "name": "minä perhonen Kyoto",
+      "rating": 4.2,
+      "reviews": 221,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=min%C3%A4+perhonen+Kyoto+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 7,
+      "name": "Futabakagu",
+      "rating": 4.8,
+      "reviews": 23,
+      "type": "생활용품점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Futabakagu+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 8,
+      "name": "Tsujikura",
+      "rating": 5.0,
+      "reviews": 1153,
+      "type": "수공예",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Tsujikura+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 9,
+      "name": "앙제 가와라마치",
+      "rating": 4.4,
+      "reviews": 329,
+      "type": "잡화점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%95%99%EC%A0%9C+%EA%B0%80%EC%99%80%EB%9D%BC%EB%A7%88%EC%B9%98+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 10,
+      "name": "PLEATS PLEASE ISSEY MIYAKE",
+      "rating": 4.0,
+      "reviews": 9,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=PLEATS+PLEASE+ISSEY+MIYAKE+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 11,
+      "name": "PLEATS PLEASE ISSEY MIYAKE TAKASHIMAYA KYOTO STORE",
+      "rating": 2.8,
+      "reviews": 15,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=PLEATS+PLEASE+ISSEY+MIYAKE+TAKASHIMAYA+KYOTO+STORE+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 12,
+      "name": "me ISSEY MIYAKE TAKASHIMAYA KYOTO STORE",
+      "rating": 3.0,
+      "reviews": 2,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=me+ISSEY+MIYAKE+TAKASHIMAYA+KYOTO+STORE+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 13,
+      "name": "웰더",
+      "rating": 4.2,
+      "reviews": 690,
+      "type": "제과점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%9B%B0%EB%8D%94+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 14,
+      "name": "칼디 커피 산조 카와라마치점",
+      "rating": 4.1,
+      "reviews": 303,
+      "type": "커피용품 판매점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%B9%BC%EB%94%94+%EC%BB%A4%ED%94%BC+%EC%82%B0%EC%A1%B0+%EC%B9%B4%EC%99%80%EB%9D%BC%EB%A7%88%EC%B9%98%EC%A0%90+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 15,
+      "name": "Kaldi coffee farm Zest Oike shop",
+      "rating": 3.9,
+      "reviews": 204,
+      "type": "커피용품 판매점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Kaldi+coffee+farm+Zest+Oike+shop+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 16,
+      "name": "F.I.L. KYOTO",
+      "rating": 4.4,
+      "reviews": 37,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=F.I.L.+KYOTO+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 17,
+      "name": "LE LABO 京都市指定 景観重要建造物・歴史的風致形成建造物",
+      "rating": 3.0,
+      "reviews": 30,
+      "type": "화장품 판매점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=LE+LABO+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%8C%87%E5%AE%9A+%E6%99%AF%E8%A6%B3%E9%87%8D%E8%A6%81%E5%BB%BA%E9%80%A0%E7%89%A9%E3%83%BB%E6%AD%B4%E5%8F%B2%E7%9A%84%E9%A2%A8%E8%87%B4%E5%BD%A2%E6%88%90%E5%BB%BA%E9%80%A0%E7%89%A9+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 18,
+      "name": "마루키 제빵소",
+      "rating": 4.5,
+      "reviews": 2518,
+      "type": "제과점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%A7%88%EB%A3%A8%ED%82%A4+%EC%A0%9C%EB%B9%B5%EC%86%8C+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 19,
+      "name": "스탠다드 프로덕츠 교토 시조도리점",
+      "rating": 4.3,
+      "reviews": 543,
+      "type": "잡화점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%8A%A4%ED%83%A0%EB%8B%A4%EB%93%9C+%ED%94%84%EB%A1%9C%EB%8D%95%EC%B8%A0+%EA%B5%90%ED%86%A0+%EC%8B%9C%EC%A1%B0%EB%8F%84%EB%A6%AC%EC%A0%90+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 20,
+      "name": "Arashiyama",
+      "rating": 4.5,
+      "reviews": 7834,
+      "type": "명승지",
+      "group": "관광·문화",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Arashiyama+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 21,
+      "name": "지쇼지",
+      "rating": 4.5,
+      "reviews": 18613,
+      "type": "불교사찰",
+      "group": "관광·문화",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%A7%80%EC%87%BC%EC%A7%80+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 22,
+      "name": "금각사",
+      "rating": 4.6,
+      "reviews": 72576,
+      "type": "불교사찰",
+      "group": "관광·문화",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B8%88%EA%B0%81%EC%82%AC+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 23,
+      "name": "스시젠 (지라시 스시)",
+      "rating": 4.7,
+      "reviews": 1083,
+      "type": "스시/초밥집",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%8A%A4%EC%8B%9C%EC%A0%A0+%28%EC%A7%80%EB%9D%BC%EC%8B%9C+%EC%8A%A4%EC%8B%9C%29+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 24,
+      "name": "JAPAN EDITION 京都",
+      "rating": 4.9,
+      "reviews": 93,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=JAPAN+EDITION+%E4%BA%AC%E9%83%BD+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 25,
+      "name": "Patagonia Kyoto",
+      "rating": 4.2,
+      "reviews": 378,
+      "type": "야외스포츠용품점",
+      "group": "아웃도어",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Patagonia+Kyoto+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 26,
+      "name": "ARC'TERYX Kyoto Brand Store",
+      "rating": 3.7,
+      "reviews": 83,
+      "type": "아웃도어 의류 및 장비 판매점",
+      "group": "아웃도어",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=ARC%27TERYX+Kyoto+Brand+Store+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 27,
+      "name": "Sea Bees",
+      "rating": 4.1,
+      "reviews": 214,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Sea+Bees+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 28,
+      "name": "Rogusu ZERO Yodobashikameramaruchimediakyototen 5",
+      "rating": 4.3,
+      "reviews": 67,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Rogusu+ZERO+Yodobashikameramaruchimediakyototen+5+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 29,
+      "name": "Harbs",
+      "rating": 4.0,
+      "reviews": 557,
+      "type": "카페",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Harbs+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 30,
+      "name": "T.T",
+      "rating": 4.7,
+      "reviews": 98,
+      "type": "미술관",
+      "group": "관광·문화",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=T.T+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 31,
+      "name": "무로마치 와쿠덴",
+      "rating": 4.6,
+      "reviews": 328,
+      "type": "가이세키 레스토랑",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%AC%B4%EB%A1%9C%EB%A7%88%EC%B9%98+%EC%99%80%EC%BF%A0%EB%8D%B4+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 32,
+      "name": "키야마",
+      "rating": 4.6,
+      "reviews": 393,
+      "type": "가이세키 레스토랑",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%ED%82%A4%EC%95%BC%EB%A7%88+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 33,
+      "name": "오가타",
+      "rating": 4.4,
+      "reviews": 187,
+      "type": "가이세키 레스토랑",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%98%A4%EA%B0%80%ED%83%80+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 34,
+      "name": "Dessert Café Chourakukan",
+      "rating": 4.5,
+      "reviews": 392,
+      "type": "카페",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Dessert+Caf%C3%A9+Chourakukan+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 35,
+      "name": "카네쇼 장어덮밥",
+      "rating": 4.1,
+      "reviews": 724,
+      "type": "민물장어 요리 전문식당",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%B9%B4%EB%84%A4%EC%87%BC+%EC%9E%A5%EC%96%B4%EB%8D%AE%EB%B0%A5+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 36,
+      "name": "슈텐 니시카와",
+      "rating": 4.6,
+      "reviews": 316,
+      "type": "이자카야",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%8A%88%ED%85%90+%EB%8B%88%EC%8B%9C%EC%B9%B4%EC%99%80+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 37,
+      "name": "Toraya Kyoto Ichijo Store",
+      "rating": 4.6,
+      "reviews": 1504,
+      "type": "카페",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Toraya+Kyoto+Ichijo+Store+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 38,
+      "name": "하시타테",
+      "rating": 4.2,
+      "reviews": 720,
+      "type": "일본 음식점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%ED%95%98%EC%8B%9C%ED%83%80%ED%85%8C+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 39,
+      "name": "Wife & Husband",
+      "rating": 4.4,
+      "reviews": 565,
+      "type": "커피숍/커피 전문점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Wife+%26+Husband+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 40,
+      "name": "オフィシーヌ・ユニヴェルセル・ビュリー京都 OFFICINE UNIVERSELLE BULY KYOTO",
+      "rating": 4.4,
+      "reviews": 96,
+      "type": "화장품 판매점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B7%E3%83%BC%E3%83%8C%E3%83%BB%E3%83%A6%E3%83%8B%E3%83%B4%E3%82%A7%E3%83%AB%E3%82%BB%E3%83%AB%E3%83%BB%E3%83%93%E3%83%A5%E3%83%AA%E3%83%BC%E4%BA%AC%E9%83%BD+OFFICINE+UNIVERSELLE+BULY+KYOTO+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 41,
+      "name": "BEAMS KYOTO",
+      "rating": 3.0,
+      "reviews": 208,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=BEAMS+KYOTO+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 42,
+      "name": "BEAMS JAPAN KYOTO",
+      "rating": 4.7,
+      "reviews": 406,
+      "type": "잡화점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=BEAMS+JAPAN+KYOTO+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 43,
+      "name": "Real Mccoy's Kyoto",
+      "rating": 4.7,
+      "reviews": 48,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Real+Mccoy%27s+Kyoto+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 44,
+      "name": "스시사카바 사시스 교토 요도바시점",
+      "rating": 4.2,
+      "reviews": 877,
+      "type": "스시/초밥집",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%8A%A4%EC%8B%9C%EC%82%AC%EC%B9%B4%EB%B0%94+%EC%82%AC%EC%8B%9C%EC%8A%A4+%EA%B5%90%ED%86%A0+%EC%9A%94%EB%8F%84%EB%B0%94%EC%8B%9C%EC%A0%90+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 45,
+      "name": "Inoda Coffee - Sanjo Shop",
+      "rating": 4.4,
+      "reviews": 413,
+      "type": "커피숍/커피 전문점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Inoda+Coffee+-+Sanjo+Shop+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 46,
+      "name": "이노다 커피 본점",
+      "rating": 4.3,
+      "reviews": 5596,
+      "type": "커피숍/커피 전문점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EB%85%B8%EB%8B%A4+%EC%BB%A4%ED%94%BC+%EB%B3%B8%EC%A0%90+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 47,
+      "name": "백원 스시 스탠드 에니시",
+      "rating": 4.3,
+      "reviews": 384,
+      "type": "스시/초밥집",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%B0%B1%EC%9B%90+%EC%8A%A4%EC%8B%9C+%EC%8A%A4%ED%83%A0%EB%93%9C+%EC%97%90%EB%8B%88%EC%8B%9C+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 48,
+      "name": "nest Robe Kyoto",
+      "rating": 4.6,
+      "reviews": 48,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=nest+Robe+Kyoto+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 49,
+      "name": "45R Kyoto",
+      "rating": 4.6,
+      "reviews": 72,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=45R+Kyoto+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 50,
+      "name": "THE NORTH FACE Fujii Daimaru Store",
+      "rating": 4.4,
+      "reviews": 88,
+      "type": "아웃도어 의류 및 장비 판매점",
+      "group": "아웃도어",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=THE+NORTH+FACE+Fujii+Daimaru+Store+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 51,
+      "name": "더 게이트 호텔 교토 다카세가와 바이 훌릭",
+      "rating": 4.5,
+      "reviews": 1192,
+      "type": "5성급 호텔",
+      "group": "숙소",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%8D%94+%EA%B2%8C%EC%9D%B4%ED%8A%B8+%ED%98%B8%ED%85%94+%EA%B5%90%ED%86%A0+%EB%8B%A4%EC%B9%B4%EC%84%B8%EA%B0%80%EC%99%80+%EB%B0%94%EC%9D%B4+%ED%9B%8C%EB%A6%AD+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 52,
+      "name": "The North Face Kyoto Store",
+      "rating": 4.1,
+      "reviews": 323,
+      "type": "아웃도어 의류 및 장비 판매점",
+      "group": "아웃도어",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=The+North+Face+Kyoto+Store+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 53,
+      "name": "THE NORTH FACE Standard Kyoto Store",
+      "rating": 4.2,
+      "reviews": 149,
+      "type": "아웃도어 의류 및 장비 판매점",
+      "group": "아웃도어",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=THE+NORTH+FACE+Standard+Kyoto+Store+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 54,
+      "name": "ORDINARY FITS KYOTO",
+      "rating": 4.2,
+      "reviews": 17,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=ORDINARY+FITS+KYOTO+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 55,
+      "name": "몽벨 교토점",
+      "rating": 3.9,
+      "reviews": 646,
+      "type": "야외스포츠용품점",
+      "group": "아웃도어",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%AA%BD%EB%B2%A8+%EA%B5%90%ED%86%A0%EC%A0%90+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 56,
+      "name": "Mont-bell Kyoto Station Store",
+      "rating": 4.0,
+      "reviews": 766,
+      "type": "야외스포츠용품점",
+      "group": "아웃도어",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Mont-bell+Kyoto+Station+Store+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 57,
+      "name": "Oakley",
+      "rating": 4.2,
+      "reviews": 58,
+      "type": "선글라스 판매점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Oakley+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 58,
+      "name": "Graphpaper kyoto",
+      "rating": 4.5,
+      "reviews": 95,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Graphpaper+kyoto+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 59,
+      "name": "이세이 미야케 교토",
+      "rating": 4.0,
+      "reviews": 222,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EC%84%B8%EC%9D%B4+%EB%AF%B8%EC%95%BC%EC%BC%80+%EA%B5%90%ED%86%A0+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 60,
+      "name": "Stüssy Kyoto Chapter",
+      "rating": 4.5,
+      "reviews": 182,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=St%C3%BCssy+Kyoto+Chapter+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 61,
+      "name": "휴먼 메이드 1928",
+      "rating": null,
+      "reviews": null,
+      "type": "상세 정보 미표시",
+      "group": "확인 필요",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%ED%9C%B4%EB%A8%BC+%EB%A9%94%EC%9D%B4%EB%93%9C+1928+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 62,
+      "name": "STUDIOUS 京都三条店",
+      "rating": 4.8,
+      "reviews": 150,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=STUDIOUS+%E4%BA%AC%E9%83%BD%E4%B8%89%E6%9D%A1%E5%BA%97+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 63,
+      "name": "APFR KYOTO",
+      "rating": 4.6,
+      "reviews": 83,
+      "type": "가향 향수 및 아로마 공급업체",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=APFR+KYOTO+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 64,
+      "name": "BAL",
+      "rating": 4.1,
+      "reviews": 2954,
+      "type": "쇼핑몰",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=BAL+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 65,
+      "name": "BARD",
+      "rating": 3.8,
+      "reviews": 40,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=BARD+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 66,
+      "name": "Goldwin Kyoto（ゴールドウイン キョウト）",
+      "rating": 5.0,
+      "reviews": 133,
+      "type": "아웃도어 의류 및 장비 판매점",
+      "group": "아웃도어",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Goldwin+Kyoto%EF%BC%88%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%82%A6%E3%82%A4%E3%83%B3+%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%88%EF%BC%89+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 67,
+      "name": "Bshop",
+      "rating": 3.9,
+      "reviews": 31,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Bshop+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 68,
+      "name": "캐피탈 교토",
+      "rating": 4.0,
+      "reviews": 232,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%BA%90%ED%94%BC%ED%83%88+%EA%B5%90%ED%86%A0+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 69,
+      "name": "LOFTMANCOOP KYOTO",
+      "rating": 3.9,
+      "reviews": 110,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=LOFTMANCOOP+KYOTO+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 70,
+      "name": "로프트맨 B.D.",
+      "rating": 3.2,
+      "reviews": 38,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%A1%9C%ED%94%84%ED%8A%B8%EB%A7%A8+B.D.+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 71,
+      "name": "PORTER CLASSIC KYOTO",
+      "rating": 4.4,
+      "reviews": 32,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=PORTER+CLASSIC+KYOTO+%E4%BA%AC%E9%83%BD"
+    },
+    {
+      "id": 72,
+      "name": "nanamica 京都店",
+      "rating": 4.8,
+      "reviews": 60,
+      "type": "의류점",
+      "group": "패션",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=nanamica+%E4%BA%AC%E9%83%BD%E5%BA%97+%E4%BA%AC%E9%83%BD"
+    }
+  ]
+}
