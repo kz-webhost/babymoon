@@ -4,6 +4,112 @@
   "checked_at": "2026-11-29",
   "reservation_checked_at": "2026-11-29",
   "count": 76,
+  "map_landmarks": {
+    "home_place_id": 51,
+    "home_label": "내 숙소 · 더 게이트",
+    "home_official_url": "https://www.gate-hotel.jp/kyoto/access.html",
+    "stations": [
+      {
+        "id": "kyoto",
+        "name": "교토역",
+        "japanese_name": "京都駅",
+        "lat": 34.98555556,
+        "lng": 135.75861111,
+        "source_url": "https://en.wikipedia.org/wiki/Ky%C5%8Dto_Station",
+        "google_url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E9%A7%85+%E4%BA%AC%E9%83%BD",
+        "always_label": true,
+        "checked_at": "2026-11-29"
+      },
+      {
+        "id": "kawaramachi",
+        "name": "교토가와라마치역",
+        "japanese_name": "京都河原町駅",
+        "lat": 35.00375,
+        "lng": 135.76930556,
+        "source_url": "https://en.wikipedia.org/wiki/Kyoto-kawaramachi_Station",
+        "google_url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E6%B2%B3%E5%8E%9F%E7%94%BA%E9%A7%85+%E4%BA%AC%E9%83%BD",
+        "always_label": false,
+        "checked_at": "2026-11-29"
+      },
+      {
+        "id": "gion-shijo",
+        "name": "기온시조역",
+        "japanese_name": "祇園四条駅",
+        "lat": 35.00380556,
+        "lng": 135.77202778,
+        "source_url": "https://en.wikipedia.org/wiki/Gion-Shij%C5%8D_Station",
+        "google_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%87%E5%9C%92%E5%9B%9B%E6%9D%A1%E9%A7%85+%E4%BA%AC%E9%83%BD",
+        "always_label": false,
+        "checked_at": "2026-11-29"
+      },
+      {
+        "id": "sanjo",
+        "name": "산조역",
+        "japanese_name": "三条駅",
+        "lat": 35.00916667,
+        "lng": 135.77222222,
+        "source_url": "https://en.wikipedia.org/wiki/Sanj%C5%8D_Station_%28Kyoto%29",
+        "google_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E6%9D%A1%E9%A7%85+%E4%BA%AC%E9%83%BD",
+        "always_label": false,
+        "checked_at": "2026-11-29"
+      },
+      {
+        "id": "shijo",
+        "name": "시조역",
+        "japanese_name": "四条駅",
+        "lat": 35.0025,
+        "lng": 135.75972222,
+        "source_url": "https://en.wikipedia.org/wiki/Shij%C5%8D_Station",
+        "google_url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9B%E6%9D%A1%E9%A7%85+%E4%BA%AC%E9%83%BD",
+        "always_label": false,
+        "checked_at": "2026-11-29"
+      },
+      {
+        "id": "karasuma-oike",
+        "name": "가라스마오이케역",
+        "japanese_name": "烏丸御池駅",
+        "lat": 35.0104,
+        "lng": 135.7598,
+        "source_url": "https://en.wikipedia.org/wiki/Karasuma_Oike_Station",
+        "google_url": "https://www.google.com/maps/search/?api=1&query=%E7%83%8F%E4%B8%B8%E5%BE%A1%E6%B1%A0%E9%A7%85+%E4%BA%AC%E9%83%BD",
+        "always_label": false,
+        "checked_at": "2026-11-29"
+      },
+      {
+        "id": "shiyakusho",
+        "name": "교토시야쿠쇼마에역",
+        "japanese_name": "京都市役所前駅",
+        "lat": 35.01111111,
+        "lng": 135.76888889,
+        "source_url": "https://en.wikipedia.org/wiki/Kyoto_Shiyakusho-mae_Station",
+        "google_url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E5%B8%82%E5%BD%B9%E6%89%80%E5%89%8D%E9%A7%85+%E4%BA%AC%E9%83%BD",
+        "always_label": false,
+        "checked_at": "2026-11-29"
+      },
+      {
+        "id": "saga-arashiyama",
+        "name": "사가아라시야마역",
+        "japanese_name": "嵯峨嵐山駅",
+        "lat": 35.01874167,
+        "lng": 135.68130833,
+        "source_url": "https://en.wikipedia.org/wiki/Saga-Arashiyama_Station",
+        "google_url": "https://www.google.com/maps/search/?api=1&query=%E5%B5%AF%E5%B3%A8%E5%B5%90%E5%B1%B1%E9%A7%85+%E4%BA%AC%E9%83%BD",
+        "always_label": true,
+        "checked_at": "2026-11-29"
+      },
+      {
+        "id": "yamashina",
+        "name": "야마시나역",
+        "japanese_name": "山科駅",
+        "lat": 34.9922,
+        "lng": 135.8172,
+        "source_url": "https://en.wikipedia.org/wiki/Yamashina_Station",
+        "google_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E7%A7%91%E9%A7%85+%E4%BA%AC%E9%83%BD",
+        "always_label": true,
+        "checked_at": "2026-11-29"
+      }
+    ]
+  },
   "places": [
     {
       "id": 77,

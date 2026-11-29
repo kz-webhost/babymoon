@@ -9,10 +9,15 @@
   const toggle = document.getElementById('map-toggle');
   const fitButton = document.getElementById('map-fit');
   const favoriteButton = document.getElementById('map-favorite');
+  const homeButton = document.getElementById('map-home');
   const empty = document.getElementById('map-empty');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let map, clusters, favorites;
+  let map, clusters, favorites, fixed;
   const records = new Map(payload.places.map(place => [String(place.id), place]));
+  const homeId = String(payload.landmarks.home_place_id);
+  const home = records.get(homeId);
+  const stations = payload.landmarks.stations;
+  const stationMarkers = [];
   const markers = new Map();
   let shownIds = [], lastSignature = null;
   const text = (tag, value, className) => {
@@ -25,6 +30,7 @@
     const box = document.createElement('div');
     box.className = 'place-map-popup';
     box.append(text('h3', place.name));
+    if (String(place.id) === homeId) box.append(text('p', '내 숙소 · 필터와 관계없이 고정 표시', 'popup-home'));
     if (place.preferred) box.append(text('p', '★ ' + place.preferred, 'popup-priority'));
     box.append(text('p', place.group + (place.menu ? ' / ' + place.menu : ''), 'popup-category'));
     if (place.rating) box.append(text('p', '★ ' + place.rating.toFixed(1), 'popup-rating'));
@@ -48,15 +54,24 @@
     googleLink.href = place.google_url;
     googleLink.target = '_blank';
     googleLink.rel = 'noopener noreferrer';
-    actions.append(listLink, googleLink);
+    if (String(place.id) !== homeId) actions.append(listLink);
+    actions.append(googleLink);
+    if (String(place.id) === homeId) {
+      const officialLink = text('a', '숙소 공식 안내');
+      officialLink.href = payload.landmarks.home_official_url;
+      officialLink.target = '_blank';
+      officialLink.rel = 'noopener noreferrer';
+      actions.append(officialLink);
+    }
     box.append(actions);
     return box;
   }
   function fitResults() {
-    if (!map || !shownIds.length || content.hidden) return;
+    if (!map || content.hidden) return;
     map.invalidateSize({pan: false});
-    const bounds = L.latLngBounds(shownIds.map(id => [records.get(id).lat, records.get(id).lng]));
-    map.fitBounds(bounds, {padding: [38, 38], maxZoom: shownIds.length === 1 ? 17 : 16, animate: false});
+    const points = shownIds.map(id => [records.get(id).lat, records.get(id).lng]);
+    points.push([home.lat, home.lng], ...stations.map(station => [station.lat, station.lng]));
+    map.fitBounds(L.latLngBounds(points), {padding: [48, 70], maxZoom: 16, animate: false});
   }
   function expand() {
     content.hidden = false;
@@ -66,11 +81,11 @@
   }
   function focusPlace(id) {
     id = String(id);
-    if (!map || !shownIds.includes(id)) return;
+    if (!map || (!shownIds.includes(id) && id !== homeId)) return;
     expand();
     document.getElementById('map-section').scrollIntoView({block: 'start', behavior: reduced ? 'auto' : 'smooth'});
     const marker = markers.get(id);
-    if (records.get(id).preferred) {
+    if (records.get(id).preferred || id === homeId) {
       map.setView(marker.getLatLng(), 18, {animate: false});
       marker.openPopup();
     } else {
@@ -88,12 +103,38 @@
     tiles.on('tileload', () => { tileFailures = 0; document.getElementById('map-tile-note').hidden = true; });
     clusters = new L.MarkerClusterGroup({maxClusterRadius: 42, showCoverageOnHover: false, removeOutsideVisibleBounds: false, animate: false, clusterLabel: cluster => '가까운 장소 ' + cluster.getChildCount() + '곳, 확대해서 보기', iconCreateFunction: cluster => L.divIcon({className: 'place-cluster', html: '<span data-cluster-count="' + cluster.getChildCount() + '">' + cluster.getChildCount() + '</span>', iconSize: [40, 40], iconAnchor: [20, 20]})}).addTo(map);
     favorites = L.featureGroup().addTo(map);
+    fixed = L.featureGroup().addTo(map);
     for (const place of payload.places) {
       const group = payload.groups[place.group];
-      const icon = L.divIcon({className: 'place-pin' + (place.preferred ? ' preferred-pin' : ''), html: '<span style="--pin-color:' + group.color + '" data-marker-id="' + place.id + '">' + (place.preferred ? '★' : group.symbol) + '</span>', iconSize: [32, 32], iconAnchor: [16, place.preferred ? 58 : 16], popupAnchor: [0, place.preferred ? -56 : -14]});
+      const isHome = String(place.id) === homeId;
+      const icon = isHome ? L.divIcon({className: 'home-anchor', html: '<span class="home-dot" data-home-id="' + place.id + '">숙</span><span class="home-label">내 숙소 · 더 게이트</span>', iconSize: [154, 34], iconAnchor: [17, -29], popupAnchor: [0, 24]}) : L.divIcon({className: 'place-pin' + (place.preferred ? ' preferred-pin' : ''), html: '<span style="--pin-color:' + group.color + '" data-marker-id="' + place.id + '">' + (place.preferred ? '★' : group.symbol) + '</span>', iconSize: [32, 32], iconAnchor: [16, place.preferred ? 58 : 16], popupAnchor: [0, place.preferred ? -56 : -14]});
       const marker = L.marker([place.lat, place.lng], {icon, keyboard: true, title: place.name, alt: place.name, zIndexOffset: place.preferred ? 1000 : 0}).bindPopup(popup(place), {maxWidth: 290, minWidth: 210, autoPanPadding: [24, 24]}).bindTooltip(place.name, {direction: 'top', offset: [0, place.preferred ? -58 : -16]});
       markers.set(String(place.id), marker);
+      if (isHome) {marker.setZIndexOffset(2000); fixed.addLayer(marker);}
     }
+    for (const station of stations) {
+      const icon = L.divIcon({className: 'station-anchor', html: '<span data-station-id="' + station.id + '">역</span>', iconSize: [24, 24], iconAnchor: [12, 12], popupAnchor: [0, -10]});
+      const box = document.createElement('div');
+      box.className = 'place-map-popup';
+      box.append(text('h3', station.name), text('p', station.japanese_name), text('p', '주요 역 · 필터와 관계없이 고정 표시', 'popup-category'));
+      const link = text('a', 'Google 지도에서 역 보기');
+      link.href = station.google_url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      box.append(link);
+      const marker = L.marker([station.lat, station.lng], {icon, title: station.name, alt: station.name, keyboard: true, zIndexOffset: 1500}).bindPopup(box, {maxWidth: 270, autoPanPadding: [24, 24]}).addTo(fixed);
+      stationMarkers.push({marker, station});
+    }
+    let labelZoom = null;
+    const updateStationLabels = () => {
+      const detail = map.getZoom() >= 14;
+      if (detail === labelZoom) return;
+      labelZoom = detail;
+      stationMarkers.forEach(({marker, station}) => {
+        marker.unbindTooltip();
+        marker.bindTooltip(station.name, {permanent: detail || station.always_label, direction: station.id === 'yamashina' ? 'left' : 'right', offset: station.id === 'yamashina' ? [-10, 0] : [10, 0], className: 'station-label'});
+      });
+    };
+    map.on('zoomend', updateStationLabels);
+    updateStationLabels();
     window.KyotoPlaceMap = {
       setVisible(ids) {
         ids = ids.map(String).filter(id => records.has(id)).sort((a, b) => Number(a) - Number(b));
@@ -106,14 +147,15 @@
         favorites.clearLayers();
         const normal = [];
         for (const id of ids) {
+          if (id === homeId) continue;
           if (records.get(id).preferred) favorites.addLayer(markers.get(id));
           else normal.push(markers.get(id));
         }
         clusters.addLayers(normal);
-        status.textContent = '지도에 ' + ids.length + '곳 표시 / 전체 ' + records.size + '곳';
+        status.textContent = '필터 결과 ' + ids.length + '곳 / 전체 ' + records.size + '곳';
         root.dataset.placeCount = String(ids.length);
         empty.hidden = ids.length !== 0;
-        fitButton.disabled = ids.length === 0;
+        fitButton.disabled = false;
         favoriteButton.hidden = !ids.some(id => records.get(id).preferred);
         for (const [name] of Object.entries(payload.groups)) {
           const count = ids.filter(id => records.get(id).group === name).length;
@@ -126,6 +168,7 @@
       focusPlace
     };
     fitButton.addEventListener('click', () => {expand(); fitResults();});
+    homeButton.addEventListener('click', () => focusPlace(homeId));
     favoriteButton.addEventListener('click', () => focusPlace(payload.places.find(place => place.preferred).id));
     toggle.addEventListener('click', () => {
       if (content.hidden) {expand(); fitResults();}
@@ -136,6 +179,7 @@
     status.textContent = '지도를 불러오지 못했습니다. 장소별 Google 지도 링크를 이용해 주세요.';
     root.hidden = true;
     fitButton.disabled = true;
+    homeButton.disabled = true;
     favoriteButton.hidden = true;
     toggle.hidden = true;
     document.querySelectorAll('[data-map-place]').forEach(button => {button.hidden = true;});
