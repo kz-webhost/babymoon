@@ -110,6 +110,13 @@
       }
     ]
   },
+  "travel_basis": {
+    "origin_place_id": 51,
+    "source": "Google Maps 길찾기",
+    "checked_at": "2026-11-29",
+    "walk": "추천 도보 경로의 예상 시간",
+    "drive": "토요일 18:00(현지) 출발 시 추천 차량 경로의 통상 소요 범위. 택시 대기, 승하차, 주차 시간 제외"
+  },
   "places": [
     {
       "id": 77,
@@ -168,6 +175,13 @@
         "label": "규카츠",
         "source_url": "https://five-group.co.jp/contents/other-detail/20241101_gyukatsu",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 6,
+        "drive_minutes_min": 4,
+        "drive_minutes_max": 4,
+        "drive_distance_m": 500,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0080004,135.7673157/"
       }
     },
     {
@@ -224,6 +238,13 @@
         "label": "규카츠",
         "source_url": "https://gyukatsu-kyotokatsugyu.com/store/shijo-kawaramachi",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 4,
+        "drive_minutes_min": 2,
+        "drive_minutes_max": 2,
+        "drive_distance_m": 220,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0040482,135.7691441/"
       }
     },
     {
@@ -280,6 +301,13 @@
         "label": "규카츠",
         "source_url": "https://www.gyukatsu-motomura.com/store/KyotoPorta",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 37,
+        "drive_minutes_min": 8,
+        "drive_minutes_max": 24,
+        "drive_distance_m": 2700,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9868248,135.760214/"
       }
     },
     {
@@ -336,6 +364,13 @@
         "label": "규카츠",
         "source_url": "https://www.gyukatsu-motomura.com/store/Kyoto-Sanjo_Kawaramachi",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 7,
+        "drive_minutes_min": 6,
+        "drive_minutes_max": 16,
+        "drive_distance_m": 1400,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0088415,135.7711361/"
       }
     },
     {
@@ -388,6 +423,13 @@
         "label": "야키니쿠",
         "source_url": "https://yoyaku.toreta.in/tenyou29",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 80,
+        "drive_minutes_min": 14,
+        "drive_minutes_max": 35,
+        "drive_distance_m": 5800,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9910185,135.8159741/"
       }
     },
     {
@@ -444,6 +486,13 @@
         "label": "함박스테이크",
         "source_url": "https://tokura-hamburg.com/shop.html",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 13,
+        "drive_minutes_min": 5,
+        "drive_minutes_max": 14,
+        "drive_distance_m": 1400,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0088237,135.7628537/"
       }
     },
     {
@@ -496,6 +545,13 @@
         "label": "스시·초밥",
         "source_url": "https://tabelog.com/kyoto/A2601/A260301/26007182/",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 53,
+        "drive_minutes_min": 10,
+        "drive_minutes_max": 24,
+        "drive_distance_m": 4200,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.022202,135.793441/"
       }
     },
     {
@@ -546,6 +602,13 @@
         ],
         "booking_url": null,
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 28,
+        "drive_minutes_min": 9,
+        "drive_minutes_max": 20,
+        "drive_distance_m": 2000,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9974565,135.7810277/"
       }
     },
     {
@@ -602,6 +665,13 @@
         "label": "야키니쿠",
         "source_url": "https://kyourakuyakiniku-yabu.owst.jp/",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 3,
+        "drive_minutes_min": 2,
+        "drive_minutes_max": 2,
+        "drive_distance_m": 210,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0051684,135.7703287/"
       }
     },
     {
@@ -858,6 +928,13 @@
         ],
         "booking_url": null,
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 8,
+        "drive_minutes_min": 7,
+        "drive_minutes_max": 16,
+        "drive_distance_m": 1700,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.007016,135.765877/"
       }
     },
     {
@@ -1024,6 +1101,13 @@
         ],
         "booking_url": null,
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 34,
+        "drive_minutes_min": 7,
+        "drive_minutes_max": 22,
+        "drive_distance_m": 2900,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9986932,135.7503047/"
       }
     },
     {
@@ -1196,6 +1280,13 @@
         "label": "스시·초밥",
         "source_url": "https://tabelog.com/kyoto/A2601/A260202/26001255/",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 21,
+        "drive_minutes_min": 6,
+        "drive_minutes_max": 18,
+        "drive_distance_m": 2000,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0086974,135.7569023/"
       }
     },
     {
@@ -1396,6 +1487,13 @@
         ],
         "booking_url": null,
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 15,
+        "drive_minutes_min": 8,
+        "drive_minutes_max": 20,
+        "drive_distance_m": 2300,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0043945,135.7613678/"
       }
     },
     {
@@ -1482,6 +1580,13 @@
         "label": "가이세키",
         "source_url": "https://www.wakuden.jp/ryotei/muromachi/",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 15,
+        "drive_minutes_min": 4,
+        "drive_minutes_max": 12,
+        "drive_distance_m": 1200,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0101604,135.7632845/"
       }
     },
     {
@@ -1534,6 +1639,13 @@
         "label": "가이세키",
         "source_url": "https://tabelog.com/kyoto/A2601/A260202/26029017/",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 23,
+        "drive_minutes_min": 6,
+        "drive_minutes_max": 16,
+        "drive_distance_m": 2100,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0157269,135.7629491/"
       }
     },
     {
@@ -1590,6 +1702,13 @@
         "label": "가이세키",
         "source_url": "https://omakase.in/r/og197967",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 22,
+        "drive_minutes_min": 7,
+        "drive_minutes_max": 20,
+        "drive_distance_m": 2200,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0031899,135.7560695/"
       }
     },
     {
@@ -1640,6 +1759,13 @@
         ],
         "booking_url": "https://www.tablecheck.com/ja/shops/chourakukan-dessert-cafe/reserve",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 20,
+        "drive_minutes_min": 6,
+        "drive_minutes_max": 14,
+        "drive_distance_m": 1400,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0030942,135.7802622/"
       }
     },
     {
@@ -1696,6 +1822,13 @@
         "label": "장어덮밥",
         "source_url": "https://guide.michelin.com/jp/ja/kyoto-region/kyoto/restaurant/kanesho",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 9,
+        "drive_minutes_min": 3,
+        "drive_minutes_max": 8,
+        "drive_distance_m": 650,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0046075,135.7727451/"
       }
     },
     {
@@ -1748,6 +1881,13 @@
         "label": "일식 안주",
         "source_url": "https://nishikawa-kawaramachigojo.owst.jp/menu",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 16,
+        "drive_minutes_min": 3,
+        "drive_minutes_max": 12,
+        "drive_distance_m": 1100,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9966883,135.7664949/"
       }
     },
     {
@@ -1794,6 +1934,13 @@
         ],
         "booking_url": null,
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 44,
+        "drive_minutes_min": 8,
+        "drive_minutes_max": 22,
+        "drive_distance_m": 3300,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0264421,135.7585158/"
       }
     },
     {
@@ -1846,6 +1993,13 @@
         "label": "덮밥·면",
         "source_url": "https://www.wakuden.jp/ryotei/hashitate/",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 42,
+        "drive_minutes_min": 10,
+        "drive_minutes_max": 35,
+        "drive_distance_m": 4100,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9850516,135.7581599/"
       }
     },
     {
@@ -1900,6 +2054,13 @@
         ],
         "booking_url": "https://www.tablecheck.com/ja/shops/wifeandhusband/reserve",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 63,
+        "drive_minutes_min": 10,
+        "drive_minutes_max": 24,
+        "drive_distance_m": 4500,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0433972,135.7617265/"
       }
     },
     {
@@ -2076,6 +2237,13 @@
         "label": "스시·초밥",
         "source_url": "https://joujou.co.jp/shop/sashisu_kyotoyodobashi/",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 36,
+        "drive_minutes_min": 8,
+        "drive_minutes_max": 24,
+        "drive_distance_m": 3000,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9882138,135.7590586/"
       }
     },
     {
@@ -2122,6 +2290,13 @@
         ],
         "booking_url": null,
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 12,
+        "drive_minutes_min": 5,
+        "drive_minutes_max": 14,
+        "drive_distance_m": 1400,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0085036,135.7635202/"
       }
     },
     {
@@ -2168,6 +2343,13 @@
         ],
         "booking_url": null,
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 12,
+        "drive_minutes_min": 5,
+        "drive_minutes_max": 14,
+        "drive_distance_m": 1500,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0081041,135.7631928/"
       }
     },
     {
@@ -2224,6 +2406,13 @@
         "label": "스시·초밥",
         "source_url": "https://tabelog.com/kyoto/A2601/A260201/26043706/",
         "checked_at": "2026-11-29"
+      },
+      "travel_from_home": {
+        "walk_minutes": 11,
+        "drive_minutes_min": 9,
+        "drive_minutes_max": 22,
+        "drive_distance_m": 2500,
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0056875,135.7625381/"
       }
     },
     {
