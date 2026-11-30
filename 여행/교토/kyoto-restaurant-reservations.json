@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-29",
-  "scope": "일반 식사·카페 좌석 예약 기준. 상품 주문·포장 예약은 별도.",
+  "checked_at": "2026-11-30",
+  "scope": "일반 식사·카페 좌석 예약 기준. 상품 주문·포장 예약은 별도. 각 항목의 checked_at이 실제 정책 확인일입니다.",
   "required_labels": {
     "yes": "필수",
     "no": "필수 아님",
@@ -18,6 +18,354 @@
     "unknown": "미확인"
   },
   "restaurants": [
+    {
+      "place_id": 80,
+      "name": "Renkon-Ya",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "전화",
+      "note": "공식 매장 페이지에서 전화 예약 창구를 안내합니다. 예약 필수 여부는 명시되지 않았습니다. Google 지도 매장 전화 075-221-1061.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://kcwm100.gorp.jp/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 82,
+      "name": "Dining 603",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "전화",
+      "note": "공식 Dining 603 안내에 식사 예약 전화 075-746-7906이 표시되어 있습니다. 아침·점심·저녁 중 예약을 받는 시간대와 예약 필수 여부는 전화로 확인하세요. Google 지도에 함께 나오는 숙박 예약은 식당 좌석 예약과 별개입니다.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://yurinsha.wixsite.com/english"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 85,
+      "name": "Badu",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)",
+      "note": "TableCheck에서 예약할 수 있습니다. 30분 이상 연락 없이 늦으면 취소될 수 있습니다. 호텔·여행사·가이드 등을 통한 대리 예약은 받지 않으므로 직접 예약해야 합니다. 매장 앞 택시 진입은 삼가고 인근 시시가타니 소방서 주변에서 하차 후 걸어가도록 안내합니다. 예약 필수 여부는 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://www.tablecheck.com/ja/badu/reserve"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/ja/badu/reserve",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 87,
+      "name": "ARCHI coffee and wine",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)",
+      "note": "TableCheck 좌석 예약 가능. 예약은 좌석 확보용이며 먼저 대기 중인 손님보다 빠른 안내를 보장하지 않습니다. 카페 좌석은 60분제, 15분 이상 늦으면 취소 처리될 수 있습니다. 예약 안내에는 1인 1음료, 카페 안내에는 6세 이상 1음료 또는 1음식 주문 조건이 기재되어 있습니다. 문의는 공식 인스타그램 DM으로 받습니다. 예약 필수 여부는 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://www.tablecheck.com/ja/archi-kyoto/reserve"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/ja/archi-kyoto/reserve",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 88,
+      "name": "sibasi",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "매장 문의",
+      "note": "공식 사이트에서 카페 좌석의 예약 가능 여부·필수 조건을 확인하지 못했습니다. 공식 연락처 info@sibasi.jp 또는 Google 지도 매장 전화 080-4189-3396으로 문의하세요. 전시·이벤트 예약과 카페 좌석 예약은 별개입니다.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://sibasi.jp/contact/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 89,
+      "name": "Sui.",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)·전화",
+      "note": "TableCheck 좌석 예약 가능. 연락 없이 20분 이상 늦으면 취소될 수 있습니다. 13명 이상은 매장에 직접 문의해야 하며, 어린이 동반 시 카운터는 이용할 수 없습니다. 기념일 디저트 메시지 플레이트는 4일 전까지 신청합니다. 문의 전화 050-1720-8301. 예약 필수 여부는 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://www.tablecheck.com/ja/sui/reserve"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/ja/sui/reserve",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 91,
+      "name": "카기젠 요시후사 시조본점",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "공식 FAQ에서 시조본점 찻집과 ZEN CAFE는 좌석 예약을 받지 않는다고 명시합니다. 유료 좌석 예약이 가능한 고다이지점과 다르므로 지점을 구분하세요. 과자 주문·보관 예약은 좌석 예약과 별개입니다.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://www.kagizen.co.jp/pages/faq"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 92,
+      "name": "무라카미 가이신도",
+      "required": "not_applicable",
+      "available": "not_applicable",
+      "method": "과자 매장 방문·문의",
+      "note": "공식 사이트에 인접 공사와 개장 공사로 카페가 휴업 중이며 2027년 봄 무렵 재개 예정이라고 안내합니다. 현재 카페 좌석 예약 대상으로 보지 않습니다. 과자 매장은 별도이며, 쿠키 등 상품 주문·수령 조건은 매장에 확인하세요. 075-231-1058.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://www.murakami-kaishindo.jp/cafe/cafe.html"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 94,
+      "name": "Kikushin coffee",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "전화 문의",
+      "note": "Google 지도에서 전화 075-525-5322는 확인했지만, 좌석 예약 가능 여부와 필수 조건을 확인할 공식 안내는 찾지 못했습니다. 예약 불가로 단정하지 않고 매장 문의 대상으로 표시합니다.",
+      "sources": [
+        {
+          "title": "Google 지도 매장 연락처",
+          "url": "https://www.google.com/maps?cid=11161987384663965436"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 95,
+      "name": "Farmoon",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "공식 인스타그램 문의",
+      "note": "Google 지도에 연결된 공식 인스타그램에서 영업·예약 조건 확인이 필요합니다. 일반 카페 방문과 별도 식사·행사의 예약 조건을 확인하지 못했으므로 예약 필수·가능 여부는 미확인입니다.",
+      "sources": [
+        {
+          "title": "공식 계정·예약 안내",
+          "url": "https://www.instagram.com/farmoon_kyoto/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 96,
+      "name": "Sonoba",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "공식 인스타그램 문의",
+      "note": "Google 지도에 연결된 공식 인스타그램은 확인했지만, 좌석 예약을 받는지와 예약 필수 여부는 확인하지 못했습니다. 방문 전 매장 공지를 확인하세요.",
+      "sources": [
+        {
+          "title": "공식 계정·예약 안내",
+          "url": "https://www.instagram.com/sonobanosoba/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 101,
+      "name": "Full House Kyoto",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "전화·공식 인스타그램 문의",
+      "note": "Google 지도에 전화 080-9741-7789와 공식 인스타그램이 안내되어 있습니다. 좌석 예약 가능 여부와 필수 조건을 확인할 공개 안내를 확보하지 못했으므로 매장에 문의하세요.",
+      "sources": [
+        {
+          "title": "공식 계정·예약 안내",
+          "url": "https://www.instagram.com/fullhousekyoto/"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 102,
+      "name": "Ito Okashi",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)만",
+      "note": "공식 예약 안내에서 전화 예약은 받지 않고 TableCheck로 예약해 달라고 명시합니다. 좌석은 50분제이며 예약 시각부터 입장합니다. 15분 이상 늦으면 취소될 수 있습니다. 어린이는 성인과 같은 식사를 먹을 수 있는 경우에 예약하도록 안내합니다. 방문 자체가 완전 예약제인지는 이 안내에 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://www.tablecheck.com/ja/kyoto-itookashi/reserve"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/ja/kyoto-itookashi/reserve",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 103,
+      "name": "祇園下河原 おりじん（Wine bar Origin）",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)·전화",
+      "note": "TableCheck 좌석 예약 가능. 연락 없이 30분 이상 늦으면 취소될 수 있습니다. 5명 이상 또는 테이블석을 원하는 경우에는 직접 문의합니다. 문의 전화 075-551-5577. 예약 필수 여부는 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "매장 공식 안내",
+          "url": "https://www.tablecheck.com/ja/gion-shimogawara-origin/reserve"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/ja/gion-shimogawara-origin/reserve",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "place_id": 78,
+      "name": "TONA",
+      "required": "conditional",
+      "available": "yes",
+      "method": "온라인(TableCheck)·전화",
+      "note": "좌석만 예약하거나 코스(2명부터)를 예약할 수 있으며, ¥6,600 코스는 당일도 가능하고 ¥8,800 코스는 전날까지 예약이 필수입니다. 저녁 17:00~23:00, 이용 시간 2시간 30분, 기본 안주를 포함한 자릿세 1인 ¥550. 수요일은 휴무이고 화요일도 쉬는 날이 있어 확인이 필요합니다. 아이 동반 예약은 전화로 받습니다. 075-275-2800.",
+      "sources": [
+        {
+          "title": "매장 TableCheck 예약 조건",
+          "url": "https://www.tablecheck.com/ja/shops/tona/reserve"
+        },
+        {
+          "title": "잇큐 매장 정보(휴무·자릿세)",
+          "url": "https://restaurant.ikyu.com/124760"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/ja/shops/tona/reserve",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 79,
+      "name": "Inui",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "전화 문의",
+      "note": "일본어 상호는 戌亥 INUI이며, 아파트(サンシャイン鴨川) 1층 102호에 있습니다. 타베로그에 예약 가능으로 안내되어 있고 Google 지도에는 저녁 예약 권장으로 나오지만, 필수 여부는 명시되지 않았습니다. 공식 인스타그램 기준 저녁 18:00~23:00(마지막 입장 20:30), 수·목요일 휴무. 공식 인스타그램의 예약 안내 게시물은 로그인이 필요해 확인하지 못했습니다. 075-600-2017.",
+      "sources": [
+        {
+          "title": "타베로그 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260302/26039098/"
+        },
+        {
+          "title": "공식 인스타그램(영업시간·휴무)",
+          "url": "https://www.instagram.com/inui_kyoto/"
+        },
+        {
+          "title": "Google 지도 예약 권장 표시",
+          "url": "https://www.google.com/maps?cid=16773603382369836477"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 77,
+      "name": "Gyukatsu Motomura",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "사용자가 지정한 사쿠라노초 407-1 신쿄고쿠점입니다. 공식 예약 안내에서 이 지점은 좌석 예약 불가로 명시되어 있어 현장 방문 기준으로 표시했습니다. 산조 가와라마치점과 다른 지점입니다.",
+      "sources": [
+        {
+          "title": "공식 지점별 예약 안내: 신쿄고쿠점 좌석 예약 불가",
+          "url": "https://www.gyukatsu-motomura.com/reservation-1"
+        },
+        {
+          "title": "운영사 신쿄고쿠점 주소 확인",
+          "url": "https://five-group.co.jp/contents/other-detail/20241101_gyukatsu"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 73,
+      "name": "규카츠 교토가츠규 시조 가와라마치점",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "note": "시조 가와라마치점은 타베로그에 예약 불가로 안내되어 있습니다. 산조 가와라마치점과 다른 지점입니다.",
+      "sources": [
+        {
+          "title": "타베로그 지점 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260201/26041126/"
+        },
+        {
+          "title": "공식 지점 확인",
+          "url": "https://gyukatsu-kyotokatsugyu.com/store/shijo-kawaramachi"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 74,
+      "name": "규카츠 모토무라 교토 포르타점",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "전화 문의",
+      "note": "교토 포르타점은 매장 운영 타베로그에서 예약 가능으로 안내됩니다. 필수라는 명시는 없으며, 예약 방법·방문일 조건은 매장(075-366-5481)에 문의하세요.",
+      "sources": [
+        {
+          "title": "매장 운영 타베로그 예약 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260101/26045392/"
+        },
+        {
+          "title": "공식 포르타점 안내",
+          "url": "https://www.gyukatsu-motomura.com/store/KyotoPorta"
+        }
+      ],
+      "booking_url": null,
+      "checked_at": "2026-11-29"
+    },
+    {
+      "place_id": 76,
+      "name": "교토 규카츠 모토무라 산조 가와라마치점",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)",
+      "note": "성인 2명 이상 온라인 예약 가능. 일반 예약은 전화로 받지 않습니다(15명 이상 단체는 전화 문의). 예약 좌석 이용은 60분이며 전날 취소 50%, 당일 취소 100% 규정이 있습니다. 예약 필수라는 명시는 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "매장 운영 TableCheck 예약 조건",
+          "url": "https://www.tablecheck.com/en/shops/gyukatsu-motomura-kyotosanjokawaramachi/reserve"
+        },
+        {
+          "title": "공식 지점 안내",
+          "url": "https://www.gyukatsu-motomura.com/store/Kyoto-Sanjo_Kawaramachi"
+        }
+      ],
+      "booking_url": "https://www.tablecheck.com/en/shops/gyukatsu-motomura-kyotosanjokawaramachi/reserve",
+      "checked_at": "2026-11-29"
+    },
     {
       "place_id": 1,
       "name": "Tenyou Yamashina",
@@ -416,130 +764,6 @@
         }
       ],
       "booking_url": "https://tabelog.com/kyoto/A2601/A260201/26043706/",
-      "checked_at": "2026-11-29"
-    },
-    {
-      "place_id": 73,
-      "name": "규카츠 교토가츠규 시조 가와라마치점",
-      "required": "no",
-      "available": "no",
-      "method": "현장 방문",
-      "note": "시조 가와라마치점은 타베로그에 예약 불가로 안내되어 있습니다. 산조 가와라마치점과 다른 지점입니다.",
-      "sources": [
-        {
-          "title": "타베로그 지점 예약 안내",
-          "url": "https://tabelog.com/kyoto/A2601/A260201/26041126/"
-        },
-        {
-          "title": "공식 지점 확인",
-          "url": "https://gyukatsu-kyotokatsugyu.com/store/shijo-kawaramachi"
-        }
-      ],
-      "booking_url": null,
-      "checked_at": "2026-11-29"
-    },
-    {
-      "place_id": 74,
-      "name": "규카츠 모토무라 교토 포르타점",
-      "required": "unspecified",
-      "available": "yes",
-      "method": "전화 문의",
-      "note": "교토 포르타점은 매장 운영 타베로그에서 예약 가능으로 안내됩니다. 필수라는 명시는 없으며, 예약 방법·방문일 조건은 매장(075-366-5481)에 문의하세요.",
-      "sources": [
-        {
-          "title": "매장 운영 타베로그 예약 안내",
-          "url": "https://tabelog.com/kyoto/A2601/A260101/26045392/"
-        },
-        {
-          "title": "공식 포르타점 안내",
-          "url": "https://www.gyukatsu-motomura.com/store/KyotoPorta"
-        }
-      ],
-      "booking_url": null,
-      "checked_at": "2026-11-29"
-    },
-    {
-      "place_id": 76,
-      "name": "교토 규카츠 모토무라 산조 가와라마치점",
-      "required": "unspecified",
-      "available": "yes",
-      "method": "온라인(TableCheck)",
-      "note": "성인 2명 이상 온라인 예약 가능. 일반 예약은 전화로 받지 않습니다(15명 이상 단체는 전화 문의). 예약 좌석 이용은 60분이며 전날 취소 50%, 당일 취소 100% 규정이 있습니다. 예약 필수라는 명시는 확인되지 않았습니다.",
-      "sources": [
-        {
-          "title": "매장 운영 TableCheck 예약 조건",
-          "url": "https://www.tablecheck.com/en/shops/gyukatsu-motomura-kyotosanjokawaramachi/reserve"
-        },
-        {
-          "title": "공식 지점 안내",
-          "url": "https://www.gyukatsu-motomura.com/store/Kyoto-Sanjo_Kawaramachi"
-        }
-      ],
-      "booking_url": "https://www.tablecheck.com/en/shops/gyukatsu-motomura-kyotosanjokawaramachi/reserve",
-      "checked_at": "2026-11-29"
-    },
-    {
-      "place_id": 77,
-      "name": "Gyukatsu Motomura",
-      "required": "no",
-      "available": "no",
-      "method": "현장 방문",
-      "note": "사용자가 지정한 사쿠라노초 407-1 신쿄고쿠점입니다. 공식 예약 안내에서 이 지점은 좌석 예약 불가로 명시되어 있어 현장 방문 기준으로 표시했습니다. 산조 가와라마치점과 다른 지점입니다.",
-      "sources": [
-        {
-          "title": "공식 지점별 예약 안내: 신쿄고쿠점 좌석 예약 불가",
-          "url": "https://www.gyukatsu-motomura.com/reservation-1"
-        },
-        {
-          "title": "운영사 신쿄고쿠점 주소 확인",
-          "url": "https://five-group.co.jp/contents/other-detail/20241101_gyukatsu"
-        }
-      ],
-      "booking_url": null,
-      "checked_at": "2026-11-29"
-    },
-    {
-      "place_id": 78,
-      "name": "TONA",
-      "required": "conditional",
-      "available": "yes",
-      "method": "온라인(TableCheck)·전화",
-      "note": "좌석만 예약하거나 코스(2명부터)를 예약할 수 있으며, ¥6,600 코스는 당일도 가능하고 ¥8,800 코스는 전날까지 예약이 필수입니다. 저녁 17:00~23:00, 이용 시간 2시간 30분, 기본 안주를 포함한 자릿세 1인 ¥550. 수요일은 휴무이고 화요일도 쉬는 날이 있어 확인이 필요합니다. 아이 동반 예약은 전화로 받습니다. 075-275-2800.",
-      "sources": [
-        {
-          "title": "매장 TableCheck 예약 조건",
-          "url": "https://www.tablecheck.com/ja/shops/tona/reserve"
-        },
-        {
-          "title": "잇큐 매장 정보(휴무·자릿세)",
-          "url": "https://restaurant.ikyu.com/124760"
-        }
-      ],
-      "booking_url": "https://www.tablecheck.com/ja/shops/tona/reserve",
-      "checked_at": "2026-11-29"
-    },
-    {
-      "place_id": 79,
-      "name": "Inui",
-      "required": "unspecified",
-      "available": "yes",
-      "method": "전화 문의",
-      "note": "일본어 상호는 戌亥 INUI이며, 아파트(サンシャイン鴨川) 1층 102호에 있습니다. 타베로그에 예약 가능으로 안내되어 있고 Google 지도에는 저녁 예약 권장으로 나오지만, 필수 여부는 명시되지 않았습니다. 공식 인스타그램 기준 저녁 18:00~23:00(마지막 입장 20:30), 수·목요일 휴무. 공식 인스타그램의 예약 안내 게시물은 로그인이 필요해 확인하지 못했습니다. 075-600-2017.",
-      "sources": [
-        {
-          "title": "타베로그 예약 안내",
-          "url": "https://tabelog.com/kyoto/A2601/A260302/26039098/"
-        },
-        {
-          "title": "공식 인스타그램(영업시간·휴무)",
-          "url": "https://www.instagram.com/inui_kyoto/"
-        },
-        {
-          "title": "Google 지도 예약 권장 표시",
-          "url": "https://www.google.com/maps?cid=16773603382369836477"
-        }
-      ],
-      "booking_url": null,
       "checked_at": "2026-11-29"
     }
   ]
