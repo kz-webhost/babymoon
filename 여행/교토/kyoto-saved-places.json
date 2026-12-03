@@ -3,7 +3,7 @@
   "source_url": "https://maps.app.goo.gl/opPvGLVVEqB8NUqQA",
   "checked_at": "2026-12-01",
   "reservation_checked_at": "2026-11-30",
-  "count": 104,
+  "count": 105,
   "map_landmarks": {
     "home_place_id": 51,
     "home_label": "내 숙소 · 더 게이트",
@@ -118,6 +118,91 @@
     "drive": "토요일 18:00(현지) 출발 시 추천 차량 경로의 통상 소요 범위. 택시 대기, 승하차, 주차 시간 제외"
   },
   "places": [
+    {
+      "id": 106,
+      "name": "Fuju",
+      "display_name": "FUJU 티하우스 · 포시즌스 교토",
+      "japanese_name": "楓樹",
+      "rating": 4.4,
+      "reviews": 18,
+      "type": "차 전문점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps?cid=10093321741522566502",
+      "maps_checked_at": "2026-12-03",
+      "rating_checked_at": "2026-12-03",
+      "official_url": "https://www.fourseasons.com/kyoto/dining/lounges/fuju/",
+      "address": "445-3 Myohoin Maekawacho, Higashiyama Ward, Kyoto 605-0932 · 포시즌스 호텔 정원 적수원 안",
+      "search_aliases": [
+        "후주",
+        "후쥬",
+        "푸주",
+        "푸쥬",
+        "楓樹",
+        "포시즌스",
+        "Four Seasons",
+        "티하우스",
+        "말차",
+        "화과자",
+        "논알콜",
+        "목테일"
+      ],
+      "location": {
+        "lat": 34.9916826,
+        "lng": 135.7756797,
+        "source_url": "https://www.google.com/maps?cid=10093321741522566502",
+        "source": "Google Maps FUJU 장소 상세 위치",
+        "checked_at": "2026-12-03"
+      },
+      "photos": [
+        {
+          "src": "kyoto-place-photos/106-1.jpg",
+          "source_image_url": "https://cdn1.tablecheck.com/menu_items/67b80170fa02ad81ac8c92bb/images/md/fb8f223c.jpg?1741247266",
+          "source_page_url": "https://www.tablecheck.com/en/shops/fourseasonshotel-kyoto-fuju/reserve",
+          "kind": "라운지 사진",
+          "credit": "Four Seasons Hotel Kyoto / TableCheck"
+        },
+        {
+          "src": "kyoto-place-photos/106-2.jpg",
+          "source_image_url": "https://cdn3.tablecheck.com/menu_items/6819e4a19b9fb50fec8c043f/images/md/9d0cbde4.jpg?1746527394",
+          "source_page_url": "https://www.tablecheck.com/en/shops/fourseasonshotel-kyoto-fuju/reserve",
+          "kind": "말차·화과자 사진",
+          "credit": "Four Seasons Hotel Kyoto / TableCheck"
+        }
+      ],
+      "reservation": {
+        "place_id": 106,
+        "name": "Fuju",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "온라인(TableCheck)·전화",
+        "booking_url": "https://www.tablecheck.com/en/shops/fourseasonshotel-kyoto-fuju/reserve",
+        "checked_at": "2026-12-03",
+        "note": "좌석만 온라인 예약할 수 있으며, 일반 라운지 이용의 예약 필수 여부는 명시되지 않았습니다. 매일 14:00~19:00(주문 마감 18:30). 당일 또는 4인 이상 예약은 075-541-8288로 문의하세요. 테라스·창가 등 특정 좌석은 보장되지 않으며, 20분 이상 늦으면 취소될 수 있습니다. 예약 페이지 복장 안내는 스마트 캐주얼입니다. 말차·화과자 세트는 3,200엔(세금·서비스 포함)이며 차·주스·목테일도 있습니다. 인접한 적수정(Shakusui-tei)의 숙박객 전용 다도 체험은 별도 프로그램입니다.",
+        "sources": [
+          {
+            "title": "FUJU 공식 영업·이용 안내",
+            "url": "https://www.fourseasons.com/kyoto/dining/lounges/fuju/"
+          },
+          {
+            "title": "공식 좌석 예약·조건",
+            "url": "https://www.tablecheck.com/en/shops/fourseasonshotel-kyoto-fuju/reserve"
+          },
+          {
+            "title": "공식 차·화과자·논알콜 메뉴",
+            "url": "https://www.fourseasons.com/kyoto/dining/lounges/fuju/tea-time-bar-menu/"
+          }
+        ]
+      },
+      "travel_from_home": {
+        "walk_minutes": 30,
+        "drive_minutes_min": 7,
+        "drive_minutes_max": 22,
+        "drive_distance_m": 2400,
+        "checked_at": "2026-12-03",
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9916826,135.7756797/data=!4m2!4m1!3e2",
+        "driving_source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9916826,135.7756797/data=!4m6!4m5!2m3!6e0!7e2!8j1796493600!3e0"
+      }
+    },
     {
       "id": 104,
       "name": "아카짱 혼포",
@@ -4825,6 +4910,7 @@
       "maps_checked_at": "2026-11-30"
     }
   ],
-  "last_refreshed_at": "2026-12-01T09:50:33+09:00",
-  "rating_checked_at": "2026-12-01"
+  "last_refreshed_at": "2026-12-03T14:10:05+09:00",
+  "rating_checked_at": "2026-12-01",
+  "last_addition_checked_at": "2026-12-03"
 }
