@@ -19,6 +19,274 @@
   },
   "restaurants": [
     {
+      "place_id": 108,
+      "name": "우즈라야",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인·전화",
+      "booking_url": "https://autoreserve.com/ja/restaurants/QHnjCTZFCD1DZA8NTTcR",
+      "checked_at": "2026-12-04",
+      "note": "공식 예약 접수 페이지에서 예약 가능을 확인했습니다. 예약 필수 여부는 명시되지 않았습니다. 영업시간과 어린이 동반 조건은 예약 채널별 안내가 달라 예약 전 매장에 확인하세요.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://autoreserve.com/ja/restaurants/QHnjCTZFCD1DZA8NTTcR"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=10731752681445057026"
+        }
+      ]
+    },
+    {
+      "place_id": 109,
+      "name": "오니마루 교토 시조가와라마치점",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "매장 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-04",
+      "note": "공식 사이트에서 구운 주먹밥과 돈지루 메뉴를 확인했습니다. 상품 예약·주문과 식사 좌석 예약은 별개이며, 이 지점의 좌석 예약 정책은 확인하지 못했습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.onimaru-net.com/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=12250165653626586099"
+        }
+      ]
+    },
+    {
+      "place_id": 111,
+      "name": "이소스탠드 · 시카타 식점",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(Toreta)·전화",
+      "booking_url": "https://yoyaku.toreta.in/isostand",
+      "checked_at": "2026-12-04",
+      "note": "공식 Toreta 예약 페이지에서 온라인 예약을 받습니다. 당일 예약·변경·취소는 전화 문의입니다. 공식 인스타그램은 현재 四方食店(구 이소스탠드)로 안내합니다. 예약 필수 여부는 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://yoyaku.toreta.in/isostand"
+        },
+        {
+          "title": "추가 공식 안내",
+          "url": "https://www.instagram.com/shikata_shokuten/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=7574402055496659049"
+        }
+      ]
+    },
+    {
+      "place_id": 112,
+      "name": "빙고 (Bingo · 酒呑気 びんご)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)·전화",
+      "booking_url": "https://www.tablecheck.com/ja/shops/sakenonki-bingo/reserve",
+      "checked_at": "2026-12-04",
+      "note": "TableCheck 매장 안내와 예약 창구를 확인했습니다. 예약 필수 여부는 명시되지 않았습니다. 고기두부와 우설 스테이크 등 안주를 제공합니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.tablecheck.com/ja/sakenonki-bingo"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=5256480465268384958"
+        }
+      ]
+    },
+    {
+      "place_id": 113,
+      "name": "ACTUAL KYOTO",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "매장 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-04",
+      "note": "Google 지도에서 연결되는 공식 인스타그램은 확인했지만 좌석 예약 가능 여부·필수 조건은 확인하지 못했습니다. 방문 전 공식 공지를 확인하세요.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.instagram.com/actual_kyoto/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=12530508786090813565"
+        }
+      ]
+    },
+    {
+      "place_id": 114,
+      "name": "WEEKENDERS COFFEE SHINMACHI",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "매장 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-04",
+      "note": "공식 사이트에서 2026년 9월 30일 개점한 신마치점 주소를 확인했습니다. 기존 로스터리 위치와 다릅니다. 좌석 예약 정책은 확인하지 못했습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.weekenderscoffee.com/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=7243593543720809253"
+        }
+      ]
+    },
+    {
+      "place_id": 115,
+      "name": "Sundays Coffee",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "매장 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-04",
+      "note": "공식 메뉴에서 에스프레소·필터 커피·말차 라테를 확인했습니다. 좌석 예약 가능 여부·필수 조건은 확인하지 못했습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.sundayscoffee.co/menu"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=11491353008453609137"
+        }
+      ]
+    },
+    {
+      "place_id": 117,
+      "name": "야사이토사카나 en (野菜と魚 en)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)·전화",
+      "booking_url": "https://www.tablecheck.com/ja/shops/kyoto-en/reserve",
+      "checked_at": "2026-12-04",
+      "note": "TableCheck 매장 안내에서 좌석만 예약하거나 코스를 선택할 수 있다고 안내합니다. 예약 필수 여부는 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.tablecheck.com/ja/kyoto-en"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=11131679868453161821"
+        }
+      ]
+    },
+    {
+      "place_id": 118,
+      "name": "아시오토 (Ashioto · 野菜酒場あしおと)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)·전화",
+      "booking_url": "https://www.tablecheck.com/ja/shops/ashioto-kyoto/reserve",
+      "checked_at": "2026-12-04",
+      "note": "TableCheck 매장 안내에서 채소 중심의 창작 일식과 식사 코스·예약 창구를 확인했습니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.tablecheck.com/ja/ashioto-kyoto"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=5562394952657935629"
+        }
+      ]
+    },
+    {
+      "place_id": 119,
+      "name": "코사기샤 (菜食光兎舎)",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "매장 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-04",
+      "note": "공식 사이트는 1층 갤러리와 2층 채식 카페·레스토랑으로 안내합니다. 식사는 소진 시 종료되며, 좌석 예약 가능 여부·필수 조건은 확인하지 못했습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "http://kousagisha.com/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=10296806781011315119"
+        }
+      ]
+    },
+    {
+      "place_id": 120,
+      "name": "코토로 커피 (Kotoro Coffee)",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "매장 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-04",
+      "note": "공식 사이트에서 자가 로스팅 커피와 교토시 가미교구 고메야초 301 주소를 확인했습니다. 원두 온라인 주문은 좌석 예약과 별개이며, 좌석 예약 정책은 확인하지 못했습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://kotorocoffee.base.shop/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=18242353790254280369"
+        }
+      ]
+    },
+    {
+      "place_id": 121,
+      "name": "이케한 (Ikehan · 池半)",
+      "required": "yes",
+      "available": "no",
+      "method": "예약 접수 중단 · 재개 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-04",
+      "note": "공식 다실 안내는 사전예약제·하루 한 팀이며, 수리로 2026년 4월 이후 예약을 받지 않고 재개 시 공지한다고 명시합니다. 인접한 池半分室은 별도로 정상 영업합니다. 오래된 예약 신청 페이지가 있어도 현재 접수 가능으로 표시하지 않았습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://ikehan.jp/ikehan/"
+        },
+        {
+          "title": "추가 공식 안내",
+          "url": "https://ikehan.jp/yoyaku/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=10913662027724190030"
+        }
+      ]
+    },
+    {
+      "place_id": 124,
+      "name": "니쿠신 (NIKUSHIN · 肉しん)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)·전화",
+      "booking_url": "https://www.tablecheck.com/ja/shops/nishikiyamachi-nikushin/reserve",
+      "checked_at": "2026-12-04",
+      "note": "TableCheck에서 야키니쿠 코스와 좌석 예약 창구를 확인했습니다. 특정 좌석 지정은 받지 않으며 좌석 이용은 최대 90분으로 안내합니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.tablecheck.com/ja/nishikiyamachi-nikushin"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=12075821997802247281"
+        }
+      ]
+    },
+    {
       "place_id": 107,
       "name": "이즈우",
       "required": "no",
