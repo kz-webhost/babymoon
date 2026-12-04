@@ -28,12 +28,13 @@
   };
   const travelText = place => place.travel ? '도보 ' + place.travel.walk + ' · 차 ' + place.travel.drive : '';
   const homeSummary = place => travelText(place) || (place.distance ? '직선거리 약 ' + place.distance.label : '');
+  const bookingText = place => (place.booking_status === 'cancelled' ? '× ' : '✓ ') + place.booking;
   function tooltip(place) {
     const box = text('div', place.name, 'travel-tooltip-name');
     if (!homeSummary(place)) return box;
     const wrap = document.createElement('div');
     wrap.append(box, text('div', '숙소에서 ' + homeSummary(place), 'travel-tooltip-time'));
-    if (place.booking) wrap.append(text('div', '✓ ' + place.booking, 'travel-tooltip-time'));
+    if (place.booking) wrap.append(text('div', bookingText(place), 'travel-tooltip-time'));
     return wrap;
   }
   function clusterTooltip(cluster) {
@@ -59,7 +60,7 @@
     box.append(text('h3', place.name));
     if (String(place.id) === homeId) box.append(text('p', '내 숙소 · 필터와 관계없이 고정 표시', 'popup-home'));
     if (place.preferred) box.append(text('p', '★ ' + place.preferred, 'popup-priority'));
-    if (place.booking) box.append(text('p', '✓ ' + place.booking, 'popup-booking'));
+    if (place.booking) box.append(text('p', bookingText(place), 'popup-booking' + (place.booking_status === 'cancelled' ? ' popup-booking-cancelled' : '')));
     box.append(text('p', place.group + (place.menu ? ' / ' + place.menu : ''), 'popup-category'));
     if (homeSummary(place)) box.append(text('p', '숙소에서 ' + homeSummary(place), 'popup-travel'));
     if (place.distance) box.append(text('p', '저장된 지도 지점 기준 · 실제 이동 거리는 다릅니다.', 'popup-category'));

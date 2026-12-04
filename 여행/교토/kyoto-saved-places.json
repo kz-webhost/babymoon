@@ -828,6 +828,14 @@
         "origin_place_id": 51,
         "straight_line_m": 716,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0019998%2C135.76380419999998&travelmode=walking"
+      },
+      "user_booking": {
+        "status": "confirmed",
+        "weekday": "월요일",
+        "time": "17:30",
+        "timezone": "Asia/Tokyo",
+        "label": "예약 완료 · 월요일 오후 5시 30분 (17:30)",
+        "source": "사용자 직접 확인"
       }
     },
     {
@@ -873,11 +881,11 @@
       ],
       "visit_note": "TableCheck 매장 안내에서 채소 중심의 창작 일식과 식사 코스·예약 창구를 확인했습니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다.",
       "user_booking": {
-        "status": "confirmed",
+        "status": "cancelled",
         "weekday": "월요일",
         "time": "21:00",
         "timezone": "Asia/Tokyo",
-        "label": "예약 완료 · 월요일 오후 9시 (21:00)",
+        "label": "예약 취소",
         "source": "사용자 직접 확인"
       },
       "reservation": {
@@ -6450,5 +6458,6 @@
     "earth_radius_m": 6371008.8,
     "description": "저장된 좌표 사이의 직선거리",
     "display_note": "더 게이트 호텔에서 저장된 지도 지점까지의 직선거리입니다. 실제 도보·차량 이동 거리는 다릅니다. 강·권역은 저장된 대표 지점 기준입니다."
-  }
+  },
+  "last_booking_updated_at": "2026-12-04T21:45:31.212360+09:00"
 }
