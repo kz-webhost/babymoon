@@ -27,27 +27,28 @@
     return node;
   };
   const travelText = place => place.travel ? '도보 ' + place.travel.walk + ' · 차 ' + place.travel.drive : '';
+  const homeSummary = place => travelText(place) || (place.distance ? '직선거리 약 ' + place.distance.label : '');
   function tooltip(place) {
     const box = text('div', place.name, 'travel-tooltip-name');
-    if (!place.travel) return box;
+    if (!homeSummary(place)) return box;
     const wrap = document.createElement('div');
-    wrap.append(box, text('div', '숙소에서 ' + travelText(place), 'travel-tooltip-time'));
+    wrap.append(box, text('div', '숙소에서 ' + homeSummary(place), 'travel-tooltip-time'));
     return wrap;
   }
   function clusterTooltip(cluster) {
     const all = cluster.getAllChildMarkers();
-    const dining = all.map(marker => marker.options.place).filter(place => place.travel).sort((a, b) => a.travel.walk_minutes - b.travel.walk_minutes);
-    if (!dining.length) return null;
+    const withSummary = all.map(marker => marker.options.place).filter(place => homeSummary(place)).sort((a, b) => L.latLng(home.lat, home.lng).distanceTo([a.lat, a.lng]) - L.latLng(home.lat, home.lng).distanceTo([b.lat, b.lng]));
+    if (!withSummary.length) return null;
     const limit = 6;
     const box = document.createElement('div');
-    box.append(text('div', '숙소에서 걸리는 시간', 'travel-tooltip-name'));
+    box.append(text('div', '숙소에서 거리·이동 시간', 'travel-tooltip-name'));
     const list = document.createElement('dl');
     list.className = 'travel-tooltip-list';
-    for (const place of dining.slice(0, limit)) list.append(text('dt', place.name), text('dd', travelText(place)));
+    for (const place of withSummary.slice(0, limit)) list.append(text('dt', place.name), text('dd', homeSummary(place)));
     box.append(list);
     const notes = [];
-    if (dining.length > limit) notes.push('음식점·카페 ' + (dining.length - limit) + '곳 더 있음');
-    if (all.length > dining.length) notes.push('그 외 장소 ' + (all.length - dining.length) + '곳');
+    if (withSummary.length > limit) notes.push('거리·시간 표시 장소 ' + (withSummary.length - limit) + '곳 더 있음');
+    if (all.length > withSummary.length) notes.push('그 외 장소 ' + (all.length - withSummary.length) + '곳');
     if (notes.length) box.append(text('div', notes.join(' · '), 'travel-tooltip-more'));
     return box;
   }
@@ -58,7 +59,8 @@
     if (String(place.id) === homeId) box.append(text('p', '내 숙소 · 필터와 관계없이 고정 표시', 'popup-home'));
     if (place.preferred) box.append(text('p', '★ ' + place.preferred, 'popup-priority'));
     box.append(text('p', place.group + (place.menu ? ' / ' + place.menu : ''), 'popup-category'));
-    if (place.travel) box.append(text('p', '숙소에서 ' + travelText(place), 'popup-travel'));
+    if (homeSummary(place)) box.append(text('p', '숙소에서 ' + homeSummary(place), 'popup-travel'));
+    if (place.distance) box.append(text('p', '저장된 지도 지점 기준 · 실제 이동 거리는 다릅니다.', 'popup-category'));
     if (place.drinks) box.append(text('p', '술·논알콜: ' + place.drinks, 'popup-drinks'));
     if (place.rating) box.append(text('p', '★ ' + place.rating.toFixed(1), 'popup-rating'));
     if (place.required) {
@@ -83,6 +85,13 @@
     googleLink.rel = 'noopener noreferrer';
     if (String(place.id) !== homeId) actions.append(listLink);
     actions.append(googleLink);
+    if (place.distance) {
+      const directionsLink = text('a', '숙소에서 길찾기');
+      directionsLink.href = place.distance.directions_url;
+      directionsLink.target = '_blank';
+      directionsLink.rel = 'noopener noreferrer';
+      actions.append(directionsLink);
+    }
     if (String(place.id) === homeId) {
       const officialLink = text('a', '숙소 공식 안내');
       officialLink.href = payload.landmarks.home_official_url;
@@ -145,7 +154,7 @@
       const isHome = String(place.id) === homeId;
       const icon = isHome ? L.divIcon({className: 'home-anchor', html: '<span class="home-dot" data-home-id="' + place.id + '">숙</span><span class="home-label">내 숙소 · 더 게이트</span>', iconSize: [154, 34], iconAnchor: [17, -29], popupAnchor: [0, 24]}) : L.divIcon({className: 'place-pin' + (place.preferred ? ' preferred-pin' : ''), html: '<span style="--pin-color:' + group.color + '" data-marker-id="' + place.id + '">' + (place.preferred ? '★' : group.symbol) + '</span>', iconSize: [32, 32], iconAnchor: [16, place.preferred ? 58 : 16], popupAnchor: [0, place.preferred ? -56 : -14]});
       const marker = L.marker([place.lat, place.lng], {icon, place, keyboard: true, zIndexOffset: place.preferred ? 1000 : 0}).bindPopup(popup(place), {maxWidth: 290, minWidth: 210, autoPanPadding: [24, 24]}).bindTooltip(tooltip(place), {direction: 'top', offset: [0, place.preferred ? -58 : -16], className: 'travel-tooltip'});
-      marker.on('add', () => marker.getElement()?.setAttribute('aria-label', place.name + (place.travel ? ', 숙소에서 ' + travelText(place) : '')));
+      marker.on('add', () => marker.getElement()?.setAttribute('aria-label', place.name + (homeSummary(place) ? ', 숙소에서 ' + homeSummary(place) : '')));
       markers.set(String(place.id), marker);
       if (isHome) {marker.setZIndexOffset(2000); fixed.addLayer(marker);}
     }
