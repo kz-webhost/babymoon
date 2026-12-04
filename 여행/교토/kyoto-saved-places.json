@@ -3,7 +3,7 @@
   "source_url": "https://maps.app.goo.gl/opPvGLVVEqB8NUqQA",
   "checked_at": "2026-12-01",
   "reservation_checked_at": "2026-11-30",
-  "count": 105,
+  "count": 106,
   "map_landmarks": {
     "home_place_id": 51,
     "home_label": "내 숙소 · 더 게이트",
@@ -118,6 +118,97 @@
     "drive": "토요일 18:00(현지) 출발 시 추천 차량 경로의 통상 소요 범위. 택시 대기, 승하차, 주차 시간 제외"
   },
   "places": [
+    {
+      "id": 107,
+      "name": "이즈우",
+      "display_name": "이즈우 기온 본점 (いづう)",
+      "japanese_name": "いづう",
+      "rating": 4.2,
+      "reviews": 1379,
+      "type": "초밥",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=4934790349886876838",
+      "maps_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-04",
+      "official_url": "https://www.izuu.jp/eating/",
+      "address": "367 Kiyomotocho, Higashiyama Ward, Kyoto 605-0084 · 京都市東山区八坂新地清本町367",
+      "search_aliases": [
+        "이즈우",
+        "이즈",
+        "이주우",
+        "Izuu",
+        "いづう",
+        "기온 본점",
+        "사바즈시",
+        "사바스시",
+        "고등어 초밥",
+        "고등어 봉초밥",
+        "鯖姿寿司"
+      ],
+      "menu": {
+        "category": "sushi",
+        "label": "사바즈시·고등어 봉초밥",
+        "source_url": "https://www.izuu.jp/eating/",
+        "checked_at": "2026-12-04",
+        "basis": "매장 공식 안내"
+      },
+      "location": {
+        "lat": 35.0048469,
+        "lng": 135.7745014,
+        "source_url": "https://www.google.com/maps?cid=4934790349886876838",
+        "source": "Google Maps 이즈우 본점 장소 상세 위치",
+        "checked_at": "2026-12-04"
+      },
+      "reservation": {
+        "place_id": 107,
+        "name": "이즈우",
+        "required": "no",
+        "available": "no",
+        "method": "현장 방문",
+        "booking_url": null,
+        "checked_at": "2026-12-04",
+        "note": "타베로그의 본점 안내는 좌석 예약 불가로 표시합니다. 포장용 사바즈시의 전화 예약은 좌석 예약과 별개입니다. 공식 안내상 본점은 11:00~22:00(식사 주문 21:30까지), 일·공휴일은 21:00까지(식사 주문 20:30까지), 화요일 휴무(공휴일·행사 시 예외)입니다. 사바즈시 4조각은 2,200엔(세금 포함). 포장 주문·영업 문의는 075-561-0751로 하세요.",
+        "sources": [
+          {
+            "title": "공식 본점·메뉴·영업 안내",
+            "url": "https://www.izuu.jp/eating/"
+          },
+          {
+            "title": "타베로그 좌석 예약·포장 구분",
+            "url": "https://tabelog.com/kyoto/A2601/A260301/26000585/"
+          },
+          {
+            "title": "공식 포장 주문 안내",
+            "url": "https://www.izuu.jp/"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "src": "kyoto-place-photos/107-1.jpg",
+          "source_image_url": "https://izuu.sakura.ne.jp/wp/wp-content/uploads/2020/07/shop_img20.jpg",
+          "source_page_url": "https://www.izuu.jp/eating/",
+          "kind": "본점 실내 사진",
+          "credit": "いづう 공식 사이트"
+        },
+        {
+          "src": "kyoto-place-photos/107-2.jpg",
+          "source_image_url": "https://izuu.sakura.ne.jp/wp/wp-content/uploads/2020/09/eat_01.jpg",
+          "source_page_url": "https://www.izuu.jp/eating/",
+          "kind": "사바즈시 사진",
+          "credit": "いづう 공식 사이트"
+        }
+      ],
+      "travel_from_home": {
+        "walk_minutes": 12,
+        "drive_minutes_min": 5,
+        "drive_minutes_max": 12,
+        "drive_distance_m": 1000,
+        "checked_at": "2026-12-04",
+        "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0048469,135.7745014/data=!4m2!4m1!3e2",
+        "driving_source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0048469,135.7745014/data=!4m6!4m5!2m3!6e0!7e2!8j1796493600!3e0"
+      }
+    },
     {
       "id": 106,
       "name": "Fuju",
@@ -4910,7 +5001,7 @@
       "maps_checked_at": "2026-11-30"
     }
   ],
-  "last_refreshed_at": "2026-12-03T14:10:05+09:00",
+  "last_refreshed_at": "2026-12-04T10:00:57+09:00",
   "rating_checked_at": "2026-12-01",
-  "last_addition_checked_at": "2026-12-03"
+  "last_addition_checked_at": "2026-12-04"
 }

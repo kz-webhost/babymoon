@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "scope": "일반 식사·카페 좌석 예약 기준. 상품 주문·포장 예약은 별도. 각 항목의 checked_at이 실제 정책 확인일입니다.",
   "required_labels": {
     "yes": "필수",
@@ -18,6 +18,30 @@
     "unknown": "미확인"
   },
   "restaurants": [
+    {
+      "place_id": 107,
+      "name": "이즈우",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "booking_url": null,
+      "checked_at": "2026-12-04",
+      "note": "타베로그의 본점 안내는 좌석 예약 불가로 표시합니다. 포장용 사바즈시의 전화 예약은 좌석 예약과 별개입니다. 공식 안내상 본점은 11:00~22:00(식사 주문 21:30까지), 일·공휴일은 21:00까지(식사 주문 20:30까지), 화요일 휴무(공휴일·행사 시 예외)입니다. 사바즈시 4조각은 2,200엔(세금 포함). 포장 주문·영업 문의는 075-561-0751로 하세요.",
+      "sources": [
+        {
+          "title": "공식 본점·메뉴·영업 안내",
+          "url": "https://www.izuu.jp/eating/"
+        },
+        {
+          "title": "타베로그 좌석 예약·포장 구분",
+          "url": "https://tabelog.com/kyoto/A2601/A260301/26000585/"
+        },
+        {
+          "title": "공식 포장 주문 안내",
+          "url": "https://www.izuu.jp/"
+        }
+      ]
+    },
     {
       "place_id": 106,
       "name": "Fuju",
