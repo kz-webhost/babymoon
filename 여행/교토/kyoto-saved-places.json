@@ -1,9 +1,9 @@
 {
   "title": "2026 Kyoto, Japan",
   "source_url": "https://maps.app.goo.gl/opPvGLVVEqB8NUqQA",
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "reservation_checked_at": "2026-11-30",
-  "count": 123,
+  "count": 147,
   "map_landmarks": {
     "home_place_id": 51,
     "home_label": "내 숙소 · 더 게이트",
@@ -119,6 +119,1707 @@
   },
   "places": [
     {
+      "id": 125,
+      "name": "Hourandou Yasaka",
+      "display_name": "Hourandou Yasaka",
+      "japanese_name": "峯嵐堂 八坂店",
+      "rating": 4.8,
+      "reviews": 110,
+      "type": "일본식 제과점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps?cid=2364234603806220704",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "〒605-0828 교토부 교토시 히가시야마구 긴엔초",
+      "search_aliases": [
+        "호란도",
+        "야사카"
+      ],
+      "official_url": "http://hourandou.net/wp/shops/",
+      "location": {
+        "lat": 34.998449199999996,
+        "lng": 135.7788836,
+        "source_url": "https://www.google.com/maps?cid=2364234603806220704",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_BpL8LEEWrnKs2W8gcPBTSWabrgy0Bj_Qk8yybKYF_6EL-gVDU568wwM42I7uA_lZ33RmriNwzbLXZGwnEgz3gnLCWrzLvi8n_AlUMg_yeGBsJ-CqBHI3u4L0rzSS3btkIOSKYGwJhbiG=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=2364234603806220704&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/125-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLesRWoikEbHAP6_4tpFcJyY6B08UdpXEG1RiE-D8WUvcG2hdJr0HI0Gvp5fnJ3v30RW3sh8jhX8ARsilCNaLh8OnoMXPjFFoIa5TtOVkSUYdNaoZA5OMt8sqUOcAMJ9lfk4LokDRIPrlmU=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=2364234603806220704&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/125-2.jpg"
+        }
+      ],
+      "visit_note": "Google 지도에서 일본식 제과점으로 확인했습니다. 공식 매장 페이지는 조회되지 않아 상세 메뉴와 좌석 예약 정책은 미확인입니다.",
+      "reservation": {
+        "place_id": 125,
+        "name": "Hourandou Yasaka",
+        "required": "unknown",
+        "available": "unknown",
+        "method": "매장 문의",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "Google 지도에서 일본식 제과점으로 확인했습니다. 공식 매장 페이지는 조회되지 않아 상세 메뉴와 좌석 예약 정책은 미확인입니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "http://hourandou.net/wp/shops/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=2364234603806220704"
+          }
+        ]
+      },
+      "menu_summary": "일본 과자",
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 1149,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=34.998449199999996%2C135.7788836&travelmode=walking"
+      }
+    },
+    {
+      "id": 126,
+      "name": "기오지",
+      "display_name": "기오지 (祇王寺)",
+      "japanese_name": "祇王寺",
+      "rating": 4.5,
+      "reviews": 2955,
+      "type": "불교사찰",
+      "group": "관광·문화",
+      "map_search_url": "https://www.google.com/maps?cid=13716882895327110470",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "32 Sagatoriimoto Kozakacho, Ukyo Ward, Kyoto, 616-8435",
+      "search_aliases": [
+        "기오지",
+        "지오지",
+        "祇王寺"
+      ],
+      "official_url": null,
+      "location": {
+        "lat": 35.0234421,
+        "lng": 135.6668281,
+        "source_url": "https://www.google.com/maps?cid=13716882895327110470",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJ_m0eOCUZqaaoAioytaiYM4HjB_uP4U9wT4a3V1ULGbjY_hqqMTlMLulgQYLklThA3xeQIDI-L5gMfN9FaJFD5wbbjgHc04zKdD2bAFKWTLJHY-u3R07dugGA-yiobFgl5VPb=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=13716882895327110470&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/126-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc69PG4M_-WGXBxJPcdVckruTGsFoYfrwLgkoqoA_ls3P1QmUIkHTsnlX6wXi-TLwW4tO76tIa2XxyfejS09zc7B7PTHlXl147P3vjrqM3moC26WCzoiMybe7MlcjZgouhLbj4W=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=13716882895327110470&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/126-2.jpg"
+        }
+      ],
+      "visit_note": "아라시야마·사가노의 이끼 정원 사찰입니다. 참배 시간과 방문 안내는 공식 사이트에서 확인하세요.",
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 9605,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0234421%2C135.6668281&travelmode=walking"
+      }
+    },
+    {
+      "id": 127,
+      "name": "교토 와규 스키야키 샤브샤브 토미노우에 산조 가와라마치점",
+      "display_name": "토미노우에 산조 가와라마치점",
+      "japanese_name": "京都和牛すき焼きしゃぶしゃぶ 富之上 三条河原町店",
+      "rating": 5,
+      "reviews": 3515,
+      "type": "스키야끼/샤브샤브 전문식당",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=5939201646480255397",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "〒604-8036 Kyoto, Nakagyo Ward, Ishibashicho, 14-11 1F",
+      "search_aliases": [
+        "토미노우에",
+        "토미노조",
+        "富之上"
+      ],
+      "official_url": "https://tominojo.com/shop/sanjokawaramachi/?utm_source=google&utm_medium=profile&utm_campaign=tominojo_sanjo",
+      "location": {
+        "lat": 35.008671299999996,
+        "lng": 135.7683635,
+        "source_url": "https://www.google.com/maps?cid=5939201646480255397",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYiKpk1adHexWi7-YqGvHbNNaV_M9M1XCoN8OaC5rlZpsyZkCkPYvgfxnUqiNMqgjriwI51u2PZ5ZSXHgTlG4EOhNkrpxb0NCYUo3m-IiDdCDHjpaAmHjZIFsSwTeTopKeDuv55p_4PQHF=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5939201646480255397&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/127-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd18grcsqB6gwYmwupbBdHHy91otmEwerbl7mWWN-o82En9aweIcsJ3KP8TK-Q2gs9bxytoZXUZ7E7Ow1LGfL5AJSIn0j3IHjOh9dj8cXDvqnUklBYlynxixWb2R7ZxxrBeh8SVaZ05NxCN=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5939201646480255397&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/127-2.jpg"
+        }
+      ],
+      "visit_note": "공식 지점 페이지에서 스키야키·샤브샤브와 ebica 예약 창구를 확인했습니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다.",
+      "reservation": {
+        "place_id": 127,
+        "name": "토미노우에 산조 가와라마치점",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "온라인(ebica)",
+        "booking_url": "https://booking.ebica.jp/webrsv/vacant/e014009386/36606?isfixshop=true",
+        "checked_at": "2026-12-05",
+        "note": "공식 지점 페이지에서 스키야키·샤브샤브와 ebica 예약 창구를 확인했습니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://tominojo.com/shop/sanjokawaramachi/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=5939201646480255397"
+          }
+        ]
+      },
+      "menu": {
+        "category": "dining",
+        "label": "와규 스키야키·샤브샤브",
+        "source_url": "https://tominojo.com/shop/sanjokawaramachi/",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 350,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.008671299999996%2C135.7683635&travelmode=walking"
+      }
+    },
+    {
+      "id": 128,
+      "name": "Oni-tofu",
+      "display_name": "오니토후 (鬼とうふ)",
+      "japanese_name": "鬼とうふ",
+      "rating": 3.8,
+      "reviews": 148,
+      "type": "두부 요리 전문점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=16092697182068428856",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "647-2 Suhamacho, Shimogyo Ward, Kyoto, 600-8048",
+      "search_aliases": [
+        "오니토후",
+        "오니두부",
+        "鬼とうふ"
+      ],
+      "official_url": null,
+      "location": {
+        "lat": 34.9977407,
+        "lng": 135.766483,
+        "source_url": "https://www.google.com/maps?cid=16092697182068428856",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLerhmKkm4LHpTNv6E4FOlS8ePMLYTn7Hz0wI-OB60tQi9eBfUGhSl1NLC0iOudKW17ppEeo71SD3B0o9ykKR-5d-5-wV0kn1V19Pb4QMCU4yn8wn2rv1vcqsaq2vfYtmqJC0K4TJrgc4rM=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16092697182068428856&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/128-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcALvQtcUYNs4okT817uLEPTxkpoLOsvYwg1xw5GPhyjgXj738VhvEyyxgFUWsaWPPbljMcpD44zyjBh8wBCIoZr8Y7qDGPiI7PIvR1Tvc-PRRzcER-kFhs8AKYCakxoha2eNs_6_DiUPTJ=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16092697182068428856&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/128-2.jpg"
+        }
+      ],
+      "visit_note": "TableCheck 예약 창구를 확인했습니다. 교토피 보도는 점심 예약 불가·저녁 TableCheck 예약으로 안내합니다. 좌석 지정은 보장되지 않으며 좌석 이용은 2시간입니다. 일반 방문의 예약 필수 여부는 미확인입니다.",
+      "reservation": {
+        "place_id": 128,
+        "name": "오니토후 (鬼とうふ)",
+        "required": "unspecified",
+        "available": "conditional",
+        "method": "저녁 온라인(TableCheck) · 점심 현장",
+        "booking_url": "https://www.tablecheck.com/oni-tofu/reserve",
+        "checked_at": "2026-12-05",
+        "note": "TableCheck 예약 창구를 확인했습니다. 교토피 보도는 점심 예약 불가·저녁 TableCheck 예약으로 안내합니다. 좌석 지정은 보장되지 않으며 좌석 이용은 2시간입니다. 일반 방문의 예약 필수 여부는 미확인입니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://www.tablecheck.com/oni-tofu/reserve"
+          },
+          {
+            "title": "추가 안내",
+            "url": "https://kyotopi.jp/articles/onitofu-dinner"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=16092697182068428856"
+          }
+        ]
+      },
+      "menu": {
+        "category": "izakaya",
+        "label": "두부 요리·일식 안주",
+        "source_url": "https://www.tablecheck.com/oni-tofu/reserve",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 961,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=34.9977407%2C135.766483&travelmode=walking"
+      }
+    },
+    {
+      "id": 129,
+      "name": "히키니쿠토 코메 교토",
+      "display_name": "히키니쿠토 코메 교토",
+      "japanese_name": "挽肉と米 京都",
+      "rating": 4.5,
+      "reviews": 2482,
+      "type": "일식당 및 일정식집",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=5604413755966420161",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "363 Kiyomotocho, Higashiyama Ward, Kyoto, 605-0084",
+      "search_aliases": [
+        "히키니쿠토코메",
+        "挽肉と米",
+        "함박"
+      ],
+      "official_url": "https://www.hikinikutocome.com/kyoto/",
+      "location": {
+        "lat": 35.0050975,
+        "lng": 135.7745747,
+        "source_url": "https://www.google.com/maps?cid=5604413755966420161",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1r_R3mCaFVYkqKIfTtECs_pMNm2Jq2oAeTxKs0V6IQiwwDnnqhrUViZNs7rip0dzQ2ARDQukuiAq6fVdv0mdXgAAD2fZuL7cdVYf7gsSN2Qk18I3gUdEHgBiOhJsCdSjq9zyp8dy6s2E=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5604413755966420161&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/129-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-FMTvPYby1SN3ZNBSJjqOZpgLBzkQXQzWOAOFrWIIc5INh0ThFKQ74txyw3alrpZma53EGc9cRaOeukKqssJDBYewOU9LIW4sEiFEDnHHv-wjV-StF_GswPRUy3wbIeYESSVH=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5604413755966420161&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/129-2.jpg"
+        }
+      ],
+      "visit_note": "공식 안내상 WEB 접수 또는 오전 9시경 당일 현장 접수 방식입니다. 주말 아침은 WEB 접수만 받습니다. 전화·SNS 접수는 불가합니다. 해외 방문객용 선행 접수권은 1인 1,000엔 추가이며 식사비 선결제·취소 수수료가 있습니다. 완전 캐시리스 매장입니다.",
+      "reservation": {
+        "place_id": 129,
+        "name": "히키니쿠토 코메 교토",
+        "required": "conditional",
+        "available": "conditional",
+        "method": "WEB 접수·당일 현장 접수",
+        "booking_url": "https://hikinikutocome.com/visit/kyoto/",
+        "checked_at": "2026-12-05",
+        "note": "공식 안내상 WEB 접수 또는 오전 9시경 당일 현장 접수 방식입니다. 주말 아침은 WEB 접수만 받습니다. 전화·SNS 접수는 불가합니다. 해외 방문객용 선행 접수권은 1인 1,000엔 추가이며 식사비 선결제·취소 수수료가 있습니다. 완전 캐시리스 매장입니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://hikinikutocome.com/visit/kyoto/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=5604413755966420161"
+          }
+        ]
+      },
+      "menu": {
+        "category": "hamburg",
+        "label": "숯불 함박스테이크 정식",
+        "source_url": "https://hikinikutocome.com/visit/kyoto/",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 417,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0050975%2C135.7745747&travelmode=walking"
+      }
+    },
+    {
+      "id": 130,
+      "name": "jazz spot YAMATOYA",
+      "display_name": "재즈 스폿 야마토야 (YAMATOYA)",
+      "japanese_name": "ジャズスポット ヤマトヤ",
+      "rating": 4.6,
+      "reviews": 297,
+      "type": "카페",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps?cid=16148542661561885945",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "25 Shogoin Sannocho, Sakyo Ward, Kyoto, 606-8392 일본",
+      "search_aliases": [
+        "야마토야",
+        "ジャズスポットヤマトヤ"
+      ],
+      "official_url": "http://www.jazz-yamatoya.com/",
+      "location": {
+        "lat": 35.0171152,
+        "lng": 135.77940479999998,
+        "source_url": "https://www.google.com/maps?cid=16148542661561885945",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcx51PLXzwCE7pEOx03XSSAj7malK3ZTqED2c62mN-Mhzj59BzE-9ZOhxAehTgSkrEymzugNnVODmy_B9wufhmzGbJ7EjW6gIyk1-QA86hpIGDCFhU2X1W8nX5AIqS0pkx8F-LhFXYJYXhj=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16148542661561885945&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/130-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJVQYJRAow6K4hEpPx8NIRBlLh5KZeNQpW1nST9qteMaRKOtibC0HohCn_eE0dmZG0iXBdsCgtvkLoBNIFo8gGyESMIFu2XCnCzDu4kh4wYPwOHlSh4tra0U6bwfDs8JNX79-36Q=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16148542661561885945&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/130-2.jpg"
+        }
+      ],
+      "visit_note": "공식 안내상 12:00~22:00(주문 21:30까지), 수·목요일 휴무입니다. 소프트드링크 700엔부터, 19시 이후 알코올 차지 600엔 안내가 있습니다. 좌석 예약 정책은 확인하지 못했습니다.",
+      "reservation": {
+        "place_id": 130,
+        "name": "재즈 스폿 야마토야 (YAMATOYA)",
+        "required": "unknown",
+        "available": "unknown",
+        "method": "매장 문의",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "공식 안내상 12:00~22:00(주문 21:30까지), 수·목요일 휴무입니다. 소프트드링크 700엔부터, 19시 이후 알코올 차지 600엔 안내가 있습니다. 좌석 예약 정책은 확인하지 못했습니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://www.jazz-yamatoya.com/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=16148542661561885945"
+          }
+        ]
+      },
+      "menu_summary": "소프트드링크·재즈 카페",
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 1511,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0171152%2C135.77940479999998&travelmode=walking"
+      }
+    },
+    {
+      "id": 131,
+      "name": "Rennosuke",
+      "display_name": "멘야 렌노스케 (麺屋 練之助)",
+      "japanese_name": "麺屋 練之助",
+      "rating": 4.6,
+      "reviews": 818,
+      "type": "일본라면 전문식당",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=12666714900599917793",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "116-2 Higashitatecho, Kamigyo Ward, Kyoto, 602-8377 일본",
+      "search_aliases": [
+        "렌노스케",
+        "렌노스케 라멘",
+        "練之助",
+        "Rennosuke"
+      ],
+      "official_url": "https://www.instagram.com/_r.kyoto_/",
+      "location": {
+        "lat": 35.0263798,
+        "lng": 135.7360768,
+        "source_url": "https://www.google.com/maps?cid=12666714900599917793",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6Rstnx5USpaMEbV8nBpHr-jj1cwVbKDKW6ol7JKWPj6t6xMaL31c8s0d-ddswo-Lws8FNQddkIwBMPz5pZLa1JG5MXgCwrDdE-8fSRtgXRq_4lh6LkAk9vfda_C5kTlUim74=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=12666714900599917793&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/131-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqw7bCkbhFj5HUIl28H6szVaLuJEUDI7jaS9TiXAEgw4uISMvYelWKjIkb0uYXHyOcYHGf_-Oid983XgznYF5YCl74OUEy7NWNiMHsONAbiT9dLlbCQ117IbDNHy1i-gkoBtjG=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=12666714900599917793&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/131-2.jpg"
+        }
+      ],
+      "visit_note": "TableCheck 매장 안내에서 동일 주소의 라멘점과 온라인 예약 창구를 확인했습니다. 예약 필수 여부와 접수 가능한 메뉴·시간의 세부 조건은 미확인입니다.",
+      "reservation": {
+        "place_id": 131,
+        "name": "멘야 렌노스케 (麺屋 練之助)",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "온라인(TableCheck)",
+        "booking_url": "https://www.tablecheck.com/ja/shops/r-kyoto/reserve",
+        "checked_at": "2026-12-05",
+        "note": "TableCheck 매장 안내에서 동일 주소의 라멘점과 온라인 예약 창구를 확인했습니다. 예약 필수 여부와 접수 가능한 메뉴·시간의 세부 조건은 미확인입니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://www.tablecheck.com/ja/r-kyoto"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=12666714900599917793"
+          }
+        ]
+      },
+      "menu": {
+        "category": "rice-noodles",
+        "label": "라멘",
+        "source_url": "https://www.tablecheck.com/ja/r-kyoto",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 3847,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0263798%2C135.7360768&travelmode=walking"
+      }
+    },
+    {
+      "id": 132,
+      "name": "Tan",
+      "display_name": "탄 (丹 · Tan)",
+      "japanese_name": "丹",
+      "rating": 4.3,
+      "reviews": 332,
+      "type": "일본 음식점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=8308500079104148102",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "106-13 Gokencho, Higashiyama Ward, Kyoto, 605-0036 일본",
+      "search_aliases": [
+        "탄",
+        "단",
+        "丹"
+      ],
+      "official_url": "http://tan.kyoto.jp/",
+      "location": {
+        "lat": 35.0089489,
+        "lng": 135.7808212,
+        "source_url": "https://www.google.com/maps?cid=8308500079104148102",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLclIF5q5R9PIGYaTk45KxdenSp3yAIQp16g3zEyxcMGPByLhJTTejIFefwM9Nc5qNVV47JzlA2287jw27KreT4FJNPevWiC_ePVgixjKYUrZpfZY_6b1feW248a1R85opYim9M7=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=8308500079104148102&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/132-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeRmyVvzNv4WqJ6HtaTPxYhsUXlwEk5SRoAJQUIVVCMCSFZhnB7ES0ZPL15vGFuQfSEkkOPlTwqaMTtk5p65Iuz8vrMtrW_VLVl_Zk_24q8ojHFrvTcrQKPzeud-9Fl-sLyLmJPJQ=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=8308500079104148102&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/132-2.jpg"
+        }
+      ],
+      "visit_note": "공식 사이트에서 전화·온라인 예약을 확인했습니다. 예약 필수 여부는 명시되지 않았습니다. 변경·취소는 전날까지 연락하며 당일 취소는 100% 취소료로 안내합니다.",
+      "reservation": {
+        "place_id": 132,
+        "name": "탄 (丹 · Tan)",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "온라인(TableCheck)·전화",
+        "booking_url": "https://www.tablecheck.com/ja/shops/tan/reserve",
+        "checked_at": "2026-12-05",
+        "note": "공식 사이트에서 전화·온라인 예약을 확인했습니다. 예약 필수 여부는 명시되지 않았습니다. 변경·취소는 전날까지 연락하며 당일 취소는 100% 취소료로 안내합니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://www.tan.kyoto.jp/reserve"
+          },
+          {
+            "title": "추가 안내",
+            "url": "https://www.tan.kyoto.jp/english"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=8308500079104148102"
+          }
+        ]
+      },
+      "menu": {
+        "category": "breakfast",
+        "label": "일본식 아침식사·계절 요리",
+        "source_url": "https://www.tan.kyoto.jp/reserve",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 1035,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0089489%2C135.7808212&travelmode=walking"
+      }
+    },
+    {
+      "id": 133,
+      "name": "Life - Shijo Karasuma",
+      "display_name": "라이프 시조카라스마점",
+      "japanese_name": "ライフ四条烏丸店",
+      "rating": 4.3,
+      "reviews": 775,
+      "type": "식료품점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps?cid=604940867938236003",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "일본 〒600-8494 Kyoto, Shimogyo Ward, Kasabokocho, 50",
+      "search_aliases": [
+        "라이프",
+        "スーパーライフ",
+        "마트",
+        "슈퍼마켓"
+      ],
+      "official_url": "https://store.lifecorp.jp/detail/west431/?utm_source=google&utm_medium=gbp&utm_campaign=map",
+      "location": {
+        "lat": 35.004154199999995,
+        "lng": 135.7543567,
+        "source_url": "https://www.google.com/maps?cid=604940867938236003",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkaibU4sdzjB8ny3m5QHS18JSS7xEY3GJk6O-ygFzTkLAThe52xRhNuOXJQr8rFyWF6jrv2XnBerdFk9UmZ9Rs-i8l3KxVVY6-voUcWDzfvFV4F22ltQk7tIaZ4qU2pRgNpFrchG7-NII=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=604940867938236003&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/133-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1B2USZmGwDttvM_hO3ofidqjDC3PN3kHLk9s9zLx73DfcnFS5X47Ts6twVQF5O75onYaaesvrRB-x6EVHTzB2jIaN1sYekHptSmo6cY3UhNnBQGG75RW8o6RuLjywwBxA7ZmuykqoccTh=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=604940867938236003&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/133-2.jpg"
+        }
+      ],
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 1446,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.004154199999995%2C135.7543567&travelmode=walking"
+      }
+    },
+    {
+      "id": 134,
+      "name": "Wagyu Yakiniku Waya",
+      "display_name": "와규 야키니쿠 와야 (和や)",
+      "japanese_name": "和牛焼肉 和や",
+      "rating": 4.9,
+      "reviews": 593,
+      "type": "야키니쿠 전문식당",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=5404039384946879044",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "60 Kameicho, Higashiyama Ward, Kyoto, 605-0803 일본",
+      "search_aliases": [
+        "와야",
+        "和や"
+      ],
+      "official_url": null,
+      "location": {
+        "lat": 35.0018963,
+        "lng": 135.7727702,
+        "source_url": "https://www.google.com/maps?cid=5404039384946879044",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-oFt3w5P-oM6Q33NmfiIxt33H7vK-PnN96Q2dy-vYQVWXmBvE805QtOSX4HcnqaP4i_MQOqo9fXcHM1IGYyctBuaDUdWwATvPWLuJVfYhCZu4n7rhYfSi8Rgn2MfqdI3eymhTR5YCTUke=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5404039384946879044&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/134-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcT0uWdvbjYN_H0Izt4qt-7QQTXh-t-W-MS5enCpcrVYYdCvQgOo42RN2Rvm-rd_wBHGhKWvY0vV0Terme3CfxBFJXqXkoly1JqC88QkMM4ZvtRO2_JLKHI9NOITofq0QDJj9_weA=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5404039384946879044&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/134-2.jpg"
+        }
+      ],
+      "visit_note": "TableCheck에서 좌석만 예약할 수 있습니다. 예약 필수 여부는 명시되지 않았습니다. 17:00~22:00 저녁 영업, 15분 이상 지각 시 연락이 필요하며 좌석 지정은 보장되지 않습니다. 문의는 공식 인스타그램 DM 안내를 따르세요.",
+      "reservation": {
+        "place_id": 134,
+        "name": "와규 야키니쿠 와야 (和や)",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "온라인(TableCheck)",
+        "booking_url": "https://www.tablecheck.com/ja/shops/wagyuyakiniku-waya/reserve",
+        "checked_at": "2026-12-05",
+        "note": "TableCheck에서 좌석만 예약할 수 있습니다. 예약 필수 여부는 명시되지 않았습니다. 17:00~22:00 저녁 영업, 15분 이상 지각 시 연락이 필요하며 좌석 지정은 보장되지 않습니다. 문의는 공식 인스타그램 DM 안내를 따르세요.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://www.tablecheck.com/ja/shops/wagyuyakiniku-waya/reserve"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=5404039384946879044"
+          }
+        ]
+      },
+      "menu": {
+        "category": "yakiniku",
+        "label": "와규 야키니쿠",
+        "source_url": "https://www.tablecheck.com/ja/shops/wagyuyakiniku-waya/reserve",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 504,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0018963%2C135.7727702&travelmode=walking"
+      }
+    },
+    {
+      "id": 135,
+      "name": "Naniwa Camera Kyoto Store",
+      "display_name": "나니와 카메라 교토점",
+      "japanese_name": "カメラのナニワ 京都店",
+      "rating": 4.5,
+      "reviews": 370,
+      "type": "카메라 전문점",
+      "group": "생활·향·쇼핑",
+      "map_search_url": "https://www.google.com/maps?cid=9608848783477973023",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "일본 〒600-8004 Kyoto, Shimogyo Ward, Naramonocho, 372番",
+      "search_aliases": [
+        "나니와",
+        "カメラのナニワ",
+        "카메라"
+      ],
+      "official_url": "https://www.cameranonaniwa.co.jp/store/kyoto/?utm_source=google&utm_medium=maps",
+      "location": {
+        "lat": 35.003870299999996,
+        "lng": 135.7662183,
+        "source_url": "https://www.google.com/maps?cid=9608848783477973023",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLem9gBC-nJwhgmTvrQ1slyUoXHOcPK9JDE4I1nFTtofPZnwqslH67AwhxNAUUK5N8vCHzfZ1IALDx-4bun0zDsmln4934ItOOtWWpfyq_s2xUFg_PL_Yup36cp6A6aYHGrea_svu5DgPGA=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=9608848783477973023&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/135-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbf6vPLFUFMevKSCbh3RnPRubyrdu7Qg8rwVvxemR14P6GcKDXj52wwZQQ05ftC1E5ceb4-93Ehdr5HPD-tC3FUmLk-Wd9YLopnyhCylE6erZBXNlBAobeuwbk82AuHIPfVSVbYuM5oBuW=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=9608848783477973023&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/135-2.jpg"
+        }
+      ],
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 417,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.003870299999996%2C135.7662183&travelmode=walking"
+      }
+    },
+    {
+      "id": 136,
+      "name": "GOKAGO",
+      "display_name": "고카고 (GOKAGO)",
+      "japanese_name": "GOKAGO 日本茶専門店&日本茶スタンド",
+      "rating": 4.5,
+      "reviews": 1079,
+      "type": "카페",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps?cid=9995371556413413334",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "2 Chome-258 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862 일본",
+      "search_aliases": [
+        "고카고",
+        "ゴカゴ",
+        "말차"
+      ],
+      "official_url": "https://instagram.com/gokago_kyoto?igshid=YmMyMTA2M2Y=",
+      "location": {
+        "lat": 34.9956509,
+        "lng": 135.7818524,
+        "source_url": "https://www.google.com/maps?cid=9995371556413413334",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTy8DWA-BEaEzbrF7jHk49Of8oJSxLqxal6EfzJE1spw8O2hdtqVD6mhCQ9-jzub7EK2KrQKv6EcETXPBucBbS_ktzRaKKwJDNMOYi7z_VbgQ12BieiRTlwwROsjiEurJTwoZU=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=9995371556413413334&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/136-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcycK388c3NoGtTDS7e1s_30u9XZI2IAeRan8jbP9He7m9XaGckKjmOl9rIS1DtBpfYcMqCAuqsa9cRrx8HmNHrBeJR3zI0bxlzNB_IUb_ZJcSs8-CZl3fcZWbhssmPA3olQoNH=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=9995371556413413334&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/136-2.jpg"
+        }
+      ],
+      "visit_note": "타베로그 지점 안내는 좌석 예약 불가로 표시합니다. 일본차·말차 라테를 제공하는 티스탠드이며 정확한 영업시간은 방문 전 공식 계정을 확인하세요.",
+      "reservation": {
+        "place_id": 136,
+        "name": "고카고 (GOKAGO)",
+        "required": "no",
+        "available": "no",
+        "method": "현장 방문",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "타베로그 지점 안내는 좌석 예약 불가로 표시합니다. 일본차·말차 라테를 제공하는 티스탠드이며 정확한 영업시간은 방문 전 공식 계정을 확인하세요.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://tabelog.com/kyoto/A2601/A260301/26039542/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=9995371556413413334"
+          }
+        ]
+      },
+      "menu_summary": "말차 라테·일본차",
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 1561,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=34.9956509%2C135.7818524&travelmode=walking"
+      }
+    },
+    {
+      "id": 137,
+      "name": "Dupree",
+      "display_name": "뒤프레 (DUPREE)",
+      "japanese_name": "DUPREE",
+      "rating": 4.6,
+      "reviews": 158,
+      "type": "프랑스 음식점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=16905984188802988237",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "68-1 Okazaki Nishitennocho, Sakyo Ward, Kyoto, 606-8341 일본",
+      "search_aliases": [
+        "듀프레",
+        "듀프리",
+        "デュプリー"
+      ],
+      "official_url": "http://www.dupree.jp/",
+      "location": {
+        "lat": 35.015008699999996,
+        "lng": 135.7797476,
+        "source_url": "https://www.google.com/maps?cid=16905984188802988237",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfatQPbvM7U6htWtP8fgTyqxuQvlJwzLGYhGtkWcP8SpXEgwMql0fscK07G7rzxIC08eGIYXRovAeY38DkHGRz2kA3DflvXRxS3Bh75xclJoM_RD2MLZ37zhuOxnsy1U_2-YsJl=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16905984188802988237&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/137-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjbvMCe2Y-hwC1AtSacAntKktlNo8dGcJRfecvTXenHTzq8hgUbg4iyHoe5ybFDmscRviyUNdK-SYo7OuGg5KUaecYDpaskQM2FhLeRMHoR-SbQwXy2qCXIRTGL7uONc3V-suO=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16905984188802988237&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/137-2.jpg"
+        }
+      ],
+      "visit_note": "공식 사이트에서 문의·예약 전화 075-746-7777을 확인했습니다. Google 지도 업종은 프랑스 음식점이며, 메뉴와 예약 필수 여부는 문의가 필요합니다.",
+      "reservation": {
+        "place_id": 137,
+        "name": "뒤프레 (DUPREE)",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "전화 075-746-7777",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "공식 사이트에서 문의·예약 전화 075-746-7777을 확인했습니다. Google 지도 업종은 프랑스 음식점이며, 메뉴와 예약 필수 여부는 문의가 필요합니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://www.dupree.jp/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=16905984188802988237"
+          }
+        ]
+      },
+      "menu": {
+        "category": "dining",
+        "label": "프랑스 요리",
+        "source_url": "https://www.dupree.jp/",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 1344,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.015008699999996%2C135.7797476&travelmode=walking"
+      }
+    },
+    {
+      "id": 138,
+      "name": "RIFIFI STUDIO",
+      "display_name": "리피피 스튜디오 (RIFIFI STUDIO)",
+      "japanese_name": null,
+      "rating": 4.8,
+      "reviews": 53,
+      "type": "음식점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=6110215350435756442",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "152-25 Shimotatecho, Kamigyo Ward, Kyoto, 602-8372 일본",
+      "search_aliases": [
+        "리피피",
+        "리피피 스튜디오",
+        "リフィフィ"
+      ],
+      "official_url": "https://instagram.com/rififi_studio",
+      "location": {
+        "lat": 35.0247771,
+        "lng": 135.7348955,
+        "source_url": "https://www.google.com/maps?cid=6110215350435756442",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdx99JicSHoTBuoG3AAs3fhIi9PxJETwsjnP4_-L7haiHHG2HIcqyfv-3edMiwAAZFq40plFdfT1N5vziIvnfePsWKtjqfVCUWBnppEUn_JBERe1BXqBuE2nOrGVevqD7MSWzaQsg=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=6110215350435756442&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/138-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcx914F_foGaqAoHfGqpkesuOZy8EixXLFWEoEVgp-DmYtg5KNPoTQtD2Yh6d-a6Rj-SxKYsBcm0syfBQlWtclj5MFBSsZM2P5HJmoJoH5eR95EsL0iF1CjhX7gEF7Rpjcpk1MAfB316dCo=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=6110215350435756442&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/138-2.jpg"
+        }
+      ],
+      "visit_note": "타베로그는 유럽 요리·빵과 예약 가능으로 안내합니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다. 영업일과 접수 방법은 공식 인스타그램 또는 매장에 확인하세요.",
+      "reservation": {
+        "place_id": 138,
+        "name": "리피피 스튜디오 (RIFIFI STUDIO)",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "매장 문의·전화",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "타베로그는 유럽 요리·빵과 예약 가능으로 안내합니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다. 영업일과 접수 방법은 공식 인스타그램 또는 매장에 확인하세요.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://tabelog.com/kyoto/A2601/A260501/26037050/"
+          },
+          {
+            "title": "추가 안내",
+            "url": "https://www.instagram.com/rififi_studio/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=6110215350435756442"
+          }
+        ]
+      },
+      "menu": {
+        "category": "dining",
+        "label": "유럽 요리·빵",
+        "source_url": "https://tabelog.com/kyoto/A2601/A260501/26037050/",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 3834,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0247771%2C135.7348955&travelmode=walking"
+      }
+    },
+    {
+      "id": 139,
+      "name": "Sushi Iwata",
+      "display_name": "스시 이와타 (鮨 岩田)",
+      "japanese_name": "鮨 岩田",
+      "rating": 5,
+      "reviews": 250,
+      "type": "스시/초밥집",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=2700039764786154195",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "일본 〒604-8074 Kyoto, Nakagyo Ward, Asakuracho, 534 京都シャラガム 1階",
+      "search_aliases": [
+        "이와타",
+        "스시이와타",
+        "鮨岩田"
+      ],
+      "official_url": "https://www.instagram.com/sushiiwata",
+      "location": {
+        "lat": 35.0079723,
+        "lng": 135.7650607,
+        "source_url": "https://www.google.com/maps?cid=2700039764786154195",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvpPszp9k0odpGXAoyIMfOk8aKgDX-0jDlUnN-VQlWuRCFR5TWDqOuKl9QeE8FMgrK1d3lk3QXMxNnFJNWHrtyvZFRwQtlFM2EncjvmUrWQJrZZgVqszaE_T7qCpYiNdyyDXe8=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=2700039764786154195&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/139-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjKZBPWoKre4yAj7XyzHVf5IE16eVUI97Smg4b8kPmgWIw4AsggyieitLKN-JYDhhspikCTW1n2w8D7nvrfq-GrY354RYkERsUHhTIPVzMKkOvBdGdzHON7_DRBzOm_BbdnhLAnMO7MFaH=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=2700039764786154195&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/139-2.jpg"
+        }
+      ],
+      "visit_note": "공식 예약 페이지에서 좌석만 또는 오마카세 코스 예약을 확인했습니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다. 수·목요일 휴무와 당일 1시간 전 접수 마감으로 안내합니다.",
+      "reservation": {
+        "place_id": 139,
+        "name": "스시 이와타 (鮨 岩田)",
+        "required": "unspecified",
+        "available": "yes",
+        "method": "공식 온라인(AutoReserve)·전화",
+        "booking_url": "https://autoreserve.com/ja/restaurants/4oJwfssBXNGcBZc635jk",
+        "checked_at": "2026-12-05",
+        "note": "공식 예약 페이지에서 좌석만 또는 오마카세 코스 예약을 확인했습니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다. 수·목요일 휴무와 당일 1시간 전 접수 마감으로 안내합니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://autoreserve.com/ja/restaurants/4oJwfssBXNGcBZc635jk"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=2700039764786154195"
+          }
+        ]
+      },
+      "menu": {
+        "category": "sushi",
+        "label": "스시·오마카세",
+        "source_url": "https://autoreserve.com/ja/restaurants/4oJwfssBXNGcBZc635jk",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 515,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0079723%2C135.7650607&travelmode=walking"
+      }
+    },
+    {
+      "id": 140,
+      "name": "이치몬지야 와스케",
+      "display_name": "이치몬지야 와스케 · 이치와",
+      "japanese_name": "あぶり餅 一和（一文字屋 和輔）",
+      "rating": 4.5,
+      "reviews": 1737,
+      "type": "일본 디저트 전문 음식점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps?cid=8057478357884529694",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "일본 〒603-8243 Kyoto, Kita Ward, Murasakino Imamiyacho, ６９−69",
+      "search_aliases": [
+        "이치와",
+        "이치몬지야",
+        "一文字屋和輔",
+        "一和",
+        "아부리모치"
+      ],
+      "official_url": "http://www.facebook.com/%E3%81%82%E3%81%B6%E3%82%8A%E9%A4%85-%E4%B8%80%E5%92%8C%E4%B8%80%E6%96%87%E5%AD%97%E5%B1%8B%E5%92%8C%E8%BC%94-128558460613033/",
+      "location": {
+        "lat": 35.045327199999996,
+        "lng": 135.7427836,
+        "source_url": "https://www.google.com/maps?cid=8057478357884529694",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe0NfORpNDPp8EWbQGxFIRLUJg7zTkUILagZdfnJUyrC_pHOXJU-Wwa3b-NFJgjvLMallEmZHKan4YGYixsFhWDFtYNS59phEd6_Em5OskT9Dp6FdhFc2F9jLMztk_eCB40UKtt=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=8057478357884529694&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/140-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwJ_oCkEuPB1d1Zb8DZE8sCwdkTYdaSPhuA5MnrcwUKFgdSmjzv1p_brcRgQ3XIGPxu6w4DP3CvVAQB8uLw8ZFb7zP6OLQaPc0EJD24hgiMydtoVPf9CWLz-KqjFXd5xdbPbo91A=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=8057478357884529694&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/140-2.jpg"
+        }
+      ],
+      "visit_note": "타베로그는 좌석 예약 불가로 안내합니다. 이마미야 신사 앞 아부리모치 가게이며 포장 주문은 좌석 예약과 구분하세요.",
+      "reservation": {
+        "place_id": 140,
+        "name": "이치몬지야 와스케 · 이치와",
+        "required": "no",
+        "available": "no",
+        "method": "현장 방문",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "타베로그는 좌석 예약 불가로 안내합니다. 이마미야 신사 앞 아부리모치 가게이며 포장 주문은 좌석 예약과 구분하세요.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://tabelog.com/kyoto/A2601/A260503/26001669/dtlmenu/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=8057478357884529694"
+          }
+        ]
+      },
+      "menu_summary": "아부리모치",
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 5044,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.045327199999996%2C135.7427836&travelmode=walking"
+      }
+    },
+    {
+      "id": 141,
+      "name": "소바노미 요시무라",
+      "display_name": "소바노미 요시무라 (蕎麦の実よしむら)",
+      "japanese_name": "蕎麦の実 よしむら",
+      "rating": 4.3,
+      "reviews": 2815,
+      "type": "소바 전문점",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=1081651214836240257",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "420 Matsuyacho, Shimogyo Ward, Kyoto, 600-8105 일본",
+      "search_aliases": [
+        "소바노미",
+        "요시무라",
+        "蕎麦の実"
+      ],
+      "official_url": "http://www.yoshimura-gr.com/sobanomi/",
+      "location": {
+        "lat": 34.996455,
+        "lng": 135.7602589,
+        "source_url": "https://www.google.com/maps?cid=1081651214836240257",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNPE7R0gmwyeMbojLnNIYoFlguVBTtS3pnS_s4RC_Re5jU_OaGRd6VyiKJB2A0qn2oq__V4w69s0ZgJKFRm4uFOGOdiE3MrRplf25PfzlQ7SdznNbDAJVAsM2RE0UZohSbX8hjUA=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=1081651214836240257&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/141-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_xA10VAdanrTRZM1X3Y4Ep2y-AdEiLI6F5RptjvZ7EHVpirF16RXQ7DYuJqjkymzsa_t-8SYhXJd81PIVu3NSZOjk8J3Q--ctB4b_4ZwfPPruMPalEDJfd5a4TfxIn1CTz0qO-Q=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=1081651214836240257&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/141-2.jpg"
+        }
+      ],
+      "visit_note": "공식 Toreta는 예약 손님을 좌석이 비는 대로 우선 안내하며 약 10분 대기할 수 있다고 설명합니다. 일반석은 방문 순서대로 이용할 수 있으며 당일 예약은 전화로 접수합니다. 일본에서 연락 가능한 전화번호가 필요합니다.",
+      "reservation": {
+        "place_id": 141,
+        "name": "소바노미 요시무라 (蕎麦の実よしむら)",
+        "required": "priority",
+        "available": "yes",
+        "method": "온라인(Toreta)·당일 전화",
+        "booking_url": "https://yoyaku.toreta.in/yoshimurasobanomi",
+        "checked_at": "2026-12-05",
+        "note": "공식 Toreta는 예약 손님을 좌석이 비는 대로 우선 안내하며 약 10분 대기할 수 있다고 설명합니다. 일반석은 방문 순서대로 이용할 수 있으며 당일 예약은 전화로 접수합니다. 일본에서 연락 가능한 전화번호가 필요합니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://yoyaku.toreta.in/yoshimurasobanomi"
+          },
+          {
+            "title": "추가 안내",
+            "url": "https://www.yoshimura-gr.com/sobanomi/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=1081651214836240257"
+          }
+        ]
+      },
+      "menu": {
+        "category": "rice-noodles",
+        "label": "수타 소바·소바 안주",
+        "source_url": "https://yoyaku.toreta.in/yoshimurasobanomi",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 1377,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=34.996455%2C135.7602589&travelmode=walking"
+      }
+    },
+    {
+      "id": 142,
+      "name": "루리코인",
+      "display_name": "루리코인 (瑠璃光院)",
+      "japanese_name": "瑠璃光院",
+      "rating": 4.3,
+      "reviews": 4693,
+      "type": "불교사찰",
+      "group": "관광·문화",
+      "map_search_url": "https://www.google.com/maps?cid=14438288919483822920",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "55 Kamitakano Higashiyama, Sakyo Ward, Kyoto, 606-0067 일본",
+      "search_aliases": [
+        "루리코인",
+        "루리코우인",
+        "瑠璃光院"
+      ],
+      "official_url": "http://rurikoin.komyoji.com/",
+      "location": {
+        "lat": 35.063578899999996,
+        "lng": 135.80854159999998,
+        "source_url": "https://www.google.com/maps?cid=14438288919483822920",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQ-qGnt_cu1Veqwna68cuBYAyl1prAu1Ebpxnr--8bBxwGQN7EMi-bMc5sUVHLmBAWiDFEMzdY-bKwnoj75vJaevCvTPpLWNLXB9F7KVoNjfUK7QzV2oXCVq5jxk6fwShiOkH4V2UyQfk=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=14438288919483822920&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/142-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1kD4UcN7FVDeOOhRJYBGIkhW5VdXDK2QSmQp6A0U7ciGem-X2eHQlyxHzO9aMig4gMuA34qQKqnJHa7nrOsPJTc1JcnGbG45lMTNU4q5DwypSPp3ptcGwk3Xl1eV5qzaf=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=14438288919483822920&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/142-2.jpg"
+        }
+      ],
+      "visit_note": "공식 2026년 가을 특별관람은 10/1~12/13, 10:00~17:00(접수 16:30까지), 성인 2,000엔입니다. 11/13~12/6은 예약 대상 기간이며 그 외 기간은 예약 불필요로 안내합니다. 공식 홈페이지의 예약 안내를 확인하세요.",
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 7310,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.063578899999996%2C135.80854159999998&travelmode=walking"
+      }
+    },
+    {
+      "id": 143,
+      "name": "료안지",
+      "display_name": "료안지 (龍安寺)",
+      "japanese_name": "龍安寺",
+      "rating": 4.5,
+      "reviews": 11894,
+      "type": "불교사찰",
+      "group": "관광·문화",
+      "map_search_url": "https://www.google.com/maps?cid=16261116435795248450",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "13 Ryoanji Goryonoshitacho, Ukyo Ward, Kyoto, 616-8001 일본",
+      "search_aliases": [
+        "료안지",
+        "류안지",
+        "龍安寺",
+        "석정"
+      ],
+      "official_url": "http://www.ryoanji.jp/",
+      "location": {
+        "lat": 35.0344943,
+        "lng": 135.71826339999998,
+        "source_url": "https://www.google.com/maps?cid=16261116435795248450",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcGAu9vCusW1oijFIv9xl1J0B5WaZjYKbKpQJHkHxR0DCaqfFl-rBjE88nBN6gtnSr9-mvsp3fZLKgtHnzDMG27C-3TodAb1Ke3LhxY4Skkws0ZmgJQZBc3a66433V5dAQlrZyb=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16261116435795248450&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/143-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUgIr-M-Vnt-u68FGgKpyXKfW0bsNQFlSWY7iE-iGb8h70ruFQX8u6VUG3-83wGSuXTl-JOpnTNUtP6RiNYPEP0pz22Yp7jz3uqVi7ebFxQwz_3rzfsyBHjRsjLzWhTaIZJ05J=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=16261116435795248450&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/143-2.jpg"
+        }
+      ],
+      "visit_note": "석정으로 알려진 사찰입니다. 관람 시간·입장 안내는 공식 사이트에서 확인하세요.",
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 5693,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0344943%2C135.71826339999998&travelmode=walking"
+      }
+    },
+    {
+      "id": 144,
+      "name": "데마치 후타바",
+      "display_name": "데마치 후타바 · 교토 다카시마야 판매처",
+      "japanese_name": "出町ふたば 髙島屋京都店",
+      "rating": 4.2,
+      "reviews": 88,
+      "type": "일본식 제과점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps?cid=5210580364858070195",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "일본 〒600-8520 Kyoto, Shimogyo Ward, Shincho, 52 京都高島屋 内",
+      "search_aliases": [
+        "후타바",
+        "후타바 다카시마야",
+        "出町ふたば",
+        "콩떡",
+        "마메모치"
+      ],
+      "official_url": "https://www.takashimaya.co.jp/kyoto/departmentstore/topics/13_1_20230208180556/?category=food",
+      "location": {
+        "lat": 35.003324299999996,
+        "lng": 135.7690543,
+        "source_url": "https://www.google.com/maps?cid=5210580364858070195",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMjtk3Jjc5PQP8fYquGQnQNlqvCmo-Ahm3Rxx2l5JuJ_tNNg12xkhjfFxZyZ0Ctf14w4sw4LhHdaz7EM1pb1kOYCAR4rB5V-FT_hPHPPkmiomfh-4YLUw28RESFxhbXxadJ5-G=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5210580364858070195&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/144-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAGIO73hm1ZZSS_rkImp2etX7uxssKtTiGmBpw3wsYsh-uSPUM2i0HJ_et1QjA3c2P1RmjN8PM9Lgjes-Cgp6vIAVJw6o653jS4eTfTcNNk0QwZAEU51Ffg7C4l-NsOTNWqA_xn0WWgEMP=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=5210580364858070195&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/144-2.jpg"
+        }
+      ],
+      "visit_note": "교토 다카시마야 지하 1층 명과백선의 판매처이며 데마치 본점과 다른 위치입니다. 공식 안내는 콩떡 포장 상품을 전날 정오까지 WEB 예약할 수 있다고 설명하며 좌석 예약이 아닙니다. 매장·전화 상품 예약은 2025년 8월 말 종료로 안내합니다.",
+      "reservation": {
+        "place_id": 144,
+        "name": "데마치 후타바 · 교토 다카시마야 판매처",
+        "required": "not_applicable",
+        "available": "not_applicable",
+        "method": "포장 상품 WEB 예약 별도",
+        "booking_url": "https://www.takashimaya.co.jp/kyoto/departmentstore/topics/13_1_20230208180556/",
+        "checked_at": "2026-12-05",
+        "note": "교토 다카시마야 지하 1층 명과백선의 판매처이며 데마치 본점과 다른 위치입니다. 공식 안내는 콩떡 포장 상품을 전날 정오까지 WEB 예약할 수 있다고 설명하며 좌석 예약이 아닙니다. 매장·전화 상품 예약은 2025년 8월 말 종료로 안내합니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/topics/13_1_20230208180556/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=5210580364858070195"
+          }
+        ]
+      },
+      "menu_summary": "마메모치·콩떡 (포장)",
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 298,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.003324299999996%2C135.7690543&travelmode=walking"
+      }
+    },
+    {
+      "id": 145,
+      "name": "데마치 후타바",
+      "display_name": "데마치 후타바 · 데마치 본점",
+      "japanese_name": "出町ふたば",
+      "rating": 4.4,
+      "reviews": 5404,
+      "type": "일본식 제과점",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps?cid=6582104238265648487",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "236 Seiryucho, Kamigyo Ward, Kyoto, 602-0822 일본",
+      "search_aliases": [
+        "후타바",
+        "후타바 본점",
+        "出町ふたば",
+        "콩떡",
+        "마메모치"
+      ],
+      "official_url": null,
+      "location": {
+        "lat": 35.030099899999996,
+        "lng": 135.7696183,
+        "source_url": "https://www.google.com/maps?cid=6582104238265648487",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcpkij43lGJmZdmbxxzIFHOgD0CrM8vS3z3LO9L-6onumvpe0SmUBXDWOQmz0tqQGadGZ5UIKSkBCOgcHL1FNUhJT9ph78HkDfpjWN8RmoY5mJY3s-GLEztHUDIp0Uq5VOg02iHt2DvfbpZ=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=6582104238265648487&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/145-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmm-ZynHf9PXuHWzT1qp9tpXUYHv0-3BEP8tbeyV8-OytWmpbSoBeBca6TxQjPQGdCbypvn0PWkPR2ioqkjRFAP39XFteaLXAESEXFwxOWs1Wpd0cYdz9vk11mvf6EASgiMqvEsQ=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=6582104238265648487&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/145-2.jpg"
+        }
+      ],
+      "visit_note": "타베로그는 포장 판매만 하는 매장으로 안내합니다. 상품 예약 가능 표시는 좌석 예약과 다릅니다. 교토 다카시마야 판매처와 구분해 본점 위치를 표시했습니다.",
+      "reservation": {
+        "place_id": 145,
+        "name": "데마치 후타바 · 데마치 본점",
+        "required": "not_applicable",
+        "available": "not_applicable",
+        "method": "포장 구매·상품 예약 문의",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "타베로그는 포장 판매만 하는 매장으로 안내합니다. 상품 예약 가능 표시는 좌석 예약과 다릅니다. 교토 다카시마야 판매처와 구분해 본점 위치를 표시했습니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://tabelog.com/kyoto/A2601/A260302/26001520/dtlmenu/photo/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=6582104238265648487"
+          }
+        ]
+      },
+      "menu_summary": "마메모치·계절 화과자 (포장)",
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 2695,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.030099899999996%2C135.7696183&travelmode=walking"
+      }
+    },
+    {
+      "id": 146,
+      "name": "Good good not bad Kyoto",
+      "display_name": "Good good not bad Kyoto",
+      "japanese_name": null,
+      "rating": 4.4,
+      "reviews": 238,
+      "type": "카페",
+      "group": "카페·디저트",
+      "map_search_url": "https://www.google.com/maps?cid=765934573527280097",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "일본 〒600-8019 Kyoto, Shimogyo Ward, Sendocho, 194 村上重ビル 1F",
+      "search_aliases": [
+        "굿굿낫배드",
+        "굿 굿 낫 배드"
+      ],
+      "official_url": "https://www.instagram.com/goodgoodnotbad_kyoto?igsh=MXY4bWdpNXJoZnJiaQ==",
+      "location": {
+        "lat": 35.0028952,
+        "lng": 135.77035859999998,
+        "source_url": "https://www.google.com/maps?cid=765934573527280097",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeRnShoBVYMuTppt71EAhj57LM02lN5xr7Oh2QOk_h885eo86S9F2qgpi0LP9UOD2bX8TPZ6yjxNwMBI74EY8HQObTaIinRgFkvt8xCaCqgGZXjF0NImy_3qrKFXBfIJqeiGSZ2yw=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=765934573527280097&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/146-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLet88ZK-LucZN6VpIGI23RyeEYyWuVQcKaQViF9-SlbuLggg-ZPXzuwiaAOwoXsA23QvvWOT3jf17Z82SetlMYp8nn36Q4EmIi04WgWg_opxIgn2trjWjQLfMfkKQydT1TcWbnNklsR-3Uz=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=765934573527280097&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/146-2.jpg"
+        }
+      ],
+      "visit_note": "타베로그는 좌석 예약 불가로 안내합니다. 현장 좌석을 먼저 확보한 후 카운터에서 주문·결제하는 방식으로 안내합니다.",
+      "reservation": {
+        "place_id": 146,
+        "name": "Good good not bad Kyoto",
+        "required": "no",
+        "available": "no",
+        "method": "현장 방문",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "타베로그는 좌석 예약 불가로 안내합니다. 현장 좌석을 먼저 확보한 후 카운터에서 주문·결제하는 방식으로 안내합니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://tabelog.com/kyoto/A2601/A260201/26042260/"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=765934573527280097"
+          }
+        ]
+      },
+      "menu_summary": "커피·카페 음료",
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 331,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0028952%2C135.77035859999998&travelmode=walking"
+      }
+    },
+    {
+      "id": 147,
+      "name": "멘야 이노이치",
+      "display_name": "멘야 이노이치 · 본점",
+      "japanese_name": "麺屋 猪一",
+      "rating": 4.4,
+      "reviews": 4081,
+      "type": "일본라면 전문식당",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=7790049876187503413",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "542 Ebisunocho, Shimogyo Ward, Kyoto, 600-8033 일본",
+      "search_aliases": [
+        "이노이치",
+        "이노이치 본점",
+        "麺屋猪一"
+      ],
+      "official_url": "https://menyainoichi.net/",
+      "location": {
+        "lat": 35.001328199999996,
+        "lng": 135.7669396,
+        "source_url": "https://www.google.com/maps?cid=7790049876187503413",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctV-LTD5PMjwt_UogiI2l1jG8RTOziI4ZzVhkPzUhUSLbpHLA6XYKR5eqA5A4e_VTRGekYboCI0yXR-yFg5vQSHkFh0g4Q-BqO1PgvAPCK02Mb5faUzcRP0O6vy9X4q10Q8d1q=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=7790049876187503413&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/147-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeTlKtq7eEzNFjKM0o8XGXyUN6EQFizufyfFv0NseHfnnks4aRZgHk4mrgMxotcOEnX-L_xV9KZQz9B7rNO2gSa0XhuWxBFiWILWmBqTMeeaU3rs_5JZXlNonpBFUEevoUJwR9JYvnpzWjN=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=7790049876187503413&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/147-2.jpg"
+        }
+      ],
+      "visit_note": "공식 안내상 사전예약 불가이며 당일 선착순 번호표가 필요합니다. 본점은 점심 10:30·저녁 16:00부터 배부합니다. 번호표 시간은 착석 보장이 아닌 복귀 시각이고, 일행 전원이 함께 돌아와야 합니다.",
+      "reservation": {
+        "place_id": 147,
+        "name": "멘야 이노이치 · 본점",
+        "required": "no",
+        "available": "no",
+        "method": "당일 현장 번호표",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "공식 안내상 사전예약 불가이며 당일 선착순 번호표가 필요합니다. 본점은 점심 10:30·저녁 16:00부터 배부합니다. 번호표 시간은 착석 보장이 아닌 복귀 시각이고, 일행 전원이 함께 돌아와야 합니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://menyainoichi.net/news/663335b9c7a87201ab8228cf"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=7790049876187503413"
+          }
+        ]
+      },
+      "menu": {
+        "category": "rice-noodles",
+        "label": "라멘",
+        "source_url": "https://menyainoichi.net/news/663335b9c7a87201ab8228cf",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 580,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.001328199999996%2C135.7669396&travelmode=walking"
+      }
+    },
+    {
+      "id": 148,
+      "name": "멘야 이노이치 하나레",
+      "display_name": "멘야 이노이치 하나레",
+      "japanese_name": "麺屋 猪一 離れ",
+      "rating": 4.4,
+      "reviews": 2644,
+      "type": "일본라면 전문식당",
+      "group": "음식점",
+      "map_search_url": "https://www.google.com/maps?cid=9308459117682630403",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
+      "address": "일본 〒600-8076 Kyoto, Shimogyo Ward, Senshojicho, 463",
+      "search_aliases": [
+        "이노이치",
+        "이노이치 하나레",
+        "麺屋猪一離れ"
+      ],
+      "official_url": "https://menyainoichi.net/",
+      "location": {
+        "lat": 34.9999997,
+        "lng": 135.7632605,
+        "source_url": "https://www.google.com/maps?cid=9308459117682630403",
+        "source": "Google Maps 공유 목록의 장소 좌표",
+        "checked_at": "2026-12-05"
+      },
+      "photos": [
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPD2EyyoQN3KZ2SmmjCfxih9NFaiFcDpXp9EEFRiQkrzZwe3fUK61-25XQiWZCr6qwO-u972A4rWFAnKwJ4rmfLCkRKMxueO0i76CafTl9a0-5qDOKIHZAp1yoBDkiwKZaVbeA=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=9308459117682630403&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/148-1.jpg"
+        },
+        {
+          "source_image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUr0Mpx4UnddTb5XhcR2NEoAD80vRH0pKlU2j2L2Is4jzjPQnMDhFpY_ArR-bGO3D0J20mQDCJauuGISjfN6SdwxmDaPWDHjW_iQpv9NfxeVvG-Fm87V9dYDXO3HPp8iOkZl0B_g=w600-h450-k-no",
+          "source_page_url": "https://www.google.com/maps?cid=9308459117682630403&hl=ko",
+          "kind": "장소 사진",
+          "src": "kyoto-place-photos/148-2.jpg"
+        }
+      ],
+      "visit_note": "공식 안내상 사전예약 불가이며 당일 선착순 번호표가 필요합니다. 하나레는 점심 10:30·저녁 17:00부터 배부합니다. 번호표 시간은 착석 보장이 아닌 복귀 시각이고, 일행 전원이 함께 돌아와야 합니다.",
+      "reservation": {
+        "place_id": 148,
+        "name": "멘야 이노이치 하나레",
+        "required": "no",
+        "available": "no",
+        "method": "당일 현장 번호표",
+        "booking_url": null,
+        "checked_at": "2026-12-05",
+        "note": "공식 안내상 사전예약 불가이며 당일 선착순 번호표가 필요합니다. 하나레는 점심 10:30·저녁 17:00부터 배부합니다. 번호표 시간은 착석 보장이 아닌 복귀 시각이고, 일행 전원이 함께 돌아와야 합니다.",
+        "sources": [
+          {
+            "title": "메뉴·이용 안내",
+            "url": "https://menyainoichi.net/news/663335b9c7a87201ab8228cf"
+          },
+          {
+            "title": "Google 지도 매장 정보",
+            "url": "https://www.google.com/maps?cid=9308459117682630403"
+          }
+        ]
+      },
+      "menu": {
+        "category": "rice-noodles",
+        "label": "라멘",
+        "source_url": "https://menyainoichi.net/news/663335b9c7a87201ab8228cf",
+        "checked_at": "2026-12-05"
+      },
+      "travel_from_home_status": {
+        "status": "unverified",
+        "checked_at": "2026-12-05",
+        "note": "Google 지도 경로 조회가 HTTP 429로 제한되어 도보·차량 시간을 확인하지 못했습니다. 길찾기에서 확인하세요."
+      },
+      "distance_from_home": {
+        "origin_place_id": 51,
+        "straight_line_m": 901,
+        "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=34.9999997%2C135.7632605&travelmode=walking"
+      }
+    },
+    {
       "id": 108,
       "name": "우즈라야",
       "display_name": "우즈라야",
@@ -128,8 +1829,8 @@
       "type": "꼬치구이 전문식당",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=10731752681445057026",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 〒605-0079 Kyoto, Higashiyama Ward, Tokiwacho, 二丁目177-1",
       "search_aliases": [
         "우즈라야",
@@ -193,7 +1894,8 @@
         "origin_place_id": 51,
         "straight_line_m": 258,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0045765%2C135.7724553&travelmode=walking"
-      }
+      },
+      "maps_type": "꼬치구이 전문식당"
     },
     {
       "id": 109,
@@ -201,12 +1903,12 @@
       "display_name": "오니마루 교토 시조가와라마치점",
       "japanese_name": "ごちそう焼むすび おにまる 京都四条河原町店",
       "rating": 4.5,
-      "reviews": 573,
+      "reviews": 574,
       "type": "일본 음식점",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=12250165653626586099",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "7 Otabimiyamotocho, Shimogyo Ward, Kyoto, 600-8003 일본",
       "search_aliases": [
         "오니마루",
@@ -272,7 +1974,8 @@
         "origin_place_id": 51,
         "straight_line_m": 331,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.003829599999996%2C135.7674332&travelmode=walking"
-      }
+      },
+      "maps_type": "일본 음식점"
     },
     {
       "id": 110,
@@ -284,8 +1987,8 @@
       "type": "미확인",
       "group": "관광·문화",
       "map_search_url": "https://www.google.com/maps?cid=13093296689021343783",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 교토부 교토시 사쿄구",
       "search_aliases": [
         "철학의 길",
@@ -319,7 +2022,8 @@
         "origin_place_id": 51,
         "straight_line_m": 2804,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.021453199999996%2C135.7942948&travelmode=walking"
-      }
+      },
+      "maps_type": "미확인"
     },
     {
       "id": 111,
@@ -331,8 +2035,8 @@
       "type": "이자카야",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=7574402055496659049",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "190-2 Ubayanagicho, Nakagyo Ward, Kyoto, 604-8213 일본",
       "search_aliases": [
         "이소스탠드",
@@ -402,7 +2106,8 @@
         "origin_place_id": 51,
         "straight_line_m": 1199,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.006217899999996%2C135.756933&travelmode=walking"
-      }
+      },
+      "maps_type": "이자카야"
     },
     {
       "id": 112,
@@ -414,8 +2119,8 @@
       "type": "이자카야",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=5256480465268384958",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "266 Nishinishikikojicho, Nakagyo Ward, Kyoto, 604-8226 일본",
       "search_aliases": [
         "빙고",
@@ -481,7 +2186,8 @@
         "origin_place_id": 51,
         "straight_line_m": 1255,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0048916%2C135.7563664&travelmode=walking"
-      }
+      },
+      "maps_type": "이자카야"
     },
     {
       "id": 113,
@@ -489,12 +2195,12 @@
       "display_name": "ACTUAL KYOTO",
       "japanese_name": null,
       "rating": 4.5,
-      "reviews": 372,
+      "reviews": 373,
       "type": "카페",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=12530508786090813565",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "20-2 Mibukayogoshocho, Nakagyo Ward, Kyoto, 604-8811 일본",
       "search_aliases": [
         "액추얼",
@@ -554,7 +2260,8 @@
         "origin_place_id": 51,
         "straight_line_m": 2192,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0029319%2C135.7462923&travelmode=walking"
-      }
+      },
+      "maps_type": "카페"
     },
     {
       "id": 114,
@@ -562,12 +2269,12 @@
       "display_name": "WEEKENDERS COFFEE SHINMACHI",
       "japanese_name": null,
       "rating": 4.6,
-      "reviews": 59,
+      "reviews": 60,
       "type": "커피숍/커피 전문점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=7243593543720809253",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "189 Ubayanagicho, Nakagyo Ward, Kyoto, 604-8213 일본",
       "search_aliases": [
         "위켄더스",
@@ -628,7 +2335,8 @@
         "origin_place_id": 51,
         "straight_line_m": 1211,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.006113%2C135.7567981&travelmode=walking"
-      }
+      },
+      "maps_type": "커피숍/커피 전문점"
     },
     {
       "id": 115,
@@ -640,8 +2348,8 @@
       "type": "카페",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=11491353008453609137",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "455-5 Jumonjicho, Nakagyo Ward, Kyoto, 604-8121 일본",
       "search_aliases": [
         "선데이즈",
@@ -701,7 +2409,8 @@
         "origin_place_id": 51,
         "straight_line_m": 552,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0052064%2C135.7640858&travelmode=walking"
-      }
+      },
+      "maps_type": "카페"
     },
     {
       "id": 116,
@@ -713,8 +2422,8 @@
       "type": "도자기 판매상",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps?cid=11779201246241781918",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 〒604-8063 Kyoto, Nakagyo Ward, Aburayacho, 127",
       "search_aliases": [
         "아마하레",
@@ -749,7 +2458,8 @@
         "origin_place_id": 51,
         "straight_line_m": 505,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0061484%2C135.7645578&travelmode=walking"
-      }
+      },
+      "maps_type": "도자기 판매상"
     },
     {
       "id": 117,
@@ -761,8 +2471,8 @@
       "type": "이자카야",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=11131679868453161821",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 〒600-8073 Kyoto, Shimogyo Ward, Nagaharacho, 153-10",
       "search_aliases": [
         "엔",
@@ -836,7 +2546,8 @@
         "timezone": "Asia/Tokyo",
         "label": "예약 완료 · 월요일 오후 5시 30분 (17:30)",
         "source": "사용자 직접 확인"
-      }
+      },
+      "maps_type": "이자카야"
     },
     {
       "id": 118,
@@ -848,8 +2559,8 @@
       "type": "이자카야",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=5562394952657935629",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "153-14 Nagaharacho, Shimogyo Ward, Kyoto, 600-8073 일본",
       "search_aliases": [
         "아시오토",
@@ -923,7 +2634,8 @@
         "origin_place_id": 51,
         "straight_line_m": 740,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0020137%2C135.7634708&travelmode=walking"
-      }
+      },
+      "maps_type": "이자카야"
     },
     {
       "id": 119,
@@ -935,8 +2647,8 @@
       "type": "비건 채식 레스토랑",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=10296806781011315119",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 〒606-8416 Kyoto, Sakyo Ward, Jodoji Kamibanbacho, 113 ２階",
       "search_aliases": [
         "고우사기샤",
@@ -1002,7 +2714,8 @@
         "origin_place_id": 51,
         "straight_line_m": 2904,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0250135%2C135.79177339999998&travelmode=walking"
-      }
+      },
+      "maps_type": "비건 채식 레스토랑"
     },
     {
       "id": 120,
@@ -1014,8 +2727,8 @@
       "type": "커피숍/커피 전문점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=18242353790254280369",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 〒602-0846 Kyoto, Kamigyo Ward, Komeyacho, 301",
       "search_aliases": [
         "코토로",
@@ -1074,7 +2787,8 @@
         "origin_place_id": 51,
         "straight_line_m": 2555,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0288118%2C135.76859579999999&travelmode=walking"
-      }
+      },
+      "maps_type": "커피숍/커피 전문점"
     },
     {
       "id": 121,
@@ -1086,8 +2800,8 @@
       "type": "차 전문점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=10913662027724190030",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 〒600-8111 Kyoto, Shimogyo Ward, Toichicho, 143-11",
       "search_aliases": [
         "이케한",
@@ -1152,7 +2866,8 @@
         "origin_place_id": 51,
         "straight_line_m": 1278,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=34.9946093%2C135.7672408&travelmode=walking"
-      }
+      },
+      "maps_type": "차 전문점"
     },
     {
       "id": 122,
@@ -1160,12 +2875,12 @@
       "display_name": "교토 다카시마야 S.C.",
       "japanese_name": "京都髙島屋S.C.",
       "rating": 4,
-      "reviews": 11085,
+      "reviews": 11087,
       "type": "백화점",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps?cid=10566598288161134014",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 〒600-8001 Kyoto, Shimogyo Ward, Shincho, 52",
       "search_aliases": [
         "다카시마야",
@@ -1199,7 +2914,8 @@
         "origin_place_id": 51,
         "straight_line_m": 340,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0031004%2C135.7684962&travelmode=walking"
-      }
+      },
+      "maps_type": "백화점"
     },
     {
       "id": 123,
@@ -1211,8 +2927,8 @@
       "type": "의류점",
       "group": "패션",
       "map_search_url": "https://www.google.com/maps?cid=6984592352141111474",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 〒600-8002 Kyoto, Shimogyo Ward, Otabicho, 二丁目35 京都髙島屋S.C 【T8】2階",
       "search_aliases": [
         "슈퍼 에이 마켓",
@@ -1245,7 +2961,8 @@
         "origin_place_id": 51,
         "straight_line_m": 310,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0035354%2C135.7682242&travelmode=walking"
-      }
+      },
+      "maps_type": "의류점"
     },
     {
       "id": 124,
@@ -1253,12 +2970,12 @@
       "display_name": "니쿠신 (NIKUSHIN · 肉しん)",
       "japanese_name": "京都焼肉 西木屋町 肉しん",
       "rating": 4.8,
-      "reviews": 3016,
+      "reviews": 3018,
       "type": "야키니쿠 전문식당",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=12075821997802247281",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "address": "일본 〒600-8019 Kyoto, Shimogyo Ward, Sendocho, 237-5",
       "search_aliases": [
         "니쿠신",
@@ -1323,7 +3040,8 @@
         "origin_place_id": 51,
         "straight_line_m": 290,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.003266499999995%2C135.7703483&travelmode=walking"
-      }
+      },
+      "maps_type": "야키니쿠 전문식당"
     },
     {
       "id": 107,
@@ -1331,12 +3049,12 @@
       "display_name": "이즈우 기온 본점 (いづう)",
       "japanese_name": "いづう",
       "rating": 4.2,
-      "reviews": 1381,
+      "reviews": 1382,
       "type": "초밥",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=4934790349886876838",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "official_url": "https://www.izuu.jp/eating/",
       "address": "367 Kiyomotocho, Higashiyama Ward, Kyoto 605-0084 · 京都市東山区八坂新地清本町367",
       "search_aliases": [
@@ -1427,8 +3145,8 @@
       "type": "차 전문점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=10093321741522566502",
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "official_url": "https://www.fourseasons.com/kyoto/dining/lounges/fuju/",
       "address": "445-3 Myohoin Maekawacho, Higashiyama Ward, Kyoto 605-0932 · 포시즌스 호텔 정원 적수원 안",
       "search_aliases": [
@@ -1513,7 +3231,7 @@
       "type": "아동복 전문점",
       "group": "생활·향·쇼핑",
       "group_basis": "공식 안내상 아기·출산·육아용품 종합매장",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "map_search_url": "https://www.google.com/maps?cid=15163213299394353140",
       "official_url": "https://stores.akachan.jp/274",
       "address": "일본 〒606-8103 Kyoto, Sakyo Ward, Takanonishihirakicho, 36 洛北阪急スクエア 2F",
@@ -1557,7 +3275,7 @@
           "kind": "장소 사진"
         }
       ],
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "아동복 전문점"
     },
     {
@@ -1570,7 +3288,7 @@
       "type": "아동복 전문점",
       "group": "생활·향·쇼핑",
       "group_basis": "공식 안내상 아기·출산·육아용품 종합매장",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "map_search_url": "https://www.google.com/maps?cid=3321751739202972203",
       "official_url": "https://stores.akachan.jp/296",
       "address": "일본 〒612-8002 Kyoto, Fushimi Ward, Momoyamacho Yamanoshita, 32 MOMOテラス 2F",
@@ -1615,7 +3333,7 @@
           "kind": "장소 사진"
         }
       ],
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "아동복 전문점"
     },
     {
@@ -1626,7 +3344,7 @@
       "type": "이자카야",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=15016351864589980168",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0076564,
         "lng": 135.7702704,
@@ -1685,7 +3403,7 @@
         "checked_at": "2026-11-30",
         "basis": "매장 공식 안내"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "이자카야"
     },
     {
@@ -1696,7 +3414,7 @@
       "type": "중고 의류 상점",
       "group": "패션",
       "map_search_url": "https://www.google.com/maps?cid=3224099749263064591",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0065374,
         "lng": 135.7666091,
@@ -1723,18 +3441,18 @@
         "빈티지"
       ],
       "address": "일본 〒604-8061 Kyoto, Nakagyo Ward, Shikibucho, 261 ヒューマンフォーラムビル 地下1F",
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "중고 의류 상점"
     },
     {
       "id": 82,
       "name": "Dining 603",
       "rating": 4.6,
-      "reviews": 297,
+      "reviews": 298,
       "type": "아침식사 전문 식당",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=79678454655172364",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 34.9977335,
         "lng": 135.7658133,
@@ -1794,7 +3512,7 @@
         "checked_at": "2026-11-30",
         "basis": "매장 공식 안내"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "아침식사 전문 식당"
     },
     {
@@ -1805,7 +3523,7 @@
       "type": "생활용품점",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps?cid=15735263837939148398",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 34.9976298,
         "lng": 135.7655642,
@@ -1832,7 +3550,7 @@
         "공예"
       ],
       "address": "528番地1 Shimourokogatacho, Shimogyo Ward, Kyoto, 600-8059 일본",
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "생활용품점"
     },
     {
@@ -1843,7 +3561,7 @@
       "type": "미술관",
       "group": "관광·문화",
       "map_search_url": "https://www.google.com/maps?cid=10510040219820797016",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0128613,
         "lng": 135.7835544,
@@ -1875,7 +3593,7 @@
         "straight_line_m": 1452,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0128613%2C135.7835544&travelmode=walking"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "미술관"
     },
     {
@@ -1886,7 +3604,7 @@
       "type": "음식점",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=17091667068855814004",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0201142,
         "lng": 135.7942536,
@@ -1944,7 +3662,7 @@
         "checked_at": "2026-11-30",
         "basis": "Google 지도 업종"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "음식점"
     },
     {
@@ -1955,7 +3673,7 @@
       "type": "도자기 판매상",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps?cid=5797125015554318564",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0079725,
         "lng": 135.7489848,
@@ -1982,18 +3700,18 @@
         "器や彩々"
       ],
       "address": "263-1 Sanjoomiyacho, Nakagyo Ward, Kyoto, 604-8336 일본",
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "도자기 판매상"
     },
     {
       "id": 87,
       "name": "ARCHI coffee and wine",
       "rating": 3.8,
-      "reviews": 349,
+      "reviews": 351,
       "type": "카페",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=2353677495467661661",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0018597,
         "lng": 135.7406928,
@@ -2045,7 +3763,7 @@
         "booking_url": "https://www.tablecheck.com/ja/archi-kyoto/reserve",
         "checked_at": "2026-11-30"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "카페"
     },
     {
@@ -2056,7 +3774,7 @@
       "type": "카페",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=3601914764973249763",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0160636,
         "lng": 135.7862949,
@@ -2108,7 +3826,7 @@
         "booking_url": null,
         "checked_at": "2026-11-30"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "카페"
     },
     {
@@ -2119,7 +3837,7 @@
       "type": "음식점",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=10478383827470495068",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0024823,
         "lng": 135.7655347,
@@ -2177,7 +3895,7 @@
         "checked_at": "2026-11-30",
         "basis": "Google 지도 업종"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "음식점"
     },
     {
@@ -2188,7 +3906,7 @@
       "type": "상점",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps?cid=14728750924589043653",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0038562,
         "lng": 135.7680226,
@@ -2215,7 +3933,7 @@
         "헬로키티"
       ],
       "address": "일본 〒600-8002 Kyoto, Shimogyo Ward, Otabicho, 28",
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "상점"
     },
     {
@@ -2226,7 +3944,7 @@
       "type": "일본식 제과점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=15475411711944997808",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0039726,
         "lng": 135.7747745,
@@ -2279,18 +3997,18 @@
         "booking_url": null,
         "checked_at": "2026-11-30"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "일본식 제과점"
     },
     {
       "id": 92,
       "name": "무라카미 가이신도",
       "rating": 4.2,
-      "reviews": 777,
+      "reviews": 778,
       "type": "패스트리 판매점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=2199622338666218459",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.013816,
         "lng": 135.7673552,
@@ -2342,18 +4060,18 @@
         "booking_url": null,
         "checked_at": "2026-11-30"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "패스트리 판매점"
     },
     {
       "id": 93,
       "name": "Kyukyodo",
       "rating": 4.5,
-      "reviews": 918,
+      "reviews": 919,
       "type": "문구점",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps?cid=9802374437843048877",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0099747,
         "lng": 135.7670682,
@@ -2381,7 +4099,7 @@
         "鳩居堂"
       ],
       "address": "520 Shimohonnojimaecho, Nakagyo Ward, Kyoto, 604-8091 일본",
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "문구점"
     },
     {
@@ -2392,7 +4110,7 @@
       "type": "카페",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=11161987384663965436",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 34.9997933,
         "lng": 135.7779065,
@@ -2445,7 +4163,7 @@
         "booking_url": null,
         "checked_at": "2026-11-30"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "카페"
     },
     {
@@ -2456,7 +4174,7 @@
       "type": "카페",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps?cid=7102885700829720370",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0285369,
         "lng": 135.7919791,
@@ -2508,18 +4226,18 @@
         "booking_url": null,
         "checked_at": "2026-11-30"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "카페"
     },
     {
       "id": 96,
       "name": "Sonoba",
       "rating": 4.3,
-      "reviews": 194,
+      "reviews": 195,
       "type": "소바 전문점",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=8439747565284068228",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 34.9943999,
         "lng": 135.7640743,
@@ -2579,7 +4297,7 @@
         "checked_at": "2026-11-30",
         "basis": "Google 지도 업종"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "소바 전문점"
     },
     {
@@ -2590,7 +4308,7 @@
       "type": "주방용품점",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps?cid=15790097820264544036",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0069679,
         "lng": 135.7697705,
@@ -2617,7 +4335,7 @@
         "그릇"
       ],
       "address": "일본 〒604-8032 Kyoto, Nakagyo Ward, 河原町通三条下ル 山崎町251",
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "주방용품점"
     },
     {
@@ -2628,7 +4346,7 @@
       "type": "의류점",
       "group": "패션",
       "map_search_url": "https://www.google.com/maps?cid=3467209750604840180",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0068799,
         "lng": 135.7696487,
@@ -2655,18 +4373,18 @@
         "투데이스 스페셜"
       ],
       "address": "일본 〒604-8032 Kyoto, Nakagyo Ward, Yamazakicho, 251 京都BAL 4F",
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
       "id": 99,
       "name": "가모 강",
       "rating": 4.6,
-      "reviews": 887,
+      "reviews": 889,
       "type": "강",
       "group": "관광·문화",
       "map_search_url": "https://www.google.com/maps?cid=6306843694331071491",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 34.9804985,
         "lng": 135.7671783,
@@ -2699,18 +4417,18 @@
         "straight_line_m": 2833,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=34.9804985%2C135.7671783&travelmode=walking"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "강"
     },
     {
       "id": 100,
       "name": "니시키 시장",
       "rating": 4.3,
-      "reviews": 56251,
+      "reviews": 56271,
       "type": "시장",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps?cid=13159134450370243740",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0050258,
         "lng": 135.764723,
@@ -2737,7 +4455,7 @@
         "錦市場"
       ],
       "address": "Nakagyo Ward, Kyoto, 604-8055 일본",
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "시장"
     },
     {
@@ -2748,7 +4466,7 @@
       "type": "음식점",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=17945341711549077266",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0135601,
         "lng": 135.7781989,
@@ -2807,18 +4525,18 @@
         "checked_at": "2026-11-30",
         "basis": "Google 지도 업종"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "음식점"
     },
     {
       "id": 102,
       "name": "Ito Okashi",
       "rating": 4.5,
-      "reviews": 498,
+      "reviews": 500,
       "type": "아침식사 전문 식당",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=6183819244277642300",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0000276,
         "lng": 135.7539017,
@@ -2878,7 +4596,7 @@
         "checked_at": "2026-11-30",
         "basis": "Google 지도 업종"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "아침식사 전문 식당"
     },
     {
@@ -2889,7 +4607,7 @@
       "type": "와인 바",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=12646077691996005812",
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "location": {
         "lat": 35.0004773,
         "lng": 135.7786616,
@@ -2963,7 +4681,7 @@
         ],
         "checked_at": "2026-11-30"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "와인 바"
     },
     {
@@ -3055,8 +4773,8 @@
         "와인바",
         "와인 바"
       ],
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "비스트로"
     },
     {
@@ -3148,15 +4866,15 @@
         "와인바",
         "와인 바"
       ],
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "퓨전 음식점"
     },
     {
       "id": 77,
       "name": "Gyukatsu Motomura",
       "rating": 4.9,
-      "reviews": 14483,
+      "reviews": 14495,
       "type": "고기 요리 전문점",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps?cid=1919571425454074579",
@@ -3217,15 +4935,15 @@
         "drive_distance_m": 500,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0080004,135.7673157/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "고기 요리 전문점"
     },
     {
       "id": 73,
       "name": "규카츠 교토가츠규 시조 가와라마치점",
       "rating": 4.8,
-      "reviews": 9706,
+      "reviews": 9710,
       "type": "일식당 및 일정식집",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B7%9C%EC%B9%B4%EC%B8%A0+%EA%B5%90%ED%86%A0%EA%B0%80%EC%B8%A0%EA%B7%9C+%EC%8B%9C%EC%A1%B0+%EA%B0%80%EC%99%80%EB%9D%BC%EB%A7%88%EC%B9%98%EC%A0%90+%E4%BA%AC%E9%83%BD",
@@ -3283,15 +5001,15 @@
         "drive_distance_m": 220,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0040482,135.7691441/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "일식당 및 일정식집"
     },
     {
       "id": 74,
       "name": "규카츠 모토무라 교토 포르타점",
       "rating": 4.9,
-      "reviews": 4981,
+      "reviews": 5008,
       "type": "돈까스 전문식당",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B7%9C%EC%B9%B4%EC%B8%A0+%EB%AA%A8%ED%86%A0%EB%AC%B4%EB%9D%BC+%EA%B5%90%ED%86%A0+%ED%8F%AC%EB%A5%B4%ED%83%80%EC%A0%90+%E4%BA%AC%E9%83%BD",
@@ -3349,15 +5067,15 @@
         "drive_distance_m": 2700,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9868248,135.760214/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "돈까스 전문식당"
     },
     {
       "id": 76,
       "name": "교토 규카츠 모토무라 산조 가와라마치점",
       "rating": 4.9,
-      "reviews": 4665,
+      "reviews": 4667,
       "type": "고기 요리 전문점",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B5%90%ED%86%A0+%EA%B7%9C%EC%B9%B4%EC%B8%A0+%EB%AA%A8%ED%86%A0%EB%AC%B4%EB%9D%BC+%EC%82%B0%EC%A1%B0+%EA%B0%80%EC%99%80%EB%9D%BC%EB%A7%88%EC%B9%98%EC%A0%90+%E4%BA%AC%E9%83%BD",
@@ -3415,8 +5133,8 @@
         "drive_distance_m": 1400,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0088415,135.7711361/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "고기 요리 전문점"
     },
     {
@@ -3477,15 +5195,15 @@
         "drive_distance_m": 5800,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9910185,135.8159741/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "야키니쿠 전문식당"
     },
     {
       "id": 2,
       "name": "도쿠라 교토 산조점",
       "rating": 4.5,
-      "reviews": 2274,
+      "reviews": 2276,
       "type": "일본식 서양 음식점",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%8F%84%EC%BF%A0%EB%9D%BC+%EA%B5%90%ED%86%A0+%EC%82%B0%EC%A1%B0%EC%A0%90+%E4%BA%AC%E9%83%BD",
@@ -3543,8 +5261,8 @@
         "drive_distance_m": 1400,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0088237,135.7628537/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "일본식 서양 음식점"
     },
     {
@@ -3605,8 +5323,8 @@
         "drive_distance_m": 4200,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.022202,135.793441/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "스시/초밥집"
     },
     {
@@ -3665,15 +5383,15 @@
         "drive_distance_m": 2000,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9974565,135.7810277/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "일본 디저트 전문 음식점"
     },
     {
       "id": 5,
       "name": "Kyoraku Yakiniku Yabu",
       "rating": 4.7,
-      "reviews": 1889,
+      "reviews": 1891,
       "type": "야키니쿠 전문식당",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Kyoraku+Yakiniku+Yabu+%E4%BA%AC%E9%83%BD",
@@ -3731,8 +5449,8 @@
         "drive_distance_m": 210,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0051684,135.7703287/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "야키니쿠 전문식당"
     },
     {
@@ -3764,8 +5482,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -3797,15 +5515,15 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "생활용품점"
     },
     {
       "id": 8,
       "name": "Tsujikura",
       "rating": 5,
-      "reviews": 1161,
+      "reviews": 1162,
       "type": "수공예",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Tsujikura+%E4%BA%AC%E9%83%BD",
@@ -3830,8 +5548,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "수공예"
     },
     {
@@ -3863,8 +5581,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "잡화점"
     },
     {
@@ -3896,8 +5614,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -3929,8 +5647,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -3962,8 +5680,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -4018,8 +5736,8 @@
         "drive_distance_m": 1700,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.007016,135.765877/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "제과점"
     },
     {
@@ -4051,8 +5769,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "커피용품 판매점"
     },
     {
@@ -4084,8 +5802,8 @@
         "source": "Google Maps 공유 목록의 장소 좌표",
         "checked_at": "2026-12-04"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "커피용품 판매점"
     },
     {
@@ -4117,8 +5835,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -4150,15 +5868,15 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "화장품 판매점"
     },
     {
       "id": 18,
       "name": "마루키 제빵소",
       "rating": 4.5,
-      "reviews": 2530,
+      "reviews": 2531,
       "type": "제과점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%A7%88%EB%A3%A8%ED%82%A4+%EC%A0%9C%EB%B9%B5%EC%86%8C+%E4%BA%AC%E9%83%BD",
@@ -4206,8 +5924,8 @@
         "drive_distance_m": 2900,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9986932,135.7503047/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "제과점"
     },
     {
@@ -4239,15 +5957,15 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "잡화점"
     },
     {
       "id": 20,
       "name": "Arashiyama",
       "rating": 4.5,
-      "reviews": 7863,
+      "reviews": 7869,
       "type": "명승지",
       "group": "관광·문화",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Arashiyama+%E4%BA%AC%E9%83%BD",
@@ -4272,21 +5990,21 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "distance_from_home": {
         "origin_place_id": 51,
         "straight_line_m": 9419,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.009449%2C135.666773&travelmode=walking"
       },
       "user_note": "꼭 가고 싶은 곳",
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "명승지"
     },
     {
       "id": 21,
       "name": "지쇼지",
       "rating": 4.5,
-      "reviews": 18645,
+      "reviews": 18650,
       "type": "불교사찰",
       "group": "관광·문화",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%A7%80%EC%87%BC%EC%A7%80+%E4%BA%AC%E9%83%BD",
@@ -4311,20 +6029,20 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "distance_from_home": {
         "origin_place_id": 51,
         "straight_line_m": 3477,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0270213%2C135.7982058&travelmode=walking"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "불교사찰"
     },
     {
       "id": 22,
       "name": "금각사",
       "rating": 4.6,
-      "reviews": 72744,
+      "reviews": 72766,
       "type": "불교사찰",
       "group": "관광·문화",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EA%B8%88%EA%B0%81%EC%82%AC+%E4%BA%AC%E9%83%BD",
@@ -4349,20 +6067,20 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "distance_from_home": {
         "origin_place_id": 51,
         "straight_line_m": 5265,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.03937%2C135.7292431&travelmode=walking"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "불교사찰"
     },
     {
       "id": 23,
       "name": "스시젠 (지라시 스시)",
       "rating": 4.7,
-      "reviews": 1082,
+      "reviews": 1083,
       "type": "스시/초밥집",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%8A%A4%EC%8B%9C%EC%A0%A0+%28%EC%A7%80%EB%9D%BC%EC%8B%9C+%EC%8A%A4%EC%8B%9C%29+%E4%BA%AC%E9%83%BD",
@@ -4416,8 +6134,8 @@
         "drive_distance_m": 2000,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0086974,135.7569023/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "스시/초밥집"
     },
     {
@@ -4449,8 +6167,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -4482,8 +6200,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "야외스포츠용품점"
     },
     {
@@ -4515,8 +6233,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "아웃도어 의류 및 장비 판매점"
     },
     {
@@ -4548,8 +6266,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -4581,15 +6299,15 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
       "id": 29,
       "name": "Harbs",
       "rating": 4,
-      "reviews": 560,
+      "reviews": 563,
       "type": "카페",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Harbs+%E4%BA%AC%E9%83%BD",
@@ -4641,8 +6359,8 @@
         "drive_distance_m": 2300,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0043945,135.7613678/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "카페"
     },
     {
@@ -4674,20 +6392,20 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
       "distance_from_home": {
         "origin_place_id": 51,
         "straight_line_m": 580,
         "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.0058628%2C135.7700944&destination=35.0019692%2C135.7743322&travelmode=walking"
       },
-      "rating_checked_at": "2026-12-04",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "미술관"
     },
     {
       "id": 31,
       "name": "무로마치 와쿠덴",
       "rating": 4.6,
-      "reviews": 328,
+      "reviews": 329,
       "type": "가이세키 레스토랑",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%AC%B4%EB%A1%9C%EB%A7%88%EC%B9%98+%EC%99%80%EC%BF%A0%EB%8D%B4+%E4%BA%AC%E9%83%BD",
@@ -4745,8 +6463,8 @@
         "drive_distance_m": 1200,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0101604,135.7632845/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "가이세키 레스토랑"
     },
     {
@@ -4807,8 +6525,8 @@
         "drive_distance_m": 2100,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0157269,135.7629491/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "가이세키 레스토랑"
     },
     {
@@ -4873,8 +6591,8 @@
         "drive_distance_m": 2200,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0031899,135.7560695/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "가이세키 레스토랑"
     },
     {
@@ -4933,8 +6651,8 @@
         "drive_distance_m": 1400,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0030942,135.7802622/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "카페"
     },
     {
@@ -4999,8 +6717,8 @@
         "drive_distance_m": 650,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0046075,135.7727451/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "민물장어 요리 전문식당"
     },
     {
@@ -5061,8 +6779,8 @@
         "drive_distance_m": 1100,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9966883,135.7664949/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "이자카야"
     },
     {
@@ -5117,15 +6835,15 @@
         "drive_distance_m": 3300,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0264421,135.7585158/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "카페"
     },
     {
       "id": 38,
       "name": "하시타테",
       "rating": 4.2,
-      "reviews": 720,
+      "reviews": 721,
       "type": "일본 음식점",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%ED%95%98%EC%8B%9C%ED%83%80%ED%85%8C+%E4%BA%AC%E9%83%BD",
@@ -5179,15 +6897,15 @@
         "drive_distance_m": 4100,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9850516,135.7581599/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "일본 음식점"
     },
     {
       "id": 39,
       "name": "Wife & Husband",
       "rating": 4.4,
-      "reviews": 569,
+      "reviews": 570,
       "type": "커피숍/커피 전문점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Wife+%26+Husband+%E4%BA%AC%E9%83%BD",
@@ -5243,8 +6961,8 @@
         "drive_distance_m": 4500,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0433972,135.7617265/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "커피숍/커피 전문점"
     },
     {
@@ -5276,8 +6994,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "화장품 판매점"
     },
     {
@@ -5309,8 +7027,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -5342,8 +7060,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "잡화점"
     },
     {
@@ -5375,8 +7093,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -5441,15 +7159,15 @@
         "drive_distance_m": 3000,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/34.9882138,135.7590586/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "스시/초밥집"
     },
     {
       "id": 45,
       "name": "Inoda Coffee - Sanjo Shop",
       "rating": 4.4,
-      "reviews": 416,
+      "reviews": 417,
       "type": "커피숍/커피 전문점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Inoda+Coffee+-+Sanjo+Shop+%E4%BA%AC%E9%83%BD",
@@ -5497,15 +7215,15 @@
         "drive_distance_m": 1400,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0085036,135.7635202/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "커피숍/커피 전문점"
     },
     {
       "id": 46,
       "name": "이노다 커피 본점",
       "rating": 4.3,
-      "reviews": 5606,
+      "reviews": 5607,
       "type": "커피숍/커피 전문점",
       "group": "카페·디저트",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EB%85%B8%EB%8B%A4+%EC%BB%A4%ED%94%BC+%EB%B3%B8%EC%A0%90+%E4%BA%AC%E9%83%BD",
@@ -5553,15 +7271,15 @@
         "drive_distance_m": 1500,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0081041,135.7631928/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "커피숍/커피 전문점"
     },
     {
       "id": 47,
       "name": "백원 스시 스탠드 에니시",
       "rating": 4.3,
-      "reviews": 386,
+      "reviews": 387,
       "type": "스시/초밥집",
       "group": "음식점",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%B0%B1%EC%9B%90+%EC%8A%A4%EC%8B%9C+%EC%8A%A4%ED%83%A0%EB%93%9C+%EC%97%90%EB%8B%88%EC%8B%9C+%E4%BA%AC%E9%83%BD",
@@ -5619,8 +7337,8 @@
         "drive_distance_m": 2500,
         "source_url": "https://www.google.com/maps/dir/35.0058628,135.7700944/35.0056875,135.7625381/"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "스시/초밥집"
     },
     {
@@ -5652,8 +7370,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -5685,8 +7403,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -5718,8 +7436,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "아웃도어 의류 및 장비 판매점"
     },
     {
@@ -5751,8 +7469,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "호텔"
     },
     {
@@ -5784,8 +7502,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "아웃도어 의류 및 장비 판매점"
     },
     {
@@ -5817,8 +7535,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "아웃도어 의류 및 장비 판매점"
     },
     {
@@ -5850,15 +7568,15 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
       "id": 55,
       "name": "몽벨 교토점",
       "rating": 3.9,
-      "reviews": 651,
+      "reviews": 652,
       "type": "야외스포츠용품점",
       "group": "아웃도어",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=%EB%AA%BD%EB%B2%A8+%EA%B5%90%ED%86%A0%EC%A0%90+%E4%BA%AC%E9%83%BD",
@@ -5883,15 +7601,15 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "야외스포츠용품점"
     },
     {
       "id": 56,
       "name": "Mont-bell Kyoto Station Store",
       "rating": 4,
-      "reviews": 767,
+      "reviews": 768,
       "type": "야외스포츠용품점",
       "group": "아웃도어",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Mont-bell+Kyoto+Station+Store+%E4%BA%AC%E9%83%BD",
@@ -5916,8 +7634,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "야외스포츠용품점"
     },
     {
@@ -5949,8 +7667,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "선글라스 판매점"
     },
     {
@@ -5982,8 +7700,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6015,8 +7733,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6048,8 +7766,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6081,8 +7799,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6114,15 +7832,15 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
       "id": 63,
       "name": "APFR KYOTO",
       "rating": 4.6,
-      "reviews": 83,
+      "reviews": 84,
       "type": "가향 향수 및 아로마 공급업체",
       "group": "생활·향·쇼핑",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=APFR+KYOTO+%E4%BA%AC%E9%83%BD",
@@ -6147,8 +7865,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "가향 향수 및 아로마 공급업체"
     },
     {
@@ -6180,8 +7898,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "쇼핑몰"
     },
     {
@@ -6213,8 +7931,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6246,8 +7964,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "아웃도어 의류 및 장비 판매점"
     },
     {
@@ -6279,8 +7997,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6312,8 +8030,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6345,8 +8063,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6378,8 +8096,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6411,8 +8129,8 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     },
     {
@@ -6444,14 +8162,14 @@
         "source": "Google Maps 장소 상세 위치",
         "checked_at": "2026-11-29"
       },
-      "maps_checked_at": "2026-12-04",
-      "rating_checked_at": "2026-12-04",
+      "maps_checked_at": "2026-12-05",
+      "rating_checked_at": "2026-12-05",
       "maps_type": "의류점"
     }
   ],
-  "last_refreshed_at": "2026-12-04T21:25:41.261558+09:00",
-  "rating_checked_at": "2026-12-04",
-  "last_addition_checked_at": "2026-12-04",
+  "last_refreshed_at": "2026-12-05T18:33:00.845467+09:00",
+  "rating_checked_at": "2026-12-05",
+  "last_addition_checked_at": "2026-12-05",
   "sight_distance_basis": {
     "origin_place_id": 51,
     "method": "haversine",

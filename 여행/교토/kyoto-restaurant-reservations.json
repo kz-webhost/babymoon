@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "scope": "일반 식사·카페 좌석 예약 기준. 상품 주문·포장 예약은 별도. 각 항목의 checked_at이 실제 정책 확인일입니다.",
   "required_labels": {
     "yes": "필수",
@@ -18,6 +18,402 @@
     "unknown": "미확인"
   },
   "restaurants": [
+    {
+      "place_id": 125,
+      "name": "Hourandou Yasaka",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "매장 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "Google 지도에서 일본식 제과점으로 확인했습니다. 공식 매장 페이지는 조회되지 않아 상세 메뉴와 좌석 예약 정책은 미확인입니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "http://hourandou.net/wp/shops/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=2364234603806220704"
+        }
+      ]
+    },
+    {
+      "place_id": 127,
+      "name": "토미노우에 산조 가와라마치점",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(ebica)",
+      "booking_url": "https://booking.ebica.jp/webrsv/vacant/e014009386/36606?isfixshop=true",
+      "checked_at": "2026-12-05",
+      "note": "공식 지점 페이지에서 스키야키·샤브샤브와 ebica 예약 창구를 확인했습니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://tominojo.com/shop/sanjokawaramachi/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=5939201646480255397"
+        }
+      ]
+    },
+    {
+      "place_id": 128,
+      "name": "오니토후 (鬼とうふ)",
+      "required": "unspecified",
+      "available": "conditional",
+      "method": "저녁 온라인(TableCheck) · 점심 현장",
+      "booking_url": "https://www.tablecheck.com/oni-tofu/reserve",
+      "checked_at": "2026-12-05",
+      "note": "TableCheck 예약 창구를 확인했습니다. 교토피 보도는 점심 예약 불가·저녁 TableCheck 예약으로 안내합니다. 좌석 지정은 보장되지 않으며 좌석 이용은 2시간입니다. 일반 방문의 예약 필수 여부는 미확인입니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.tablecheck.com/oni-tofu/reserve"
+        },
+        {
+          "title": "추가 안내",
+          "url": "https://kyotopi.jp/articles/onitofu-dinner"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=16092697182068428856"
+        }
+      ]
+    },
+    {
+      "place_id": 129,
+      "name": "히키니쿠토 코메 교토",
+      "required": "conditional",
+      "available": "conditional",
+      "method": "WEB 접수·당일 현장 접수",
+      "booking_url": "https://hikinikutocome.com/visit/kyoto/",
+      "checked_at": "2026-12-05",
+      "note": "공식 안내상 WEB 접수 또는 오전 9시경 당일 현장 접수 방식입니다. 주말 아침은 WEB 접수만 받습니다. 전화·SNS 접수는 불가합니다. 해외 방문객용 선행 접수권은 1인 1,000엔 추가이며 식사비 선결제·취소 수수료가 있습니다. 완전 캐시리스 매장입니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://hikinikutocome.com/visit/kyoto/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=5604413755966420161"
+        }
+      ]
+    },
+    {
+      "place_id": 130,
+      "name": "재즈 스폿 야마토야 (YAMATOYA)",
+      "required": "unknown",
+      "available": "unknown",
+      "method": "매장 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "공식 안내상 12:00~22:00(주문 21:30까지), 수·목요일 휴무입니다. 소프트드링크 700엔부터, 19시 이후 알코올 차지 600엔 안내가 있습니다. 좌석 예약 정책은 확인하지 못했습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.jazz-yamatoya.com/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=16148542661561885945"
+        }
+      ]
+    },
+    {
+      "place_id": 131,
+      "name": "멘야 렌노스케 (麺屋 練之助)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)",
+      "booking_url": "https://www.tablecheck.com/ja/shops/r-kyoto/reserve",
+      "checked_at": "2026-12-05",
+      "note": "TableCheck 매장 안내에서 동일 주소의 라멘점과 온라인 예약 창구를 확인했습니다. 예약 필수 여부와 접수 가능한 메뉴·시간의 세부 조건은 미확인입니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.tablecheck.com/ja/r-kyoto"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=12666714900599917793"
+        }
+      ]
+    },
+    {
+      "place_id": 132,
+      "name": "탄 (丹 · Tan)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)·전화",
+      "booking_url": "https://www.tablecheck.com/ja/shops/tan/reserve",
+      "checked_at": "2026-12-05",
+      "note": "공식 사이트에서 전화·온라인 예약을 확인했습니다. 예약 필수 여부는 명시되지 않았습니다. 변경·취소는 전날까지 연락하며 당일 취소는 100% 취소료로 안내합니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.tan.kyoto.jp/reserve"
+        },
+        {
+          "title": "추가 안내",
+          "url": "https://www.tan.kyoto.jp/english"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=8308500079104148102"
+        }
+      ]
+    },
+    {
+      "place_id": 134,
+      "name": "와규 야키니쿠 와야 (和や)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "온라인(TableCheck)",
+      "booking_url": "https://www.tablecheck.com/ja/shops/wagyuyakiniku-waya/reserve",
+      "checked_at": "2026-12-05",
+      "note": "TableCheck에서 좌석만 예약할 수 있습니다. 예약 필수 여부는 명시되지 않았습니다. 17:00~22:00 저녁 영업, 15분 이상 지각 시 연락이 필요하며 좌석 지정은 보장되지 않습니다. 문의는 공식 인스타그램 DM 안내를 따르세요.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.tablecheck.com/ja/shops/wagyuyakiniku-waya/reserve"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=5404039384946879044"
+        }
+      ]
+    },
+    {
+      "place_id": 136,
+      "name": "고카고 (GOKAGO)",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "타베로그 지점 안내는 좌석 예약 불가로 표시합니다. 일본차·말차 라테를 제공하는 티스탠드이며 정확한 영업시간은 방문 전 공식 계정을 확인하세요.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260301/26039542/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=9995371556413413334"
+        }
+      ]
+    },
+    {
+      "place_id": 137,
+      "name": "뒤프레 (DUPREE)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "전화 075-746-7777",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "공식 사이트에서 문의·예약 전화 075-746-7777을 확인했습니다. Google 지도 업종은 프랑스 음식점이며, 메뉴와 예약 필수 여부는 문의가 필요합니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.dupree.jp/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=16905984188802988237"
+        }
+      ]
+    },
+    {
+      "place_id": 138,
+      "name": "리피피 스튜디오 (RIFIFI STUDIO)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "매장 문의·전화",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "타베로그는 유럽 요리·빵과 예약 가능으로 안내합니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다. 영업일과 접수 방법은 공식 인스타그램 또는 매장에 확인하세요.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260501/26037050/"
+        },
+        {
+          "title": "추가 안내",
+          "url": "https://www.instagram.com/rififi_studio/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=6110215350435756442"
+        }
+      ]
+    },
+    {
+      "place_id": 139,
+      "name": "스시 이와타 (鮨 岩田)",
+      "required": "unspecified",
+      "available": "yes",
+      "method": "공식 온라인(AutoReserve)·전화",
+      "booking_url": "https://autoreserve.com/ja/restaurants/4oJwfssBXNGcBZc635jk",
+      "checked_at": "2026-12-05",
+      "note": "공식 예약 페이지에서 좌석만 또는 오마카세 코스 예약을 확인했습니다. 일반 방문의 예약 필수 여부는 명시되지 않았습니다. 수·목요일 휴무와 당일 1시간 전 접수 마감으로 안내합니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://autoreserve.com/ja/restaurants/4oJwfssBXNGcBZc635jk"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=2700039764786154195"
+        }
+      ]
+    },
+    {
+      "place_id": 140,
+      "name": "이치몬지야 와스케 · 이치와",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "타베로그는 좌석 예약 불가로 안내합니다. 이마미야 신사 앞 아부리모치 가게이며 포장 주문은 좌석 예약과 구분하세요.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260503/26001669/dtlmenu/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=8057478357884529694"
+        }
+      ]
+    },
+    {
+      "place_id": 141,
+      "name": "소바노미 요시무라 (蕎麦の実よしむら)",
+      "required": "priority",
+      "available": "yes",
+      "method": "온라인(Toreta)·당일 전화",
+      "booking_url": "https://yoyaku.toreta.in/yoshimurasobanomi",
+      "checked_at": "2026-12-05",
+      "note": "공식 Toreta는 예약 손님을 좌석이 비는 대로 우선 안내하며 약 10분 대기할 수 있다고 설명합니다. 일반석은 방문 순서대로 이용할 수 있으며 당일 예약은 전화로 접수합니다. 일본에서 연락 가능한 전화번호가 필요합니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://yoyaku.toreta.in/yoshimurasobanomi"
+        },
+        {
+          "title": "추가 안내",
+          "url": "https://www.yoshimura-gr.com/sobanomi/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=1081651214836240257"
+        }
+      ]
+    },
+    {
+      "place_id": 144,
+      "name": "데마치 후타바 · 교토 다카시마야 판매처",
+      "required": "not_applicable",
+      "available": "not_applicable",
+      "method": "포장 상품 WEB 예약 별도",
+      "booking_url": "https://www.takashimaya.co.jp/kyoto/departmentstore/topics/13_1_20230208180556/",
+      "checked_at": "2026-12-05",
+      "note": "교토 다카시마야 지하 1층 명과백선의 판매처이며 데마치 본점과 다른 위치입니다. 공식 안내는 콩떡 포장 상품을 전날 정오까지 WEB 예약할 수 있다고 설명하며 좌석 예약이 아닙니다. 매장·전화 상품 예약은 2025년 8월 말 종료로 안내합니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/topics/13_1_20230208180556/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=5210580364858070195"
+        }
+      ]
+    },
+    {
+      "place_id": 145,
+      "name": "데마치 후타바 · 데마치 본점",
+      "required": "not_applicable",
+      "available": "not_applicable",
+      "method": "포장 구매·상품 예약 문의",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "타베로그는 포장 판매만 하는 매장으로 안내합니다. 상품 예약 가능 표시는 좌석 예약과 다릅니다. 교토 다카시마야 판매처와 구분해 본점 위치를 표시했습니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260302/26001520/dtlmenu/photo/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=6582104238265648487"
+        }
+      ]
+    },
+    {
+      "place_id": 146,
+      "name": "Good good not bad Kyoto",
+      "required": "no",
+      "available": "no",
+      "method": "현장 방문",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "타베로그는 좌석 예약 불가로 안내합니다. 현장 좌석을 먼저 확보한 후 카운터에서 주문·결제하는 방식으로 안내합니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://tabelog.com/kyoto/A2601/A260201/26042260/"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=765934573527280097"
+        }
+      ]
+    },
+    {
+      "place_id": 147,
+      "name": "멘야 이노이치 · 본점",
+      "required": "no",
+      "available": "no",
+      "method": "당일 현장 번호표",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "공식 안내상 사전예약 불가이며 당일 선착순 번호표가 필요합니다. 본점은 점심 10:30·저녁 16:00부터 배부합니다. 번호표 시간은 착석 보장이 아닌 복귀 시각이고, 일행 전원이 함께 돌아와야 합니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://menyainoichi.net/news/663335b9c7a87201ab8228cf"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=7790049876187503413"
+        }
+      ]
+    },
+    {
+      "place_id": 148,
+      "name": "멘야 이노이치 하나레",
+      "required": "no",
+      "available": "no",
+      "method": "당일 현장 번호표",
+      "booking_url": null,
+      "checked_at": "2026-12-05",
+      "note": "공식 안내상 사전예약 불가이며 당일 선착순 번호표가 필요합니다. 하나레는 점심 10:30·저녁 17:00부터 배부합니다. 번호표 시간은 착석 보장이 아닌 복귀 시각이고, 일행 전원이 함께 돌아와야 합니다.",
+      "sources": [
+        {
+          "title": "메뉴·이용 안내",
+          "url": "https://menyainoichi.net/news/663335b9c7a87201ab8228cf"
+        },
+        {
+          "title": "Google 지도 매장 정보",
+          "url": "https://www.google.com/maps?cid=9308459117682630403"
+        }
+      ]
+    },
     {
       "place_id": 108,
       "name": "우즈라야",
